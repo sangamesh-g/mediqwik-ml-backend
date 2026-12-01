@@ -6,3 +6,5 @@ The lexical matcher does not infer negation, quotation, clinical history, subjec
 
 The NHAMCS 2022 model is offline because recorded ED urgency uses setting-specific information and cannot override the independent emergency screen. The Zenodo workbooks supply reference codes and tool outcomes. [CDC documentation](https://www.cdc.gov/nchs/nhamcs/documentation/index.html) · [Zenodo workbook](https://zenodo.org/records/6054093)
 
+
+Sudden onset with severe reported intensity and a headache mention triggers an emergency warning ahead of the generic severe-symptom route. This remains a conservative lexical rule. [NHS headache warning signs](https://www.nhs.uk/symptoms/headaches/)

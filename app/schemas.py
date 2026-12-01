@@ -28,6 +28,9 @@ class Assessment(BaseModel):
     reasons: list[str]
     instruction: str
     conditions: list[RankedCondition] = Field(default_factory=list)
+    ranking_status: Literal["not_run", "abstained", "ranked"] = "not_run"
+    ranking_explanation: str | None = None
+    research_scores: list[RankedCondition] | None = None
     context: dict[str, str | float | None] = Field(default_factory=dict)
     medication_output: Literal["disabled"] = "disabled"
 
@@ -39,4 +42,3 @@ class Pair(BaseModel):
 class Interaction(BaseModel):
     status: Literal["found", "unknown", "duplicate_ingredient"]
     severity_labels: list[str] = Field(default_factory=list)
-

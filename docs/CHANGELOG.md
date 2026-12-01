@@ -9,3 +9,5 @@
 
 
 - Pinned Kombu 5.6.2 after the Windows Redis 5 smoke test exposed a Redis command syntax incompatibility in Kombu 5.7. The pinned version passed the complete worker and outage check.
+
+- Added explicit ranking status, opt-in research scores and active ensemble member weights in model-info.

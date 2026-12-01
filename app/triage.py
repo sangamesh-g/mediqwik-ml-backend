@@ -26,9 +26,11 @@ def screen(patient: Patient) -> Assessment:
                "duration_mention": duration.group() if duration else None,
                "onset_mention": onset.group() if onset else None}
     severe = patient.intensity == "severe" or (intensity and intensity.group() in {"severe", "excruciating"})
+    if severe and (patient.onset == "sudden" or (onset and onset.group().startswith("sudden"))) and re.search(r"\bheadache\b", text):
+        return Assessment(routing="emergency", reasons=["sudden_severe_headache"], context=context,
+                          instruction="Seek emergency medical care now.")
     if severe:
         return Assessment(routing="urgent", reasons=["reported_or_mentioned_severe_symptoms"], context=context,
                           instruction="Seek prompt medical assessment.")
     return Assessment(routing="undetermined", reasons=["urgency_not_established"], context=context,
                       instruction="Contact a healthcare professional for assessment.")
-

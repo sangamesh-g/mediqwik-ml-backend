@@ -141,3 +141,38 @@ def test_celery_task(monkeypatch):
 
 
 
+
+def test_headache_reports_model_abstention_and_opt_in_scores(api):
+    if not resources.Path("artifacts/research_model.joblib").exists():
+        pytest.skip("Requires the local research artifact")
+    for _ in range(100):
+        if api.get("/ready").status_code == 200:
+            break
+        time.sleep(.05)
+    model = api.get("/api/v1/model-info").json()
+    assert [item["weight"] for item in model["ensemble_members"]] == [1, 2, 2, 1]
+    payload = {"symptoms": "I have a moderate headache for 12 hours",
+               "intensity": "moderate", "duration_hours": 12, "onset": "sudden"}
+    normal = api.post("/api/v1/assess", json=payload).json()
+    assert normal["ranking_status"] == "abstained"
+    assert normal["conditions"] == []
+    assert normal["research_scores"] is None
+    scores = api.post("/api/v1/assess?include_research_scores=true", json=payload).json()
+    assert scores["ranking_status"] == "abstained"
+    assert scores["conditions"] == []
+    assert len(scores["research_scores"]) == 3
+    urgent = api.post("/api/v1/assess?include_research_scores=true",
+                      json={**payload, "intensity": "severe"}).json()
+    assert urgent["routing"] == "emergency"
+    assert urgent["reasons"] == ["sudden_severe_headache"]
+    assert urgent["ranking_status"] == "not_run"
+    assert urgent["research_scores"] is None
+
+def test_research_key_configuration_and_swagger(api, monkeypatch):
+    pair = {"first": "Fictional A", "second": "Fictional B"}
+    path = "/api/v1/drug-interactions/check"
+    assert api.post(path, json=pair, headers={"X-Research-Key": "wrong"}).status_code == 403
+    assert api.post(path, json=pair, headers={"X-Research-Key": "test-key"}).status_code == 200
+    assert api.get("/openapi.json").json()["components"]["securitySchemes"]["ResearchKey"]["name"] == "X-Research-Key"
+    monkeypatch.delenv("RESEARCH_API_KEY")
+    assert api.post(path, json=pair).status_code == 503

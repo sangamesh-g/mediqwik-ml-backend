@@ -7,9 +7,10 @@ from contextlib import asynccontextmanager
 from uuid import UUID
 
 import joblib
-from fastapi import Depends, FastAPI, Header, HTTPException, Request
+from fastapi import Depends, FastAPI, HTTPException, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
+from fastapi.security import APIKeyHeader
 from redis import Redis
 from redis.exceptions import RedisError
 from sklearn.exceptions import InconsistentVersionWarning
@@ -63,9 +64,13 @@ async def validation_error(request, exc):
         for error in exc.errors()
     ]})
 
-def research_access(x_research_key: str | None = Header(default=None)):
+research_key_header = APIKeyHeader(name="X-Research-Key", auto_error=False, scheme_name="ResearchKey")
+
+def research_access(x_research_key: str | None = Depends(research_key_header)):
     configured = os.getenv("RESEARCH_API_KEY")
-    if not configured or not hmac.compare_digest((x_research_key or "").encode(), configured.encode()):
+    if not configured:
+        raise HTTPException(503, "Research key is not configured on the server")
+    if not hmac.compare_digest((x_research_key or "").encode(), configured.encode()):
         raise HTTPException(403, "Research access required")
 
 def limit(request):
@@ -97,12 +102,19 @@ def model_info(request: Request):
     model = request.app.state.model
     if model is None:
         raise HTTPException(503, "Verified model unavailable")
+    members = getattr(model, "estimators", [])
+    weights = getattr(model, "weights", None)
     return {"type": type(model).__name__, "labels": model.classes_.tolist(),
+            "ensemble_members": [
+                {"name": name, "weight": weights[index] if weights is not None else 1}
+                for index, (name, estimator) in enumerate(members) if estimator != "drop"
+            ],
             "score_type": "uncalibrated_research_rank", "medication_output": "disabled"}
 
 @app.post("/api/v1/assess")
 @app.post("/api/v1/predict")
-def assess(patient: Patient, request: Request, x_research_key: str | None = Header(default=None)) -> Assessment:
+def assess(patient: Patient, request: Request, x_research_key: str | None = Depends(research_key_header),
+           include_research_scores: bool = False) -> Assessment:
     result = screen(patient)
     if result.routing != "undetermined":
         return result
@@ -110,6 +122,7 @@ def assess(patient: Patient, request: Request, x_research_key: str | None = Head
         research_access(x_research_key)
     if len(patient.symptoms.split()) < 3:
         result.reasons.append("insufficient_description")
+        result.ranking_explanation = "Provide a fuller symptom description for the research model to score."
         return result
     model = request.app.state.model
     if model is None:
@@ -118,9 +131,17 @@ def assess(patient: Patient, request: Request, x_research_key: str | None = Head
     limit(request)
     probabilities = model.predict_proba([patient.symptoms])[0]
     order = ranking_order(probabilities)
+    if include_research_scores:
+        result.research_scores = [
+            RankedCondition(label=model.classes_[i], model_score=float(probabilities[i]))
+            for i in probabilities.argsort()[::-1][:patient.top_k]
+        ]
     if order is None:
+        result.ranking_status = "abstained"
+        result.ranking_explanation = "The ensemble scores were too low or too close to support a condition ranking."
         result.reasons.append("ranking_abstention")
         return result
+    result.ranking_status = "ranked"
     result.conditions = [RankedCondition(label=model.classes_[i], model_score=float(probabilities[i]))
                          for i in order[:patient.top_k]]
     result.reasons.append("experimental_closed_set_ranking")
@@ -149,6 +170,3 @@ def job_status(job_id: UUID):
         return {"state": state, "result": metadata["result"] if state == "SUCCESS" else None}
     except Exception:
         raise HTTPException(503, "Research result store unavailable") from None
-
-
-
