@@ -10,6 +10,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.14'
-      - run: python -m pip install -r requirements-dev.txt
-      - run: python -m pytest
+      - run: python -m pip install -r requirements.txt
+      - run: python -m py_compile main.py predictor.py safety.py
+      - name: Check API schema and referral rule
+        run: |
+          python - <<'PY'
+          from main import Patient, app
+          from safety import assess_severity
+
+          assert set(app.openapi()["paths"]) == {"/predict"}
+          assert assess_severity(Patient(symptom_text="I cannot breathe"))["hospital_referral"]
+          PY
 

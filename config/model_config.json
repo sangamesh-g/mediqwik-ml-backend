@@ -1,9 +1,0 @@
-{
-  "research_split_seed": 42,
-  "near_duplicate_token_jaccard": 0.75,
-  "text_model_selection": ["validation_macro_f1", "validation_log_loss"],
-  "api_ranking_gate": {"minimum_score": 0.45, "minimum_margin": 0.1},
-  "score_semantics": "closed-set score; thresholds are experimental",
-  "patient_medication_output": false
-}
-

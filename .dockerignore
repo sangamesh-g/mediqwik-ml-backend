@@ -1,8 +1,0 @@
-**
-!requirements.txt
-!app/
-!app/**
-!config/
-!config/resources.json
-**/__pycache__/
-
