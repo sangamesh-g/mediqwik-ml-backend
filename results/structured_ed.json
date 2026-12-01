@@ -1,0 +1,197 @@
+{
+  "n_train": 7655,
+  "n_test": 2552,
+  "features": [
+    "age",
+    "tempf",
+    "pulse",
+    "respr",
+    "bpsys",
+    "bpdias",
+    "popct",
+    "sex",
+    "arrems"
+  ],
+  "results": {
+    "majority": {
+      "classification": {
+        "immediate_or_emergent": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 434.0
+        },
+        "other_recorded_triage": {
+          "precision": 0.8299373040752351,
+          "recall": 1.0,
+          "f1-score": 0.9070663811563169,
+          "support": 2118.0
+        },
+        "accuracy": 0.8299373040752351,
+        "macro avg": {
+          "precision": 0.41496865203761757,
+          "recall": 0.5,
+          "f1-score": 0.45353319057815844,
+          "support": 2552.0
+        },
+        "weighted avg": {
+          "precision": 0.6887959286956693,
+          "recall": 0.8299373040752351,
+          "f1-score": 0.7528082269941533,
+          "support": 2552.0
+        }
+      },
+      "labels": [
+        "immediate_or_emergent",
+        "other_recorded_triage"
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          434
+        ],
+        [
+          0,
+          2118
+        ]
+      ],
+      "log_loss": 0.45598581405893657,
+      "average_precision": 0.1700626959247649
+    },
+    "balanced_logistic": {
+      "classification": {
+        "immediate_or_emergent": {
+          "precision": 0.30056497175141245,
+          "recall": 0.6129032258064516,
+          "f1-score": 0.40333586050037906,
+          "support": 434.0
+        },
+        "other_recorded_triage": {
+          "precision": 0.8992201559688062,
+          "recall": 0.7077431539187913,
+          "f1-score": 0.7920739762219287,
+          "support": 2118.0
+        },
+        "accuracy": 0.6916144200626959,
+        "macro avg": {
+          "precision": 0.5998925638601094,
+          "recall": 0.6603231898626214,
+          "f1-score": 0.5977049183611538,
+          "support": 2552.0
+        },
+        "weighted avg": {
+          "precision": 0.7974112414114595,
+          "recall": 0.6916144200626959,
+          "f1-score": 0.7259641242536088,
+          "support": 2552.0
+        }
+      },
+      "labels": [
+        "immediate_or_emergent",
+        "other_recorded_triage"
+      ],
+      "confusion_matrix": [
+        [
+          266,
+          168
+        ],
+        [
+          619,
+          1499
+        ]
+      ],
+      "log_loss": 0.6348426498820962,
+      "average_precision": 0.3299896202871424
+    },
+    "balanced_forest": {
+      "classification": {
+        "immediate_or_emergent": {
+          "precision": 0.3595505617977528,
+          "recall": 0.5161290322580645,
+          "f1-score": 0.423841059602649,
+          "support": 434.0
+        },
+        "other_recorded_triage": {
+          "precision": 0.8911353032659409,
+          "recall": 0.8116147308781869,
+          "f1-score": 0.8495181616011861,
+          "support": 2118.0
+        },
+        "accuracy": 0.7613636363636364,
+        "macro avg": {
+          "precision": 0.6253429325318469,
+          "recall": 0.6638718815681257,
+          "f1-score": 0.6366796106019176,
+          "support": 2552.0
+        },
+        "weighted avg": {
+          "precision": 0.8007325690193917,
+          "recall": 0.7613636363636364,
+          "f1-score": 0.7771263660418738,
+          "support": 2552.0
+        }
+      },
+      "labels": [
+        "immediate_or_emergent",
+        "other_recorded_triage"
+      ],
+      "confusion_matrix": [
+        [
+          224,
+          210
+        ],
+        [
+          399,
+          1719
+        ]
+      ],
+      "log_loss": 0.5236592985050593,
+      "average_precision": 0.36895539864655674
+    },
+    "balanced_extra_trees": {
+      "classification": {
+        "immediate_or_emergent": {
+          "precision": 0.3069306930693069,
+          "recall": 0.5714285714285714,
+          "f1-score": 0.3993558776167472,
+          "support": 434.0
+        },
+        "other_recorded_triage": {
+          "precision": 0.893348623853211,
+          "recall": 0.7355996222851747,
+          "f1-score": 0.8068358363542206,
+          "support": 2118.0
+        },
+        "accuracy": 0.707680250783699,
+        "macro avg": {
+          "precision": 0.6001396584612589,
+          "recall": 0.6535140968568731,
+          "f1-score": 0.6030958569854838,
+          "support": 2552.0
+        },
+        "weighted avg": {
+          "precision": 0.7936208096054781,
+          "recall": 0.707680250783699,
+          "f1-score": 0.737538696036014,
+          "support": 2552.0
+        }
+      },
+      "labels": [
+        "immediate_or_emergent",
+        "other_recorded_triage"
+      ],
+      "confusion_matrix": [
+        [
+          248,
+          186
+        ],
+        [
+          560,
+          1558
+        ]
+      ],
+      "log_loss": 0.6253662786944653,
+      "average_precision": 0.3388368639642867
+    }
+  }
+}

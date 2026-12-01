@@ -1,0 +1,16 @@
+{
+  "validation": {
+    "cases": 240,
+    "accepted": 182,
+    "coverage": 0.7583333333333333,
+    "selective_accuracy": 1.0,
+    "reject_count": 58
+  },
+  "test": {
+    "cases": 241,
+    "accepted": 183,
+    "coverage": 0.7593360995850622,
+    "selective_accuracy": 0.994535519125683,
+    "reject_count": 58
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "files": [
+    {
+      "file": "data/raw/ddinter/ddinter_downloads_code_A.csv",
+      "url": "https://ddinter2.scbdd.com/static/media/download/ddinter_downloads_code_A.csv",
+      "bytes": 3343434,
+      "sha256": "a22ca451d2b755ca2331886f7e00540c86f555f9f55704a59a19c691251f52e0",
+      "publisher_md5": null,
+      "license": "CC BY-NC-SA 4.0",
+      "version": "2.0",
+      "verified_utc": "2026-12-01T06:31:48.632222+00:00"
+    },
+    {
+      "file": "data/raw/ddinter/ddinter_downloads_code_D.csv",
+      "url": "https://ddinter2.scbdd.com/static/media/download/ddinter_downloads_code_D.csv",
+      "bytes": 1520704,
+      "sha256": "c0627ec39965dbe27829e4934cd20d71eb079f4e373287678737bba9423a306a",
+      "publisher_md5": null,
+      "license": "CC BY-NC-SA 4.0",
+      "version": "2.0",
+      "verified_utc": "2026-12-01T06:31:52.296283+00:00"
+    },
+    {
+      "file": "data/raw/ddinter/ddinter_downloads_code_H.csv",
+      "url": "https://ddinter2.scbdd.com/static/media/download/ddinter_downloads_code_H.csv",
+      "bytes": 705088,
+      "sha256": "f0f925f0ba1ee68c4668d3e7a6732719b34623b22a0f5d017f9090e59f63c88e",
+      "publisher_md5": null,
+      "license": "CC BY-NC-SA 4.0",
+      "version": "2.0",
+      "verified_utc": "2026-12-01T06:31:54.223773+00:00"
+    },
+    {
+      "file": "data/raw/ddinter/ddinter_downloads_code_L.csv",
+      "url": "https://ddinter2.scbdd.com/static/media/download/ddinter_downloads_code_L.csv",
+      "bytes": 3885702,
+      "sha256": "f54f4486cc00344f8c86508c31c2ca3fad6d1d37ec3af5bcf609b4bbda5507ef",
+      "publisher_md5": null,
+      "license": "CC BY-NC-SA 4.0",
+      "version": "2.0",
+      "verified_utc": "2026-12-01T06:32:07.256082+00:00"
+    },
+    {
+      "file": "data/raw/ddinter/ddinter_downloads_code_P.csv",
+      "url": "https://ddinter2.scbdd.com/static/media/download/ddinter_downloads_code_P.csv",
+      "bytes": 317460,
+      "sha256": "83f8c0edb20d09ef29b8500b48f9623e208379525688ade9e70a7df2d8749d55",
+      "publisher_md5": null,
+      "license": "CC BY-NC-SA 4.0",
+      "version": "2.0",
+      "verified_utc": "2026-12-01T06:32:10.282771+00:00"
+    },
+    {
+      "file": "data/raw/ddinter/ddinter_downloads_code_V.csv",
+      "url": "https://ddinter2.scbdd.com/static/media/download/ddinter_downloads_code_V.csv",
+      "bytes": 700777,
+      "sha256": "353973fb300453946aea95733e8fb52338e4b59426d2ce6ca318363d4f84f10a",
+      "publisher_md5": null,
+      "license": "CC BY-NC-SA 4.0",
+      "version": "2.0",
+      "verified_utc": "2026-12-01T06:32:17.872489+00:00"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,50 @@
+{
+  "resources": {
+    "model": {
+      "url_env": "MODEL_URL",
+      "format": "joblib",
+      "sha256": "b98af57e88c362e6bd2a88045b6fc31167a69d1187ad461211125228447de780",
+      "file_id_env": "MODEL_DRIVE_FILE_ID",
+      "provider": "local",
+      "license": "Local research only pending upstream rights review",
+      "required": true,
+      "version": "symptom2disease-grouped-v1",
+      "size": 12041921,
+      "allowed_hosts": [
+        "drive.usercontent.google.com"
+      ],
+      "path": "artifacts/research_model.joblib"
+    },
+    "ddi": {
+      "url_env": "DDI_URL",
+      "format": "sqlite",
+      "sha256": "a67bb7f7f71c3e347c8fab6ae064710ab5ef9b4647cfb6f73eef96de57f57c3f",
+      "file_id_env": "DDI_DRIVE_FILE_ID",
+      "provider": "local",
+      "license": "CC BY-NC-SA 4.0, pending deployment review",
+      "required": false,
+      "version": "ddinter-2.0-local",
+      "size": 23056384,
+      "allowed_hosts": [
+        "drive.usercontent.google.com"
+      ],
+      "path": "artifacts/ddi.sqlite"
+    },
+    "evidence": {
+      "license": "OpenFDA terms; verify product records before distribution",
+      "path": "artifacts/evidence.sqlite",
+      "file_id_env": "EVIDENCE_DRIVE_FILE_ID",
+      "size": 32768,
+      "sha256": "8f46af7ff87ba893d2d376207c840c4261c724e53904d8a2aea02925543a6ad0",
+      "allowed_hosts": [
+        "drive.usercontent.google.com"
+      ],
+      "url_env": "EVIDENCE_URL",
+      "format": "sqlite",
+      "required": false,
+      "provider": "local",
+      "version": "openfda-local-sample-v1"
+    }
+  },
+  "manifest_version": 1
+}
