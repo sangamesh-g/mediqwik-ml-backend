@@ -22,6 +22,21 @@ Submit the request body as JSON with `Content-Type: application/json`. To send a
 
 Startup loads `models/disease.joblib` and `models/medicine.joblib` and checks the schema version of `data/medication_safety.sqlite`. Restart the process after replacing a model artifact.
 
+### Deploy on Render
+
+Use the repository root as the service root. The committed `render.yaml` defines a Python web service on the free plan. It uses the Python 3.14 line from `.python-version` and installs only the prediction dependencies from `requirements-runtime.txt`.
+
+For an existing Render web service configured in the dashboard, use these values.
+
+| Setting | Value |
+|---|---|
+| Runtime | Python |
+| Build command | `python -m pip install -r requirements-runtime.txt` |
+| Start command | `python -m uvicorn main:app --host 0.0.0.0 --port $PORT` |
+| Health check path | `/openapi.json` |
+
+Both models and the read-only SQLite safety database are tracked in Git. Training datasets are used offline, so the deployed service can start from a GitHub checkout with no external data download or managed database.
+
 ## Example requests
 
 ### Free text
