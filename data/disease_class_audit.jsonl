@@ -1,0 +1,773 @@
+{"disease": "abdominal aortic aneurysm", "distinct_source_patterns": 40, "training_patterns": 34, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "abdominal hernia", "distinct_source_patterns": 265, "training_patterns": 195, "test_patterns": 24, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "abscess of nose", "distinct_source_patterns": 151, "training_patterns": 101, "test_patterns": 24, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 3}
+{"disease": "abscess of the lung", "distinct_source_patterns": 5, "training_patterns": 4, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "abscess of the pharynx", "distinct_source_patterns": 164, "training_patterns": 119, "test_patterns": 12, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 1}
+{"disease": "acanthosis nigricans", "distinct_source_patterns": 9, "training_patterns": 6, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "acariasis", "distinct_source_patterns": 10, "training_patterns": 6, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "achalasia", "distinct_source_patterns": 25, "training_patterns": 18, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "acne", "distinct_source_patterns": 306, "training_patterns": 217, "test_patterns": 29, "test_status": "evaluated", "baseline_top3_errors": 5, "retrained_top3_errors": 2}
+{"disease": "actinic keratosis", "distinct_source_patterns": 808, "training_patterns": 570, "test_patterns": 98, "test_status": "evaluated", "baseline_top3_errors": 14, "retrained_top3_errors": 15}
+{"disease": "acute bronchiolitis", "distinct_source_patterns": 1204, "training_patterns": 827, "test_patterns": 139, "test_status": "evaluated", "baseline_top3_errors": 5, "retrained_top3_errors": 5}
+{"disease": "acute bronchitis", "distinct_source_patterns": 1213, "training_patterns": 851, "test_patterns": 120, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 9}
+{"disease": "acute bronchospasm", "distinct_source_patterns": 812, "training_patterns": 588, "test_patterns": 66, "test_status": "evaluated", "baseline_top3_errors": 4, "retrained_top3_errors": 4}
+{"disease": "acute fatty liver of pregnancy (aflp)", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "acute glaucoma", "distinct_source_patterns": 148, "training_patterns": 119, "test_patterns": 11, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 0}
+{"disease": "acute kidney injury", "distinct_source_patterns": 808, "training_patterns": 560, "test_patterns": 92, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 2}
+{"disease": "acute otitis media", "distinct_source_patterns": 537, "training_patterns": 387, "test_patterns": 43, "test_status": "evaluated", "baseline_top3_errors": 5, "retrained_top3_errors": 2}
+{"disease": "acute pancreatitis", "distinct_source_patterns": 1207, "training_patterns": 858, "test_patterns": 115, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 1}
+{"disease": "acute respiratory distress syndrome (ards)", "distinct_source_patterns": 300, "training_patterns": 212, "test_patterns": 28, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 0}
+{"disease": "acute sinusitis", "distinct_source_patterns": 828, "training_patterns": 567, "test_patterns": 87, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 5}
+{"disease": "acute stress reaction", "distinct_source_patterns": 799, "training_patterns": 565, "test_patterns": 62, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 3}
+{"disease": "adhesive capsulitis of the shoulder", "distinct_source_patterns": 33, "training_patterns": 22, "test_patterns": 6, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "adjustment reaction", "distinct_source_patterns": 311, "training_patterns": 222, "test_patterns": 26, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 0}
+{"disease": "adrenal adenoma", "distinct_source_patterns": 8, "training_patterns": 5, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "adrenal cancer", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "alcohol abuse", "distinct_source_patterns": 313, "training_patterns": 228, "test_patterns": 33, "test_status": "evaluated", "baseline_top3_errors": 5, "retrained_top3_errors": 3}
+{"disease": "alcohol intoxication", "distinct_source_patterns": 160, "training_patterns": 116, "test_patterns": 13, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "alcohol withdrawal", "distinct_source_patterns": 520, "training_patterns": 365, "test_patterns": 51, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "alcoholic liver disease", "distinct_source_patterns": 99, "training_patterns": 64, "test_patterns": 9, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "allergy", "distinct_source_patterns": 803, "training_patterns": 551, "test_patterns": 86, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "allergy to animals", "distinct_source_patterns": 11, "training_patterns": 8, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "alopecia", "distinct_source_patterns": 173, "training_patterns": 129, "test_patterns": 19, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "alzheimer disease", "distinct_source_patterns": 172, "training_patterns": 112, "test_patterns": 21, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 1}
+{"disease": "amblyopia", "distinct_source_patterns": 16, "training_patterns": 10, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "amyloidosis", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "amyotrophic lateral sclerosis (als)", "distinct_source_patterns": 14, "training_patterns": 8, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "anal fissure", "distinct_source_patterns": 141, "training_patterns": 90, "test_patterns": 14, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "anal fistula", "distinct_source_patterns": 8, "training_patterns": 7, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "anemia", "distinct_source_patterns": 157, "training_patterns": 108, "test_patterns": 13, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "anemia due to chronic kidney disease", "distinct_source_patterns": 34, "training_patterns": 23, "test_patterns": 3, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "anemia due to malignancy", "distinct_source_patterns": 6, "training_patterns": 3, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "anemia of chronic disease", "distinct_source_patterns": 8, "training_patterns": 3, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "angina", "distinct_source_patterns": 826, "training_patterns": 586, "test_patterns": 75, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 1}
+{"disease": "ankylosing spondylitis", "distinct_source_patterns": 479, "training_patterns": 323, "test_patterns": 55, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 0}
+{"disease": "anxiety", "distinct_source_patterns": 1198, "training_patterns": 858, "test_patterns": 122, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 1}
+{"disease": "aortic valve disease", "distinct_source_patterns": 284, "training_patterns": 210, "test_patterns": 29, "test_status": "evaluated", "baseline_top3_errors": 4, "retrained_top3_errors": 1}
+{"disease": "aphakia", "distinct_source_patterns": 4, "training_patterns": 1, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "aphthous ulcer", "distinct_source_patterns": 137, "training_patterns": 91, "test_patterns": 11, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "aplastic anemia", "distinct_source_patterns": 32, "training_patterns": 19, "test_patterns": 6, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "appendicitis", "distinct_source_patterns": 808, "training_patterns": 590, "test_patterns": 77, "test_status": "evaluated", "baseline_top3_errors": 5, "retrained_top3_errors": 3}
+{"disease": "arrhythmia", "distinct_source_patterns": 124, "training_patterns": 84, "test_patterns": 19, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "arthritis of the hip", "distinct_source_patterns": 1210, "training_patterns": 875, "test_patterns": 122, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 2}
+{"disease": "ascending cholangitis", "distinct_source_patterns": 19, "training_patterns": 13, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "asperger syndrome", "distinct_source_patterns": 173, "training_patterns": 118, "test_patterns": 15, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 1}
+{"disease": "aspergillosis", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "asthma", "distinct_source_patterns": 814, "training_patterns": 604, "test_patterns": 60, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 3}
+{"disease": "astigmatism", "distinct_source_patterns": 156, "training_patterns": 100, "test_patterns": 15, "test_status": "evaluated", "baseline_top3_errors": 6, "retrained_top3_errors": 3}
+{"disease": "atelectasis", "distinct_source_patterns": 34, "training_patterns": 26, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "athlete's foot", "distinct_source_patterns": 180, "training_patterns": 123, "test_patterns": 21, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 1}
+{"disease": "atonic bladder", "distinct_source_patterns": 21, "training_patterns": 15, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "atrial fibrillation", "distinct_source_patterns": 68, "training_patterns": 47, "test_patterns": 7, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 1}
+{"disease": "atrial flutter", "distinct_source_patterns": 134, "training_patterns": 94, "test_patterns": 18, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 2}
+{"disease": "atrophic skin condition", "distinct_source_patterns": 283, "training_patterns": 187, "test_patterns": 26, "test_status": "evaluated", "baseline_top3_errors": 4, "retrained_top3_errors": 2}
+{"disease": "atrophic vaginitis", "distinct_source_patterns": 162, "training_patterns": 107, "test_patterns": 26, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "atrophy of the corpus cavernosum", "distinct_source_patterns": 13, "training_patterns": 10, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "attention deficit hyperactivity disorder (adhd)", "distinct_source_patterns": 310, "training_patterns": 226, "test_patterns": 26, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 2}
+{"disease": "autism", "distinct_source_patterns": 306, "training_patterns": 216, "test_patterns": 32, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "autonomic nervous system disorder", "distinct_source_patterns": 19, "training_patterns": 11, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "avascular necrosis", "distinct_source_patterns": 6, "training_patterns": 3, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "balanitis", "distinct_source_patterns": 298, "training_patterns": 207, "test_patterns": 29, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "bell palsy", "distinct_source_patterns": 534, "training_patterns": 374, "test_patterns": 47, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "benign kidney cyst", "distinct_source_patterns": 90, "training_patterns": 55, "test_patterns": 14, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 0}
+{"disease": "benign paroxysmal positional vertical (bppv)", "distinct_source_patterns": 285, "training_patterns": 187, "test_patterns": 37, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "benign prostatic hyperplasia (bph)", "distinct_source_patterns": 1206, "training_patterns": 857, "test_patterns": 111, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 1}
+{"disease": "benign vaginal discharge (leukorrhea)", "distinct_source_patterns": 525, "training_patterns": 362, "test_patterns": 53, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "bipolar disorder", "distinct_source_patterns": 537, "training_patterns": 376, "test_patterns": 50, "test_status": "evaluated", "baseline_top3_errors": 6, "retrained_top3_errors": 3}
+{"disease": "birth trauma", "distinct_source_patterns": 3, "training_patterns": 2, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "bladder cancer", "distinct_source_patterns": 66, "training_patterns": 44, "test_patterns": 7, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "bladder disorder", "distinct_source_patterns": 303, "training_patterns": 215, "test_patterns": 21, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "bladder obstruction", "distinct_source_patterns": 155, "training_patterns": 110, "test_patterns": 19, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 1}
+{"disease": "blepharitis", "distinct_source_patterns": 802, "training_patterns": 553, "test_patterns": 78, "test_status": "evaluated", "baseline_top3_errors": 7, "retrained_top3_errors": 7}
+{"disease": "blepharospasm", "distinct_source_patterns": 3, "training_patterns": 2, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "bone cancer", "distinct_source_patterns": 22, "training_patterns": 17, "test_patterns": 3, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "bone disorder", "distinct_source_patterns": 91, "training_patterns": 67, "test_patterns": 9, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "bone spur of the calcaneous", "distinct_source_patterns": 13, "training_patterns": 8, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "brachial neuritis", "distinct_source_patterns": 824, "training_patterns": 581, "test_patterns": 91, "test_status": "evaluated", "baseline_top3_errors": 6, "retrained_top3_errors": 5}
+{"disease": "brain cancer", "distinct_source_patterns": 140, "training_patterns": 110, "test_patterns": 14, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "breast cancer", "distinct_source_patterns": 6, "training_patterns": 4, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "breast cyst", "distinct_source_patterns": 9, "training_patterns": 4, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "breast infection (mastitis)", "distinct_source_patterns": 309, "training_patterns": 218, "test_patterns": 24, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "broken tooth", "distinct_source_patterns": 80, "training_patterns": 58, "test_patterns": 6, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "bunion", "distinct_source_patterns": 12, "training_patterns": 8, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "burn", "distinct_source_patterns": 30, "training_patterns": 22, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "bursitis", "distinct_source_patterns": 1208, "training_patterns": 828, "test_patterns": 116, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 1}
+{"disease": "callus", "distinct_source_patterns": 322, "training_patterns": 222, "test_patterns": 29, "test_status": "evaluated", "baseline_top3_errors": 4, "retrained_top3_errors": 1}
+{"disease": "carbon monoxide poisoning", "distinct_source_patterns": 37, "training_patterns": 26, "test_patterns": 7, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "carcinoid syndrome", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "cardiac arrest", "distinct_source_patterns": 155, "training_patterns": 105, "test_patterns": 22, "test_status": "evaluated", "baseline_top3_errors": 5, "retrained_top3_errors": 3}
+{"disease": "cardiomyopathy", "distinct_source_patterns": 156, "training_patterns": 108, "test_patterns": 18, "test_status": "evaluated", "baseline_top3_errors": 4, "retrained_top3_errors": 2}
+{"disease": "carpal tunnel syndrome", "distinct_source_patterns": 819, "training_patterns": 577, "test_patterns": 96, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "cat scratch disease", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "cataract", "distinct_source_patterns": 484, "training_patterns": 336, "test_patterns": 58, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 4}
+{"disease": "celiac disease", "distinct_source_patterns": 43, "training_patterns": 29, "test_patterns": 3, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "cellulitis or abscess of mouth", "distinct_source_patterns": 62, "training_patterns": 44, "test_patterns": 6, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "central atherosclerosis", "distinct_source_patterns": 8, "training_patterns": 5, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "central retinal artery or vein occlusion", "distinct_source_patterns": 37, "training_patterns": 21, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "cerebral edema", "distinct_source_patterns": 36, "training_patterns": 25, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "cerebral palsy", "distinct_source_patterns": 47, "training_patterns": 32, "test_patterns": 6, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "cervical cancer", "distinct_source_patterns": 31, "training_patterns": 24, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "cervical disorder", "distinct_source_patterns": 9, "training_patterns": 8, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "cervicitis", "distinct_source_patterns": 184, "training_patterns": 127, "test_patterns": 21, "test_status": "evaluated", "baseline_top3_errors": 4, "retrained_top3_errors": 1}
+{"disease": "chalazion", "distinct_source_patterns": 524, "training_patterns": 388, "test_patterns": 44, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 1}
+{"disease": "chickenpox", "distinct_source_patterns": 37, "training_patterns": 26, "test_patterns": 5, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "chlamydia", "distinct_source_patterns": 47, "training_patterns": 37, "test_patterns": 7, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 2}
+{"disease": "cholecystitis", "distinct_source_patterns": 1204, "training_patterns": 821, "test_patterns": 132, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 4}
+{"disease": "choledocholithiasis", "distinct_source_patterns": 288, "training_patterns": 197, "test_patterns": 38, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "cholesteatoma", "distinct_source_patterns": 6, "training_patterns": 5, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "chondromalacia of the patella", "distinct_source_patterns": 37, "training_patterns": 27, "test_patterns": 3, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "chorioretinitis", "distinct_source_patterns": 22, "training_patterns": 17, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "chronic back pain", "distinct_source_patterns": 805, "training_patterns": 559, "test_patterns": 78, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "chronic constipation", "distinct_source_patterns": 827, "training_patterns": 587, "test_patterns": 98, "test_status": "evaluated", "baseline_top3_errors": 6, "retrained_top3_errors": 6}
+{"disease": "chronic glaucoma", "distinct_source_patterns": 522, "training_patterns": 361, "test_patterns": 54, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 3}
+{"disease": "chronic inflammatory demyelinating polyneuropathy (cidp)", "distinct_source_patterns": 6, "training_patterns": 5, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "chronic kidney disease", "distinct_source_patterns": 8, "training_patterns": 7, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "chronic knee pain", "distinct_source_patterns": 150, "training_patterns": 106, "test_patterns": 13, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "chronic obstructive pulmonary disease (copd)", "distinct_source_patterns": 812, "training_patterns": 578, "test_patterns": 78, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 1}
+{"disease": "chronic otitis media", "distinct_source_patterns": 521, "training_patterns": 376, "test_patterns": 43, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "chronic pain disorder", "distinct_source_patterns": 528, "training_patterns": 367, "test_patterns": 64, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "chronic pancreatitis", "distinct_source_patterns": 149, "training_patterns": 105, "test_patterns": 15, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "chronic rheumatic fever", "distinct_source_patterns": 77, "training_patterns": 44, "test_patterns": 10, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 3}
+{"disease": "chronic sinusitis", "distinct_source_patterns": 507, "training_patterns": 365, "test_patterns": 50, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 1}
+{"disease": "chronic ulcer", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "cirrhosis", "distinct_source_patterns": 163, "training_patterns": 112, "test_patterns": 21, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "coagulation (bleeding) disorder", "distinct_source_patterns": 24, "training_patterns": 12, "test_patterns": 6, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "cold sore", "distinct_source_patterns": 79, "training_patterns": 60, "test_patterns": 7, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "colonic polyp", "distinct_source_patterns": 168, "training_patterns": 113, "test_patterns": 15, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "colorectal cancer", "distinct_source_patterns": 15, "training_patterns": 12, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "common cold", "distinct_source_patterns": 813, "training_patterns": 566, "test_patterns": 99, "test_status": "evaluated", "baseline_top3_errors": 4, "retrained_top3_errors": 3}
+{"disease": "complex regional pain syndrome", "distinct_source_patterns": 1217, "training_patterns": 864, "test_patterns": 116, "test_status": "evaluated", "baseline_top3_errors": 8, "retrained_top3_errors": 10}
+{"disease": "concussion", "distinct_source_patterns": 1191, "training_patterns": 820, "test_patterns": 116, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "conduct disorder", "distinct_source_patterns": 517, "training_patterns": 343, "test_patterns": 59, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 3}
+{"disease": "conductive hearing loss", "distinct_source_patterns": 485, "training_patterns": 332, "test_patterns": 49, "test_status": "evaluated", "baseline_top3_errors": 4, "retrained_top3_errors": 0}
+{"disease": "congenital heart defect", "distinct_source_patterns": 11, "training_patterns": 5, "test_patterns": 3, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "congenital malformation syndrome", "distinct_source_patterns": 6, "training_patterns": 5, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "conjunctivitis", "distinct_source_patterns": 825, "training_patterns": 587, "test_patterns": 92, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 3}
+{"disease": "conjunctivitis due to allergy", "distinct_source_patterns": 1215, "training_patterns": 868, "test_patterns": 124, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 6}
+{"disease": "conjunctivitis due to bacteria", "distinct_source_patterns": 44, "training_patterns": 33, "test_patterns": 7, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 3}
+{"disease": "conjunctivitis due to virus", "distinct_source_patterns": 521, "training_patterns": 363, "test_patterns": 59, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 3}
+{"disease": "connective tissue disorder", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "contact dermatitis", "distinct_source_patterns": 823, "training_patterns": 569, "test_patterns": 90, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 4}
+{"disease": "conversion disorder", "distinct_source_patterns": 7, "training_patterns": 1, "test_patterns": 3, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "cornea infection", "distinct_source_patterns": 816, "training_patterns": 573, "test_patterns": 75, "test_status": "evaluated", "baseline_top3_errors": 9, "retrained_top3_errors": 12}
+{"disease": "corneal abrasion", "distinct_source_patterns": 307, "training_patterns": 215, "test_patterns": 30, "test_status": "evaluated", "baseline_top3_errors": 4, "retrained_top3_errors": 3}
+{"disease": "corneal disorder", "distinct_source_patterns": 524, "training_patterns": 376, "test_patterns": 49, "test_status": "evaluated", "baseline_top3_errors": 9, "retrained_top3_errors": 10}
+{"disease": "coronary atherosclerosis", "distinct_source_patterns": 100, "training_patterns": 68, "test_patterns": 11, "test_status": "evaluated", "baseline_top3_errors": 4, "retrained_top3_errors": 4}
+{"disease": "cranial nerve palsy", "distinct_source_patterns": 172, "training_patterns": 132, "test_patterns": 16, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "crohn disease", "distinct_source_patterns": 273, "training_patterns": 209, "test_patterns": 25, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 3}
+{"disease": "croup", "distinct_source_patterns": 807, "training_patterns": 566, "test_patterns": 82, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 1}
+{"disease": "crushing injury", "distinct_source_patterns": 37, "training_patterns": 29, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "cryptococcosis", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "cryptorchidism", "distinct_source_patterns": 3, "training_patterns": 2, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "cushing syndrome", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "cyst of the eyelid", "distinct_source_patterns": 7, "training_patterns": 5, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "cystic fibrosis", "distinct_source_patterns": 8, "training_patterns": 7, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "cysticercosis", "distinct_source_patterns": 11, "training_patterns": 8, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "cystitis", "distinct_source_patterns": 1219, "training_patterns": 835, "test_patterns": 136, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 9}
+{"disease": "de quervain disease", "distinct_source_patterns": 62, "training_patterns": 39, "test_patterns": 11, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 3}
+{"disease": "decubitus ulcer", "distinct_source_patterns": 8, "training_patterns": 7, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "deep vein thrombosis (dvt)", "distinct_source_patterns": 89, "training_patterns": 63, "test_patterns": 8, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "degenerative disc disease", "distinct_source_patterns": 810, "training_patterns": 554, "test_patterns": 88, "test_status": "evaluated", "baseline_top3_errors": 8, "retrained_top3_errors": 5}
+{"disease": "delirium", "distinct_source_patterns": 460, "training_patterns": 330, "test_patterns": 47, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "dementia", "distinct_source_patterns": 175, "training_patterns": 120, "test_patterns": 21, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "dengue fever", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "dental caries", "distinct_source_patterns": 1185, "training_patterns": 841, "test_patterns": 107, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 1}
+{"disease": "depression", "distinct_source_patterns": 830, "training_patterns": 601, "test_patterns": 83, "test_status": "evaluated", "baseline_top3_errors": 17, "retrained_top3_errors": 19}
+{"disease": "dermatitis due to sun exposure", "distinct_source_patterns": 293, "training_patterns": 221, "test_patterns": 23, "test_status": "evaluated", "baseline_top3_errors": 5, "retrained_top3_errors": 4}
+{"disease": "developmental disability", "distinct_source_patterns": 825, "training_patterns": 574, "test_patterns": 83, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 2}
+{"disease": "deviated nasal septum", "distinct_source_patterns": 488, "training_patterns": 349, "test_patterns": 41, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "diabetes", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "diabetes insipidus", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "diabetic ketoacidosis", "distinct_source_patterns": 526, "training_patterns": 371, "test_patterns": 49, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 0}
+{"disease": "diabetic kidney disease", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "diabetic peripheral neuropathy", "distinct_source_patterns": 294, "training_patterns": 201, "test_patterns": 31, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "diabetic retinopathy", "distinct_source_patterns": 295, "training_patterns": 201, "test_patterns": 35, "test_status": "evaluated", "baseline_top3_errors": 11, "retrained_top3_errors": 9}
+{"disease": "diaper rash", "distinct_source_patterns": 809, "training_patterns": 558, "test_patterns": 96, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "dislocation of the ankle", "distinct_source_patterns": 9, "training_patterns": 8, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "dislocation of the elbow", "distinct_source_patterns": 65, "training_patterns": 49, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "dislocation of the finger", "distinct_source_patterns": 15, "training_patterns": 11, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "dislocation of the foot", "distinct_source_patterns": 3, "training_patterns": 2, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "dislocation of the hip", "distinct_source_patterns": 3, "training_patterns": 2, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "dislocation of the knee", "distinct_source_patterns": 3, "training_patterns": 2, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "dislocation of the patella", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "dislocation of the shoulder", "distinct_source_patterns": 38, "training_patterns": 24, "test_patterns": 6, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "dislocation of the vertebra", "distinct_source_patterns": 11, "training_patterns": 5, "test_patterns": 3, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "dislocation of the wrist", "distinct_source_patterns": 10, "training_patterns": 6, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "dissociative disorder", "distinct_source_patterns": 23, "training_patterns": 17, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "diverticulitis", "distinct_source_patterns": 1214, "training_patterns": 846, "test_patterns": 122, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 4}
+{"disease": "diverticulosis", "distinct_source_patterns": 518, "training_patterns": 367, "test_patterns": 45, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 0}
+{"disease": "down syndrome", "distinct_source_patterns": 39, "training_patterns": 24, "test_patterns": 3, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "drug abuse", "distinct_source_patterns": 471, "training_patterns": 330, "test_patterns": 45, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 3}
+{"disease": "drug abuse (barbiturates)", "distinct_source_patterns": 33, "training_patterns": 20, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "drug abuse (cocaine)", "distinct_source_patterns": 214, "training_patterns": 155, "test_patterns": 24, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "drug abuse (methamphetamine)", "distinct_source_patterns": 155, "training_patterns": 112, "test_patterns": 8, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 1}
+{"disease": "drug abuse (opioids)", "distinct_source_patterns": 486, "training_patterns": 339, "test_patterns": 53, "test_status": "evaluated", "baseline_top3_errors": 10, "retrained_top3_errors": 9}
+{"disease": "drug poisoning due to medication", "distinct_source_patterns": 93, "training_patterns": 68, "test_patterns": 6, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "drug reaction", "distinct_source_patterns": 811, "training_patterns": 563, "test_patterns": 92, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "drug withdrawal", "distinct_source_patterns": 93, "training_patterns": 68, "test_patterns": 12, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 1}
+{"disease": "dry eye of unknown cause", "distinct_source_patterns": 787, "training_patterns": 548, "test_patterns": 94, "test_status": "evaluated", "baseline_top3_errors": 14, "retrained_top3_errors": 21}
+{"disease": "dumping syndrome", "distinct_source_patterns": 3, "training_patterns": 2, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "dyshidrosis", "distinct_source_patterns": 25, "training_patterns": 21, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "dysthymic disorder", "distinct_source_patterns": 317, "training_patterns": 223, "test_patterns": 34, "test_status": "evaluated", "baseline_top3_errors": 5, "retrained_top3_errors": 4}
+{"disease": "ear drum damage", "distinct_source_patterns": 819, "training_patterns": 603, "test_patterns": 74, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 2}
+{"disease": "ear wax impaction", "distinct_source_patterns": 529, "training_patterns": 362, "test_patterns": 58, "test_status": "evaluated", "baseline_top3_errors": 5, "retrained_top3_errors": 3}
+{"disease": "eating disorder", "distinct_source_patterns": 302, "training_patterns": 194, "test_patterns": 26, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "ectopic pregnancy", "distinct_source_patterns": 177, "training_patterns": 123, "test_patterns": 16, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "ectropion", "distinct_source_patterns": 13, "training_patterns": 9, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "eczema", "distinct_source_patterns": 1207, "training_patterns": 861, "test_patterns": 113, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 7}
+{"disease": "edward syndrome", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "emphysema", "distinct_source_patterns": 6, "training_patterns": 4, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "empyema", "distinct_source_patterns": 3, "training_patterns": 2, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "encephalitis", "distinct_source_patterns": 24, "training_patterns": 19, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "endocarditis", "distinct_source_patterns": 33, "training_patterns": 18, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 4, "retrained_top3_errors": 4}
+{"disease": "endometrial cancer", "distinct_source_patterns": 26, "training_patterns": 18, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "endometrial hyperplasia", "distinct_source_patterns": 15, "training_patterns": 10, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "endometriosis", "distinct_source_patterns": 267, "training_patterns": 173, "test_patterns": 29, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "endophthalmitis", "distinct_source_patterns": 37, "training_patterns": 27, "test_patterns": 7, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "envenomation from spider or animal bite", "distinct_source_patterns": 302, "training_patterns": 209, "test_patterns": 39, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "ependymoma", "distinct_source_patterns": 6, "training_patterns": 4, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "epididymitis", "distinct_source_patterns": 320, "training_patterns": 231, "test_patterns": 23, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "epidural hemorrhage", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "epilepsy", "distinct_source_patterns": 56, "training_patterns": 45, "test_patterns": 5, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "erectile dysfunction", "distinct_source_patterns": 478, "training_patterns": 335, "test_patterns": 52, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "erythema multiforme", "distinct_source_patterns": 16, "training_patterns": 12, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "esophageal cancer", "distinct_source_patterns": 19, "training_patterns": 16, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "esophageal varices", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "esophagitis", "distinct_source_patterns": 1215, "training_patterns": 827, "test_patterns": 117, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "essential tremor", "distinct_source_patterns": 74, "training_patterns": 55, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 1}
+{"disease": "eustachian tube dysfunction (ear disorder)", "distinct_source_patterns": 810, "training_patterns": 568, "test_patterns": 90, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 3}
+{"disease": "extrapyramidal effect of drugs", "distinct_source_patterns": 32, "training_patterns": 22, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "eye alignment disorder", "distinct_source_patterns": 289, "training_patterns": 205, "test_patterns": 31, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "factitious disorder", "distinct_source_patterns": 4, "training_patterns": 3, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "female genitalia infection", "distinct_source_patterns": 79, "training_patterns": 63, "test_patterns": 7, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "female infertility of unknown cause", "distinct_source_patterns": 15, "training_patterns": 12, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "fetal alcohol syndrome", "distinct_source_patterns": 3, "training_patterns": 2, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "fibroadenoma", "distinct_source_patterns": 42, "training_patterns": 28, "test_patterns": 6, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "fibrocystic breast disease", "distinct_source_patterns": 7, "training_patterns": 3, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "fibromyalgia", "distinct_source_patterns": 503, "training_patterns": 332, "test_patterns": 56, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 0}
+{"disease": "flat feet", "distinct_source_patterns": 13, "training_patterns": 8, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "floaters", "distinct_source_patterns": 15, "training_patterns": 9, "test_patterns": 3, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 3}
+{"disease": "flu", "distinct_source_patterns": 521, "training_patterns": 385, "test_patterns": 41, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 2}
+{"disease": "fluid overload", "distinct_source_patterns": 171, "training_patterns": 121, "test_patterns": 20, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 1}
+{"disease": "folate deficiency", "distinct_source_patterns": 13, "training_patterns": 10, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "food allergy", "distinct_source_patterns": 285, "training_patterns": 186, "test_patterns": 38, "test_status": "evaluated", "baseline_top3_errors": 4, "retrained_top3_errors": 3}
+{"disease": "foreign body in the ear", "distinct_source_patterns": 18, "training_patterns": 11, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "foreign body in the eye", "distinct_source_patterns": 155, "training_patterns": 107, "test_patterns": 15, "test_status": "evaluated", "baseline_top3_errors": 8, "retrained_top3_errors": 0}
+{"disease": "foreign body in the gastrointestinal tract", "distinct_source_patterns": 45, "training_patterns": 33, "test_patterns": 3, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "foreign body in the nose", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "foreign body in the throat", "distinct_source_patterns": 70, "training_patterns": 44, "test_patterns": 7, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "foreign body in the vagina", "distinct_source_patterns": 4, "training_patterns": 3, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "fracture of the ankle", "distinct_source_patterns": 36, "training_patterns": 24, "test_patterns": 6, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "fracture of the arm", "distinct_source_patterns": 391, "training_patterns": 280, "test_patterns": 36, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "fracture of the facial bones", "distinct_source_patterns": 290, "training_patterns": 212, "test_patterns": 30, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "fracture of the finger", "distinct_source_patterns": 8, "training_patterns": 3, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 1}
+{"disease": "fracture of the foot", "distinct_source_patterns": 14, "training_patterns": 9, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "fracture of the hand", "distinct_source_patterns": 98, "training_patterns": 71, "test_patterns": 11, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "fracture of the jaw", "distinct_source_patterns": 33, "training_patterns": 26, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "fracture of the leg", "distinct_source_patterns": 531, "training_patterns": 355, "test_patterns": 60, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "fracture of the neck", "distinct_source_patterns": 23, "training_patterns": 14, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "fracture of the patella", "distinct_source_patterns": 32, "training_patterns": 24, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "fracture of the pelvis", "distinct_source_patterns": 86, "training_patterns": 55, "test_patterns": 6, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "fracture of the rib", "distinct_source_patterns": 791, "training_patterns": 562, "test_patterns": 81, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "fracture of the shoulder", "distinct_source_patterns": 83, "training_patterns": 52, "test_patterns": 8, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "fracture of the skull", "distinct_source_patterns": 17, "training_patterns": 16, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "fracture of the vertebra", "distinct_source_patterns": 156, "training_patterns": 113, "test_patterns": 8, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "friedrich ataxia", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "frostbite", "distinct_source_patterns": 3, "training_patterns": 2, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "fungal infection of the hair", "distinct_source_patterns": 1212, "training_patterns": 868, "test_patterns": 110, "test_status": "evaluated", "baseline_top3_errors": 12, "retrained_top3_errors": 17}
+{"disease": "fungal infection of the skin", "distinct_source_patterns": 533, "training_patterns": 369, "test_patterns": 59, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 3}
+{"disease": "g6pd enzyme deficiency", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "galactorrhea of unknown cause", "distinct_source_patterns": 8, "training_patterns": 7, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "gallstone", "distinct_source_patterns": 812, "training_patterns": 555, "test_patterns": 83, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "ganglion cyst", "distinct_source_patterns": 530, "training_patterns": 374, "test_patterns": 43, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "gas gangrene", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "gastritis", "distinct_source_patterns": 527, "training_patterns": 351, "test_patterns": 57, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "gastroduodenal ulcer", "distinct_source_patterns": 526, "training_patterns": 368, "test_patterns": 53, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "gastroesophageal reflux disease (gerd)", "distinct_source_patterns": 302, "training_patterns": 197, "test_patterns": 28, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "gastrointestinal hemorrhage", "distinct_source_patterns": 1214, "training_patterns": 823, "test_patterns": 110, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 2}
+{"disease": "gastroparesis", "distinct_source_patterns": 74, "training_patterns": 59, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "genital herpes", "distinct_source_patterns": 81, "training_patterns": 58, "test_patterns": 6, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "gestational diabetes", "distinct_source_patterns": 17, "training_patterns": 10, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "glaucoma", "distinct_source_patterns": 313, "training_patterns": 222, "test_patterns": 25, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 0}
+{"disease": "glucocorticoid deficiency", "distinct_source_patterns": 4, "training_patterns": 2, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "goiter", "distinct_source_patterns": 19, "training_patterns": 13, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "gonorrhea", "distinct_source_patterns": 40, "training_patterns": 24, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "gout", "distinct_source_patterns": 1211, "training_patterns": 854, "test_patterns": 131, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 1}
+{"disease": "granuloma inguinale", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "graves disease", "distinct_source_patterns": 92, "training_patterns": 69, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "guillain barre syndrome", "distinct_source_patterns": 13, "training_patterns": 7, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "gum disease", "distinct_source_patterns": 803, "training_patterns": 560, "test_patterns": 61, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "gynecomastia", "distinct_source_patterns": 65, "training_patterns": 47, "test_patterns": 3, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "hammer toe", "distinct_source_patterns": 8, "training_patterns": 5, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "hashimoto thyroiditis", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "head and neck cancer", "distinct_source_patterns": 166, "training_patterns": 117, "test_patterns": 15, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "head injury", "distinct_source_patterns": 129, "training_patterns": 94, "test_patterns": 8, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 1}
+{"disease": "headache after lumbar puncture", "distinct_source_patterns": 77, "training_patterns": 54, "test_patterns": 6, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "heart attack", "distinct_source_patterns": 810, "training_patterns": 573, "test_patterns": 67, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 4}
+{"disease": "heart block", "distinct_source_patterns": 476, "training_patterns": 329, "test_patterns": 53, "test_status": "evaluated", "baseline_top3_errors": 8, "retrained_top3_errors": 6}
+{"disease": "heart contusion", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "heart failure", "distinct_source_patterns": 813, "training_patterns": 588, "test_patterns": 80, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "heat exhaustion", "distinct_source_patterns": 138, "training_patterns": 91, "test_patterns": 22, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 0}
+{"disease": "heat stroke", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "hemangioma", "distinct_source_patterns": 514, "training_patterns": 363, "test_patterns": 56, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 3}
+{"disease": "hemarthrosis", "distinct_source_patterns": 6, "training_patterns": 5, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "hematoma", "distinct_source_patterns": 15, "training_patterns": 12, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "hemiplegia", "distinct_source_patterns": 310, "training_patterns": 200, "test_patterns": 44, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "hemochromatosis", "distinct_source_patterns": 3, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "hemolytic anemia", "distinct_source_patterns": 8, "training_patterns": 5, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "hemophilia", "distinct_source_patterns": 8, "training_patterns": 6, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "hemorrhoids", "distinct_source_patterns": 818, "training_patterns": 585, "test_patterns": 70, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "hepatic encephalopathy", "distinct_source_patterns": 19, "training_patterns": 9, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "hepatitis due to a toxin", "distinct_source_patterns": 163, "training_patterns": 109, "test_patterns": 19, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "herniated disk", "distinct_source_patterns": 828, "training_patterns": 592, "test_patterns": 81, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "herpangina", "distinct_source_patterns": 302, "training_patterns": 215, "test_patterns": 27, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "hiatal hernia", "distinct_source_patterns": 815, "training_patterns": 564, "test_patterns": 87, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 2}
+{"disease": "hidradenitis suppurativa", "distinct_source_patterns": 36, "training_patterns": 28, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "high blood pressure", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "hirschsprung disease", "distinct_source_patterns": 4, "training_patterns": 3, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "hirsutism", "distinct_source_patterns": 7, "training_patterns": 2, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "histoplasmosis", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "hormone disorder", "distinct_source_patterns": 10, "training_patterns": 4, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "hpv", "distinct_source_patterns": 3, "training_patterns": 2, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "human immunodeficiency virus infection (hiv)", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "huntington disease", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "hydatidiform mole", "distinct_source_patterns": 18, "training_patterns": 12, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "hydrocele of the testicle", "distinct_source_patterns": 140, "training_patterns": 109, "test_patterns": 15, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "hydrocephalus", "distinct_source_patterns": 72, "training_patterns": 54, "test_patterns": 6, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "hydronephrosis", "distinct_source_patterns": 165, "training_patterns": 114, "test_patterns": 17, "test_status": "evaluated", "baseline_top3_errors": 4, "retrained_top3_errors": 3}
+{"disease": "hypercalcemia", "distinct_source_patterns": 6, "training_patterns": 5, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "hypercholesterolemia", "distinct_source_patterns": 8, "training_patterns": 6, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "hyperemesis gravidarum", "distinct_source_patterns": 815, "training_patterns": 591, "test_patterns": 76, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "hypergammaglobulinemia", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "hyperhidrosis", "distinct_source_patterns": 12, "training_patterns": 6, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "hyperkalemia", "distinct_source_patterns": 503, "training_patterns": 343, "test_patterns": 64, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "hyperlipidemia", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "hypernatremia", "distinct_source_patterns": 18, "training_patterns": 16, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "hyperopia", "distinct_source_patterns": 36, "training_patterns": 27, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "hyperosmotic hyperketotic state", "distinct_source_patterns": 3, "training_patterns": 2, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "hypertension of pregnancy", "distinct_source_patterns": 36, "training_patterns": 19, "test_patterns": 3, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "hypertensive heart disease", "distinct_source_patterns": 804, "training_patterns": 567, "test_patterns": 74, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 2}
+{"disease": "hypertrophic obstructive cardiomyopathy (hocm)", "distinct_source_patterns": 4, "training_patterns": 3, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "hypocalcemia", "distinct_source_patterns": 13, "training_patterns": 8, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "hypoglycemia", "distinct_source_patterns": 1215, "training_patterns": 862, "test_patterns": 123, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 1}
+{"disease": "hypokalemia", "distinct_source_patterns": 387, "training_patterns": 264, "test_patterns": 44, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "hyponatremia", "distinct_source_patterns": 312, "training_patterns": 210, "test_patterns": 35, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "hypothermia", "distinct_source_patterns": 6, "training_patterns": 5, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "hypothyroidism", "distinct_source_patterns": 33, "training_patterns": 20, "test_patterns": 5, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "hypovolemia", "distinct_source_patterns": 287, "training_patterns": 194, "test_patterns": 28, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "idiopathic absence of menstruation", "distinct_source_patterns": 292, "training_patterns": 209, "test_patterns": 33, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "idiopathic excessive menstruation", "distinct_source_patterns": 832, "training_patterns": 579, "test_patterns": 87, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "idiopathic infrequent menstruation", "distinct_source_patterns": 10, "training_patterns": 6, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "idiopathic irregular menstrual cycle", "distinct_source_patterns": 815, "training_patterns": 568, "test_patterns": 72, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 1}
+{"disease": "idiopathic nonmenstrual bleeding", "distinct_source_patterns": 25, "training_patterns": 17, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "idiopathic painful menstruation", "distinct_source_patterns": 805, "training_patterns": 564, "test_patterns": 65, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 4}
+{"disease": "ileus", "distinct_source_patterns": 292, "training_patterns": 195, "test_patterns": 33, "test_status": "evaluated", "baseline_top3_errors": 5, "retrained_top3_errors": 1}
+{"disease": "impetigo", "distinct_source_patterns": 523, "training_patterns": 342, "test_patterns": 56, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "impulse control disorder", "distinct_source_patterns": 167, "training_patterns": 114, "test_patterns": 13, "test_status": "evaluated", "baseline_top3_errors": 6, "retrained_top3_errors": 4}
+{"disease": "indigestion", "distinct_source_patterns": 291, "training_patterns": 197, "test_patterns": 28, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 0}
+{"disease": "induced abortion", "distinct_source_patterns": 157, "training_patterns": 105, "test_patterns": 19, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "infection of open wound", "distinct_source_patterns": 7, "training_patterns": 3, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "infectious gastroenteritis", "distinct_source_patterns": 1212, "training_patterns": 829, "test_patterns": 118, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 6}
+{"disease": "ingrown toe nail", "distinct_source_patterns": 469, "training_patterns": 333, "test_patterns": 53, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "inguinal hernia", "distinct_source_patterns": 373, "training_patterns": 257, "test_patterns": 28, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "injury of the ankle", "distinct_source_patterns": 132, "training_patterns": 84, "test_patterns": 20, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "injury to internal organ", "distinct_source_patterns": 34, "training_patterns": 28, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "injury to the abdomen", "distinct_source_patterns": 14, "training_patterns": 10, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "injury to the arm", "distinct_source_patterns": 1209, "training_patterns": 825, "test_patterns": 127, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "injury to the face", "distinct_source_patterns": 279, "training_patterns": 208, "test_patterns": 19, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "injury to the finger", "distinct_source_patterns": 5, "training_patterns": 4, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "injury to the hand", "distinct_source_patterns": 71, "training_patterns": 52, "test_patterns": 3, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "injury to the hip", "distinct_source_patterns": 8, "training_patterns": 5, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "injury to the knee", "distinct_source_patterns": 20, "training_patterns": 8, "test_patterns": 5, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "injury to the leg", "distinct_source_patterns": 1206, "training_patterns": 827, "test_patterns": 119, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "injury to the shoulder", "distinct_source_patterns": 317, "training_patterns": 216, "test_patterns": 42, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "injury to the spinal cord", "distinct_source_patterns": 8, "training_patterns": 6, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "injury to the trunk", "distinct_source_patterns": 803, "training_patterns": 561, "test_patterns": 79, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "insect bite", "distinct_source_patterns": 516, "training_patterns": 381, "test_patterns": 47, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "insulin overdose", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "interstitial lung disease", "distinct_source_patterns": 336, "training_patterns": 249, "test_patterns": 29, "test_status": "evaluated", "baseline_top3_errors": 4, "retrained_top3_errors": 1}
+{"disease": "intertrigo (skin condition)", "distinct_source_patterns": 42, "training_patterns": 30, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 4, "retrained_top3_errors": 4}
+{"disease": "intestinal cancer", "distinct_source_patterns": 16, "training_patterns": 14, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "intestinal disease", "distinct_source_patterns": 186, "training_patterns": 145, "test_patterns": 11, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 0}
+{"disease": "intestinal malabsorption", "distinct_source_patterns": 66, "training_patterns": 48, "test_patterns": 8, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "intestinal obstruction", "distinct_source_patterns": 288, "training_patterns": 200, "test_patterns": 24, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 1}
+{"disease": "intracerebral hemorrhage", "distinct_source_patterns": 466, "training_patterns": 327, "test_patterns": 55, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "intracranial abscess", "distinct_source_patterns": 3, "training_patterns": 2, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "intracranial hemorrhage", "distinct_source_patterns": 151, "training_patterns": 106, "test_patterns": 16, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 0}
+{"disease": "intussusception", "distinct_source_patterns": 3, "training_patterns": 2, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "iridocyclitis", "distinct_source_patterns": 301, "training_patterns": 217, "test_patterns": 33, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 1}
+{"disease": "iron deficiency anemia", "distinct_source_patterns": 530, "training_patterns": 371, "test_patterns": 42, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "irritable bowel syndrome", "distinct_source_patterns": 323, "training_patterns": 219, "test_patterns": 33, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "ischemia of the bowel", "distinct_source_patterns": 97, "training_patterns": 69, "test_patterns": 13, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 1}
+{"disease": "ischemic heart disease", "distinct_source_patterns": 797, "training_patterns": 539, "test_patterns": 90, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 4}
+{"disease": "itching of unknown cause", "distinct_source_patterns": 312, "training_patterns": 228, "test_patterns": 19, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "jaw disorder", "distinct_source_patterns": 168, "training_patterns": 125, "test_patterns": 15, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "joint effusion", "distinct_source_patterns": 292, "training_patterns": 202, "test_patterns": 22, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "juvenile rheumatoid arthritis", "distinct_source_patterns": 13, "training_patterns": 9, "test_patterns": 3, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "kaposi sarcoma", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "kidney cancer", "distinct_source_patterns": 24, "training_patterns": 21, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "kidney disease due to longstanding hypertension", "distinct_source_patterns": 7, "training_patterns": 3, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "kidney failure", "distinct_source_patterns": 161, "training_patterns": 108, "test_patterns": 16, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 3}
+{"disease": "kidney stone", "distinct_source_patterns": 792, "training_patterns": 542, "test_patterns": 82, "test_status": "evaluated", "baseline_top3_errors": 5, "retrained_top3_errors": 4}
+{"disease": "knee ligament or meniscus tear", "distinct_source_patterns": 64, "training_patterns": 42, "test_patterns": 8, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "labyrinthitis", "distinct_source_patterns": 504, "training_patterns": 339, "test_patterns": 63, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 1}
+{"disease": "lactose intolerance", "distinct_source_patterns": 41, "training_patterns": 27, "test_patterns": 5, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "laryngitis", "distinct_source_patterns": 522, "training_patterns": 348, "test_patterns": 55, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "lateral epicondylitis (tennis elbow)", "distinct_source_patterns": 175, "training_patterns": 114, "test_patterns": 21, "test_status": "evaluated", "baseline_top3_errors": 5, "retrained_top3_errors": 2}
+{"disease": "leukemia", "distinct_source_patterns": 6, "training_patterns": 5, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "lewy body dementia", "distinct_source_patterns": 23, "training_patterns": 15, "test_patterns": 3, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 3}
+{"disease": "lice", "distinct_source_patterns": 14, "training_patterns": 12, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "lichen planus", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "lichen simplex", "distinct_source_patterns": 18, "training_patterns": 13, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "lipoma", "distinct_source_patterns": 517, "training_patterns": 371, "test_patterns": 49, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "liver cancer", "distinct_source_patterns": 18, "training_patterns": 14, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "liver disease", "distinct_source_patterns": 1209, "training_patterns": 834, "test_patterns": 144, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 1}
+{"disease": "lumbago", "distinct_source_patterns": 69, "training_patterns": 41, "test_patterns": 11, "test_status": "evaluated", "baseline_top3_errors": 4, "retrained_top3_errors": 4}
+{"disease": "lung cancer", "distinct_source_patterns": 47, "training_patterns": 28, "test_patterns": 9, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "lung contusion", "distinct_source_patterns": 6, "training_patterns": 5, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "lyme disease", "distinct_source_patterns": 86, "training_patterns": 59, "test_patterns": 11, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "lymphadenitis", "distinct_source_patterns": 290, "training_patterns": 201, "test_patterns": 29, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 1}
+{"disease": "lymphangitis", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "lymphedema", "distinct_source_patterns": 315, "training_patterns": 229, "test_patterns": 23, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "lymphogranuloma venereum", "distinct_source_patterns": 5, "training_patterns": 2, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "lymphoma", "distinct_source_patterns": 41, "training_patterns": 27, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "macular degeneration", "distinct_source_patterns": 817, "training_patterns": 601, "test_patterns": 76, "test_status": "evaluated", "baseline_top3_errors": 8, "retrained_top3_errors": 11}
+{"disease": "magnesium deficiency", "distinct_source_patterns": 7, "training_patterns": 5, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "malaria", "distinct_source_patterns": 5, "training_patterns": 4, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "male genitalia infection", "distinct_source_patterns": 40, "training_patterns": 28, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "malignant hypertension", "distinct_source_patterns": 83, "training_patterns": 57, "test_patterns": 9, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "marijuana abuse", "distinct_source_patterns": 1210, "training_patterns": 827, "test_patterns": 122, "test_status": "evaluated", "baseline_top3_errors": 10, "retrained_top3_errors": 17}
+{"disease": "mastectomy", "distinct_source_patterns": 4, "training_patterns": 3, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "mastoiditis", "distinct_source_patterns": 43, "training_patterns": 28, "test_patterns": 5, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "meckel diverticulum", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "melanoma", "distinct_source_patterns": 156, "training_patterns": 118, "test_patterns": 17, "test_status": "evaluated", "baseline_top3_errors": 5, "retrained_top3_errors": 3}
+{"disease": "meniere disease", "distinct_source_patterns": 160, "training_patterns": 109, "test_patterns": 24, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 1}
+{"disease": "meningioma", "distinct_source_patterns": 7, "training_patterns": 4, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "meningitis", "distinct_source_patterns": 159, "training_patterns": 111, "test_patterns": 15, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "menopause", "distinct_source_patterns": 28, "training_patterns": 19, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "metabolic disorder", "distinct_source_patterns": 9, "training_patterns": 8, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "metastatic cancer", "distinct_source_patterns": 19, "training_patterns": 15, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "migraine", "distinct_source_patterns": 203, "training_patterns": 136, "test_patterns": 15, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "missed abortion", "distinct_source_patterns": 260, "training_patterns": 190, "test_patterns": 27, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "mitral valve disease", "distinct_source_patterns": 304, "training_patterns": 222, "test_patterns": 27, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 0}
+{"disease": "mittelschmerz", "distinct_source_patterns": 29, "training_patterns": 20, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "molluscum contagiosum", "distinct_source_patterns": 313, "training_patterns": 223, "test_patterns": 23, "test_status": "evaluated", "baseline_top3_errors": 4, "retrained_top3_errors": 1}
+{"disease": "mononeuritis", "distinct_source_patterns": 530, "training_patterns": 355, "test_patterns": 58, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "mononucleosis", "distinct_source_patterns": 159, "training_patterns": 116, "test_patterns": 15, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "moyamoya disease", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "mucositis", "distinct_source_patterns": 156, "training_patterns": 115, "test_patterns": 18, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "multiple myeloma", "distinct_source_patterns": 19, "training_patterns": 10, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "multiple sclerosis", "distinct_source_patterns": 825, "training_patterns": 584, "test_patterns": 73, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 1}
+{"disease": "mumps", "distinct_source_patterns": 8, "training_patterns": 6, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "muscle spasm", "distinct_source_patterns": 522, "training_patterns": 352, "test_patterns": 56, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "muscular dystrophy", "distinct_source_patterns": 12, "training_patterns": 11, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "myasthenia gravis", "distinct_source_patterns": 50, "training_patterns": 38, "test_patterns": 7, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "myelodysplastic syndrome", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "myocarditis", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "myoclonus", "distinct_source_patterns": 6, "training_patterns": 4, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "myopia", "distinct_source_patterns": 292, "training_patterns": 226, "test_patterns": 24, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "myositis", "distinct_source_patterns": 41, "training_patterns": 28, "test_patterns": 5, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "narcolepsy", "distinct_source_patterns": 79, "training_patterns": 52, "test_patterns": 9, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 1}
+{"disease": "nasal polyp", "distinct_source_patterns": 164, "training_patterns": 110, "test_patterns": 17, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "necrotizing fasciitis", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "neonatal jaundice", "distinct_source_patterns": 17, "training_patterns": 14, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "nerve impingement near the shoulder", "distinct_source_patterns": 159, "training_patterns": 116, "test_patterns": 10, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "neuralgia", "distinct_source_patterns": 529, "training_patterns": 346, "test_patterns": 68, "test_status": "evaluated", "baseline_top3_errors": 9, "retrained_top3_errors": 2}
+{"disease": "neurofibromatosis", "distinct_source_patterns": 9, "training_patterns": 6, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "neuropathy due to drugs", "distinct_source_patterns": 12, "training_patterns": 10, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "neurosis", "distinct_source_patterns": 801, "training_patterns": 558, "test_patterns": 83, "test_status": "evaluated", "baseline_top3_errors": 10, "retrained_top3_errors": 9}
+{"disease": "nonalcoholic liver disease (nash)", "distinct_source_patterns": 18, "training_patterns": 11, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "noninfectious gastroenteritis", "distinct_source_patterns": 1206, "training_patterns": 869, "test_patterns": 103, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 2}
+{"disease": "normal pressure hydrocephalus", "distinct_source_patterns": 7, "training_patterns": 3, "test_patterns": 3, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 0}
+{"disease": "nose disorder", "distinct_source_patterns": 1218, "training_patterns": 857, "test_patterns": 129, "test_status": "evaluated", "baseline_top3_errors": 5, "retrained_top3_errors": 7}
+{"disease": "obesity", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "obsessive compulsive disorder (ocd)", "distinct_source_patterns": 286, "training_patterns": 214, "test_patterns": 25, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 2}
+{"disease": "obstructive sleep apnea (osa)", "distinct_source_patterns": 1196, "training_patterns": 821, "test_patterns": 131, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "omphalitis", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "onychomycosis", "distinct_source_patterns": 309, "training_patterns": 228, "test_patterns": 32, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "open wound due to trauma", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "open wound from surgical incision", "distinct_source_patterns": 4, "training_patterns": 3, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "open wound of the abdomen", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "open wound of the arm", "distinct_source_patterns": 7, "training_patterns": 2, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "open wound of the back", "distinct_source_patterns": 6, "training_patterns": 5, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "open wound of the cheek", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "open wound of the chest", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "open wound of the ear", "distinct_source_patterns": 17, "training_patterns": 14, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "open wound of the eye", "distinct_source_patterns": 16, "training_patterns": 11, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "open wound of the face", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "open wound of the finger", "distinct_source_patterns": 4, "training_patterns": 3, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "open wound of the foot", "distinct_source_patterns": 27, "training_patterns": 17, "test_patterns": 3, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "open wound of the hand", "distinct_source_patterns": 4, "training_patterns": 3, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "open wound of the head", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "open wound of the jaw", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "open wound of the knee", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "open wound of the lip", "distinct_source_patterns": 12, "training_patterns": 10, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "open wound of the mouth", "distinct_source_patterns": 29, "training_patterns": 18, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "open wound of the neck", "distinct_source_patterns": 15, "training_patterns": 12, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "open wound of the nose", "distinct_source_patterns": 8, "training_patterns": 5, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "open wound of the shoulder", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "oppositional disorder", "distinct_source_patterns": 389, "training_patterns": 267, "test_patterns": 49, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "optic neuritis", "distinct_source_patterns": 5, "training_patterns": 4, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "oral leukoplakia", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "oral mucosal lesion", "distinct_source_patterns": 492, "training_patterns": 319, "test_patterns": 74, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 1}
+{"disease": "oral thrush (yeast infection)", "distinct_source_patterns": 529, "training_patterns": 351, "test_patterns": 53, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "orbital cellulitis", "distinct_source_patterns": 80, "training_patterns": 58, "test_patterns": 6, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "orthostatic hypotension", "distinct_source_patterns": 146, "training_patterns": 99, "test_patterns": 19, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "osteoarthritis", "distinct_source_patterns": 796, "training_patterns": 568, "test_patterns": 60, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "osteochondroma", "distinct_source_patterns": 82, "training_patterns": 58, "test_patterns": 8, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "osteochondrosis", "distinct_source_patterns": 42, "training_patterns": 30, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "osteomyelitis", "distinct_source_patterns": 75, "training_patterns": 55, "test_patterns": 8, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "osteoporosis", "distinct_source_patterns": 272, "training_patterns": 202, "test_patterns": 22, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "otitis externa (swimmer's ear)", "distinct_source_patterns": 808, "training_patterns": 578, "test_patterns": 77, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 2}
+{"disease": "otitis media", "distinct_source_patterns": 807, "training_patterns": 556, "test_patterns": 78, "test_status": "evaluated", "baseline_top3_errors": 6, "retrained_top3_errors": 6}
+{"disease": "otosclerosis", "distinct_source_patterns": 3, "training_patterns": 2, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "ovarian cancer", "distinct_source_patterns": 9, "training_patterns": 8, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "ovarian cyst", "distinct_source_patterns": 293, "training_patterns": 209, "test_patterns": 30, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 0}
+{"disease": "ovarian torsion", "distinct_source_patterns": 34, "training_patterns": 26, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "overflow incontinence", "distinct_source_patterns": 81, "training_patterns": 59, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "pain after an operation", "distinct_source_patterns": 806, "training_patterns": 546, "test_patterns": 92, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 4}
+{"disease": "pain disorder affecting the neck", "distinct_source_patterns": 266, "training_patterns": 189, "test_patterns": 21, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "pancreatic cancer", "distinct_source_patterns": 84, "training_patterns": 56, "test_patterns": 11, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "panic attack", "distinct_source_patterns": 67, "training_patterns": 43, "test_patterns": 8, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "panic disorder", "distinct_source_patterns": 810, "training_patterns": 563, "test_patterns": 80, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "parasitic disease", "distinct_source_patterns": 27, "training_patterns": 19, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "parathyroid adenoma", "distinct_source_patterns": 8, "training_patterns": 3, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "parkinson disease", "distinct_source_patterns": 315, "training_patterns": 211, "test_patterns": 41, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "paronychia", "distinct_source_patterns": 277, "training_patterns": 193, "test_patterns": 39, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "paroxysmal supraventricular tachycardia", "distinct_source_patterns": 261, "training_patterns": 172, "test_patterns": 29, "test_status": "evaluated", "baseline_top3_errors": 6, "retrained_top3_errors": 2}
+{"disease": "paroxysmal ventricular tachycardia", "distinct_source_patterns": 517, "training_patterns": 350, "test_patterns": 57, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "pelvic fistula", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "pelvic inflammatory disease", "distinct_source_patterns": 804, "training_patterns": 573, "test_patterns": 67, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 2}
+{"disease": "pelvic organ prolapse", "distinct_source_patterns": 291, "training_patterns": 208, "test_patterns": 24, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "pemphigus", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "pericarditis", "distinct_source_patterns": 38, "training_patterns": 22, "test_patterns": 6, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "peripheral arterial disease", "distinct_source_patterns": 101, "training_patterns": 66, "test_patterns": 10, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "peripheral arterial embolism", "distinct_source_patterns": 47, "training_patterns": 30, "test_patterns": 7, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "peripheral nerve disorder", "distinct_source_patterns": 1215, "training_patterns": 843, "test_patterns": 135, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "perirectal infection", "distinct_source_patterns": 41, "training_patterns": 34, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "peritonitis", "distinct_source_patterns": 179, "training_patterns": 137, "test_patterns": 14, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "peritonsillar abscess", "distinct_source_patterns": 85, "training_patterns": 60, "test_patterns": 9, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "persistent vomiting of unknown cause", "distinct_source_patterns": 87, "training_patterns": 61, "test_patterns": 13, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "personality disorder", "distinct_source_patterns": 816, "training_patterns": 577, "test_patterns": 70, "test_status": "evaluated", "baseline_top3_errors": 10, "retrained_top3_errors": 12}
+{"disease": "peyronie disease", "distinct_source_patterns": 12, "training_patterns": 7, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "pharyngitis", "distinct_source_patterns": 11, "training_patterns": 5, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "phimosis", "distinct_source_patterns": 35, "training_patterns": 24, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "pilonidal cyst", "distinct_source_patterns": 168, "training_patterns": 122, "test_patterns": 16, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "pinguecula", "distinct_source_patterns": 5, "training_patterns": 4, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "pinworm infection", "distinct_source_patterns": 36, "training_patterns": 26, "test_patterns": 6, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "pituitary adenoma", "distinct_source_patterns": 10, "training_patterns": 9, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "pituitary disorder", "distinct_source_patterns": 10, "training_patterns": 5, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "pityriasis rosea", "distinct_source_patterns": 41, "training_patterns": 26, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "placenta previa", "distinct_source_patterns": 5, "training_patterns": 3, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "placental abruption", "distinct_source_patterns": 4, "training_patterns": 3, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "plantar fasciitis", "distinct_source_patterns": 87, "training_patterns": 63, "test_patterns": 14, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "pleural effusion", "distinct_source_patterns": 480, "training_patterns": 338, "test_patterns": 58, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 1}
+{"disease": "pneumoconiosis", "distinct_source_patterns": 6, "training_patterns": 5, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "pneumonia", "distinct_source_patterns": 1212, "training_patterns": 831, "test_patterns": 132, "test_status": "evaluated", "baseline_top3_errors": 14, "retrained_top3_errors": 16}
+{"disease": "pneumothorax", "distinct_source_patterns": 155, "training_patterns": 97, "test_patterns": 18, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "poisoning due to analgesics", "distinct_source_patterns": 35, "training_patterns": 28, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "poisoning due to anticonvulsants", "distinct_source_patterns": 10, "training_patterns": 6, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "poisoning due to antidepressants", "distinct_source_patterns": 8, "training_patterns": 6, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "poisoning due to antihypertensives", "distinct_source_patterns": 3, "training_patterns": 2, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "poisoning due to antimicrobial drugs", "distinct_source_patterns": 34, "training_patterns": 24, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "poisoning due to antipsychotics", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "poisoning due to ethylene glycol", "distinct_source_patterns": 7, "training_patterns": 3, "test_patterns": 3, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "poisoning due to gas", "distinct_source_patterns": 69, "training_patterns": 48, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "poisoning due to opioids", "distinct_source_patterns": 3, "training_patterns": 2, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "poisoning due to sedatives", "distinct_source_patterns": 46, "training_patterns": 34, "test_patterns": 3, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "polycystic kidney disease", "distinct_source_patterns": 118, "training_patterns": 75, "test_patterns": 11, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "polycystic ovarian syndrome (pcos)", "distinct_source_patterns": 148, "training_patterns": 111, "test_patterns": 10, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "polycythemia vera", "distinct_source_patterns": 14, "training_patterns": 6, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "polymyalgia rheumatica", "distinct_source_patterns": 47, "training_patterns": 31, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "post-traumatic stress disorder (ptsd)", "distinct_source_patterns": 492, "training_patterns": 350, "test_patterns": 42, "test_status": "evaluated", "baseline_top3_errors": 11, "retrained_top3_errors": 6}
+{"disease": "postoperative infection", "distinct_source_patterns": 42, "training_patterns": 29, "test_patterns": 5, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "postpartum depression", "distinct_source_patterns": 306, "training_patterns": 209, "test_patterns": 32, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "preeclampsia", "distinct_source_patterns": 204, "training_patterns": 140, "test_patterns": 23, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "pregnancy", "distinct_source_patterns": 13, "training_patterns": 10, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "premature atrial contractions (pacs)", "distinct_source_patterns": 81, "training_patterns": 60, "test_patterns": 9, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "premature ovarian failure", "distinct_source_patterns": 17, "training_patterns": 11, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "premature rupture of amniotic membrane", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "premature ventricular contractions (pvcs)", "distinct_source_patterns": 159, "training_patterns": 110, "test_patterns": 22, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 2}
+{"disease": "premenstrual tension syndrome", "distinct_source_patterns": 42, "training_patterns": 27, "test_patterns": 7, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "presbyacusis", "distinct_source_patterns": 23, "training_patterns": 16, "test_patterns": 5, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "presbyopia", "distinct_source_patterns": 70, "training_patterns": 51, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "priapism", "distinct_source_patterns": 4, "training_patterns": 3, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "primary immunodeficiency", "distinct_source_patterns": 13, "training_patterns": 8, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "primary insomnia", "distinct_source_patterns": 77, "training_patterns": 55, "test_patterns": 11, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 3}
+{"disease": "primary kidney disease", "distinct_source_patterns": 16, "training_patterns": 13, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "primary thrombocythemia", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "problem during pregnancy", "distinct_source_patterns": 820, "training_patterns": 561, "test_patterns": 90, "test_status": "evaluated", "baseline_top3_errors": 4, "retrained_top3_errors": 2}
+{"disease": "prostate cancer", "distinct_source_patterns": 104, "training_patterns": 70, "test_patterns": 15, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "prostatitis", "distinct_source_patterns": 510, "training_patterns": 356, "test_patterns": 51, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 1}
+{"disease": "protein deficiency", "distinct_source_patterns": 16, "training_patterns": 12, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "pseudohypoparathyroidism", "distinct_source_patterns": 6, "training_patterns": 4, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "pseudotumor cerebri", "distinct_source_patterns": 16, "training_patterns": 10, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "psoriasis", "distinct_source_patterns": 825, "training_patterns": 569, "test_patterns": 78, "test_status": "evaluated", "baseline_top3_errors": 6, "retrained_top3_errors": 6}
+{"disease": "psychosexual disorder", "distinct_source_patterns": 87, "training_patterns": 62, "test_patterns": 13, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "psychotic disorder", "distinct_source_patterns": 802, "training_patterns": 555, "test_patterns": 95, "test_status": "evaluated", "baseline_top3_errors": 9, "retrained_top3_errors": 10}
+{"disease": "pterygium", "distinct_source_patterns": 76, "training_patterns": 51, "test_patterns": 10, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 1}
+{"disease": "pulmonary congestion", "distinct_source_patterns": 304, "training_patterns": 190, "test_patterns": 32, "test_status": "evaluated", "baseline_top3_errors": 5, "retrained_top3_errors": 4}
+{"disease": "pulmonary embolism", "distinct_source_patterns": 791, "training_patterns": 554, "test_patterns": 80, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "pulmonary eosinophilia", "distinct_source_patterns": 84, "training_patterns": 60, "test_patterns": 9, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "pulmonary fibrosis", "distinct_source_patterns": 67, "training_patterns": 50, "test_patterns": 7, "test_status": "evaluated", "baseline_top3_errors": 5, "retrained_top3_errors": 3}
+{"disease": "pulmonary hypertension", "distinct_source_patterns": 284, "training_patterns": 206, "test_patterns": 26, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "pulmonic valve disease", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "pyelonephritis", "distinct_source_patterns": 803, "training_patterns": 575, "test_patterns": 70, "test_status": "evaluated", "baseline_top3_errors": 7, "retrained_top3_errors": 8}
+{"disease": "pyloric stenosis", "distinct_source_patterns": 5, "training_patterns": 4, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "pyogenic skin infection", "distinct_source_patterns": 834, "training_patterns": 600, "test_patterns": 83, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "raynaud disease", "distinct_source_patterns": 3, "training_patterns": 2, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "reactive arthritis", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "rectal disorder", "distinct_source_patterns": 808, "training_patterns": 567, "test_patterns": 73, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 1}
+{"disease": "restless leg syndrome", "distinct_source_patterns": 156, "training_patterns": 120, "test_patterns": 17, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "retinal detachment", "distinct_source_patterns": 154, "training_patterns": 98, "test_patterns": 25, "test_status": "evaluated", "baseline_top3_errors": 8, "retrained_top3_errors": 3}
+{"disease": "retinopathy due to high blood pressure", "distinct_source_patterns": 47, "training_patterns": 41, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "rhabdomyolysis", "distinct_source_patterns": 12, "training_patterns": 11, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "rheumatic fever", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "rheumatoid arthritis", "distinct_source_patterns": 518, "training_patterns": 374, "test_patterns": 47, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "rocky mountain spotted fever", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "rosacea", "distinct_source_patterns": 521, "training_patterns": 370, "test_patterns": 52, "test_status": "evaluated", "baseline_top3_errors": 5, "retrained_top3_errors": 5}
+{"disease": "rotator cuff injury", "distinct_source_patterns": 39, "training_patterns": 26, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "salivary gland disorder", "distinct_source_patterns": 11, "training_patterns": 7, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "sarcoidosis", "distinct_source_patterns": 161, "training_patterns": 116, "test_patterns": 18, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "scabies", "distinct_source_patterns": 83, "training_patterns": 60, "test_patterns": 8, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "scar", "distinct_source_patterns": 91, "training_patterns": 66, "test_patterns": 12, "test_status": "evaluated", "baseline_top3_errors": 8, "retrained_top3_errors": 4}
+{"disease": "scarlet fever", "distinct_source_patterns": 37, "training_patterns": 29, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "schizophrenia", "distinct_source_patterns": 811, "training_patterns": 556, "test_patterns": 79, "test_status": "evaluated", "baseline_top3_errors": 6, "retrained_top3_errors": 6}
+{"disease": "sciatica", "distinct_source_patterns": 521, "training_patterns": 367, "test_patterns": 55, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "scleritis", "distinct_source_patterns": 16, "training_patterns": 12, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "scleroderma", "distinct_source_patterns": 170, "training_patterns": 118, "test_patterns": 15, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "scoliosis", "distinct_source_patterns": 86, "training_patterns": 57, "test_patterns": 11, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "scurvy", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "seasonal allergies (hay fever)", "distinct_source_patterns": 816, "training_patterns": 573, "test_patterns": 80, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "sebaceous cyst", "distinct_source_patterns": 821, "training_patterns": 590, "test_patterns": 79, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 4}
+{"disease": "seborrheic dermatitis", "distinct_source_patterns": 800, "training_patterns": 560, "test_patterns": 76, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 3}
+{"disease": "seborrheic keratosis", "distinct_source_patterns": 782, "training_patterns": 554, "test_patterns": 62, "test_status": "evaluated", "baseline_top3_errors": 9, "retrained_top3_errors": 10}
+{"disease": "sensorineural hearing loss", "distinct_source_patterns": 529, "training_patterns": 388, "test_patterns": 57, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "sepsis", "distinct_source_patterns": 824, "training_patterns": 574, "test_patterns": 85, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "septic arthritis", "distinct_source_patterns": 21, "training_patterns": 12, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "shingles (herpes zoster)", "distinct_source_patterns": 244, "training_patterns": 172, "test_patterns": 28, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "sialoadenitis", "distinct_source_patterns": 318, "training_patterns": 216, "test_patterns": 31, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 1}
+{"disease": "sick sinus syndrome", "distinct_source_patterns": 120, "training_patterns": 80, "test_patterns": 16, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "sickle cell anemia", "distinct_source_patterns": 136, "training_patterns": 95, "test_patterns": 18, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "sickle cell crisis", "distinct_source_patterns": 808, "training_patterns": 565, "test_patterns": 80, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 3}
+{"disease": "sinus bradycardia", "distinct_source_patterns": 814, "training_patterns": 564, "test_patterns": 90, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 5}
+{"disease": "sjogren syndrome", "distinct_source_patterns": 32, "training_patterns": 28, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "skin cancer", "distinct_source_patterns": 519, "training_patterns": 336, "test_patterns": 56, "test_status": "evaluated", "baseline_top3_errors": 8, "retrained_top3_errors": 7}
+{"disease": "skin disorder", "distinct_source_patterns": 520, "training_patterns": 362, "test_patterns": 46, "test_status": "evaluated", "baseline_top3_errors": 9, "retrained_top3_errors": 7}
+{"disease": "skin pigmentation disorder", "distinct_source_patterns": 805, "training_patterns": 570, "test_patterns": 76, "test_status": "evaluated", "baseline_top3_errors": 8, "retrained_top3_errors": 11}
+{"disease": "skin polyp", "distinct_source_patterns": 807, "training_patterns": 578, "test_patterns": 74, "test_status": "evaluated", "baseline_top3_errors": 16, "retrained_top3_errors": 17}
+{"disease": "smoking or tobacco addiction", "distinct_source_patterns": 792, "training_patterns": 542, "test_patterns": 101, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "social phobia", "distinct_source_patterns": 309, "training_patterns": 225, "test_patterns": 27, "test_status": "evaluated", "baseline_top3_errors": 5, "retrained_top3_errors": 4}
+{"disease": "soft tissue sarcoma", "distinct_source_patterns": 89, "training_patterns": 67, "test_patterns": 7, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "somatization disorder", "distinct_source_patterns": 20, "training_patterns": 15, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "spermatocele", "distinct_source_patterns": 22, "training_patterns": 14, "test_patterns": 3, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "spherocytosis", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "spina bifida", "distinct_source_patterns": 37, "training_patterns": 23, "test_patterns": 5, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "spinal stenosis", "distinct_source_patterns": 1207, "training_patterns": 840, "test_patterns": 127, "test_status": "evaluated", "baseline_top3_errors": 20, "retrained_top3_errors": 23}
+{"disease": "spinocerebellar ataxia", "distinct_source_patterns": 6, "training_patterns": 4, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "spondylitis", "distinct_source_patterns": 292, "training_patterns": 203, "test_patterns": 34, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "spondylolisthesis", "distinct_source_patterns": 514, "training_patterns": 366, "test_patterns": 50, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 1}
+{"disease": "spondylosis", "distinct_source_patterns": 1216, "training_patterns": 827, "test_patterns": 118, "test_status": "evaluated", "baseline_top3_errors": 7, "retrained_top3_errors": 11}
+{"disease": "spontaneous abortion", "distinct_source_patterns": 1212, "training_patterns": 833, "test_patterns": 114, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 7}
+{"disease": "sporotrichosis", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "sprain or strain", "distinct_source_patterns": 1212, "training_patterns": 848, "test_patterns": 116, "test_status": "evaluated", "baseline_top3_errors": 4, "retrained_top3_errors": 5}
+{"disease": "stenosis of the tear duct", "distinct_source_patterns": 23, "training_patterns": 14, "test_patterns": 3, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "stomach cancer", "distinct_source_patterns": 65, "training_patterns": 49, "test_patterns": 6, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "strep throat", "distinct_source_patterns": 1210, "training_patterns": 844, "test_patterns": 106, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 5}
+{"disease": "stress incontinence", "distinct_source_patterns": 91, "training_patterns": 62, "test_patterns": 8, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "stricture of the esophagus", "distinct_source_patterns": 32, "training_patterns": 24, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "stroke", "distinct_source_patterns": 478, "training_patterns": 335, "test_patterns": 43, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "stye", "distinct_source_patterns": 832, "training_patterns": 583, "test_patterns": 82, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "subacute thyroiditis", "distinct_source_patterns": 12, "training_patterns": 5, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "subarachnoid hemorrhage", "distinct_source_patterns": 45, "training_patterns": 30, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "subconjunctival hemorrhage", "distinct_source_patterns": 143, "training_patterns": 92, "test_patterns": 19, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 1}
+{"disease": "subdural hemorrhage", "distinct_source_patterns": 44, "training_patterns": 35, "test_patterns": 3, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "substance-related mental disorder", "distinct_source_patterns": 88, "training_patterns": 59, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "syndrome of inappropriate secretion of adh (siadh)", "distinct_source_patterns": 3, "training_patterns": 2, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "syphilis", "distinct_source_patterns": 8, "training_patterns": 7, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "syringomyelia", "distinct_source_patterns": 6, "training_patterns": 4, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "systemic lupus erythematosis (sle)", "distinct_source_patterns": 46, "training_patterns": 26, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "teething syndrome", "distinct_source_patterns": 290, "training_patterns": 202, "test_patterns": 31, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 1}
+{"disease": "temporary or benign blood in urine", "distinct_source_patterns": 803, "training_patterns": 557, "test_patterns": 83, "test_status": "evaluated", "baseline_top3_errors": 11, "retrained_top3_errors": 10}
+{"disease": "temporomandibular joint disorder", "distinct_source_patterns": 172, "training_patterns": 127, "test_patterns": 8, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "tendinitis", "distinct_source_patterns": 533, "training_patterns": 384, "test_patterns": 55, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "tension headache", "distinct_source_patterns": 158, "training_patterns": 109, "test_patterns": 13, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "testicular cancer", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "testicular disorder", "distinct_source_patterns": 17, "training_patterns": 10, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "testicular torsion", "distinct_source_patterns": 39, "training_patterns": 29, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "thalassemia", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "thoracic aortic aneurysm", "distinct_source_patterns": 86, "training_patterns": 59, "test_patterns": 11, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 1}
+{"disease": "thoracic outlet syndrome", "distinct_source_patterns": 48, "training_patterns": 37, "test_patterns": 3, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "threatened pregnancy", "distinct_source_patterns": 818, "training_patterns": 588, "test_patterns": 59, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 1}
+{"disease": "thrombocytopenia", "distinct_source_patterns": 68, "training_patterns": 46, "test_patterns": 10, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "thrombophlebitis", "distinct_source_patterns": 292, "training_patterns": 202, "test_patterns": 26, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "thyroid cancer", "distinct_source_patterns": 5, "training_patterns": 3, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "thyroid disease", "distinct_source_patterns": 7, "training_patterns": 5, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "thyroid nodule", "distinct_source_patterns": 78, "training_patterns": 54, "test_patterns": 5, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "tic (movement) disorder", "distinct_source_patterns": 39, "training_patterns": 27, "test_patterns": 5, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "tietze syndrome", "distinct_source_patterns": 171, "training_patterns": 123, "test_patterns": 12, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 2}
+{"disease": "tinnitus of unknown cause", "distinct_source_patterns": 159, "training_patterns": 105, "test_patterns": 20, "test_status": "evaluated", "baseline_top3_errors": 4, "retrained_top3_errors": 2}
+{"disease": "tonsillar hypertrophy", "distinct_source_patterns": 171, "training_patterns": 118, "test_patterns": 17, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 0}
+{"disease": "tonsillitis", "distinct_source_patterns": 286, "training_patterns": 193, "test_patterns": 25, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "tooth abscess", "distinct_source_patterns": 529, "training_patterns": 393, "test_patterns": 50, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "tooth disorder", "distinct_source_patterns": 511, "training_patterns": 351, "test_patterns": 43, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "torticollis", "distinct_source_patterns": 159, "training_patterns": 115, "test_patterns": 15, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "tourette syndrome", "distinct_source_patterns": 13, "training_patterns": 10, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "toxic multinodular goiter", "distinct_source_patterns": 23, "training_patterns": 19, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "toxoplasmosis", "distinct_source_patterns": 3, "training_patterns": 2, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "tracheitis", "distinct_source_patterns": 70, "training_patterns": 48, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "transient ischemic attack", "distinct_source_patterns": 525, "training_patterns": 371, "test_patterns": 59, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "trichiasis", "distinct_source_patterns": 12, "training_patterns": 5, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "trichinosis", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "trichomonas infection", "distinct_source_patterns": 161, "training_patterns": 122, "test_patterns": 11, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 2}
+{"disease": "tricuspid valve disease", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "trigeminal neuralgia", "distinct_source_patterns": 78, "training_patterns": 59, "test_patterns": 10, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "trigger finger (finger disorder)", "distinct_source_patterns": 42, "training_patterns": 32, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "tuberculosis", "distinct_source_patterns": 10, "training_patterns": 9, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "tuberous sclerosis", "distinct_source_patterns": 3, "training_patterns": 1, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "turner syndrome", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "typhoid fever", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "ulcerative colitis", "distinct_source_patterns": 269, "training_patterns": 193, "test_patterns": 32, "test_status": "evaluated", "baseline_top3_errors": 3, "retrained_top3_errors": 2}
+{"disease": "urethral disorder", "distinct_source_patterns": 151, "training_patterns": 112, "test_patterns": 13, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 0}
+{"disease": "urethral stricture", "distinct_source_patterns": 157, "training_patterns": 106, "test_patterns": 13, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 1}
+{"disease": "urethral valves", "distinct_source_patterns": 14, "training_patterns": 8, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "urethritis", "distinct_source_patterns": 299, "training_patterns": 203, "test_patterns": 29, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "urge incontinence", "distinct_source_patterns": 293, "training_patterns": 198, "test_patterns": 36, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 0}
+{"disease": "urinary tract infection", "distinct_source_patterns": 815, "training_patterns": 559, "test_patterns": 81, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "urinary tract obstruction", "distinct_source_patterns": 532, "training_patterns": 376, "test_patterns": 45, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 1}
+{"disease": "uterine atony", "distinct_source_patterns": 194, "training_patterns": 134, "test_patterns": 22, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "uterine cancer", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "uterine fibroids", "distinct_source_patterns": 288, "training_patterns": 201, "test_patterns": 32, "test_status": "evaluated", "baseline_top3_errors": 6, "retrained_top3_errors": 1}
+{"disease": "uveitis", "distinct_source_patterns": 4, "training_patterns": 3, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "vacterl syndrome", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "vaginal cyst", "distinct_source_patterns": 1215, "training_patterns": 855, "test_patterns": 107, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 4}
+{"disease": "vaginal yeast infection", "distinct_source_patterns": 494, "training_patterns": 338, "test_patterns": 49, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "vaginismus", "distinct_source_patterns": 31, "training_patterns": 23, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "vaginitis", "distinct_source_patterns": 821, "training_patterns": 574, "test_patterns": 76, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "valley fever", "distinct_source_patterns": 6, "training_patterns": 5, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "varicocele of the testicles", "distinct_source_patterns": 530, "training_patterns": 366, "test_patterns": 54, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "varicose veins", "distinct_source_patterns": 101, "training_patterns": 59, "test_patterns": 14, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "vasculitis", "distinct_source_patterns": 163, "training_patterns": 112, "test_patterns": 13, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "venous insufficiency", "distinct_source_patterns": 168, "training_patterns": 128, "test_patterns": 16, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "vertebrobasilar insufficiency", "distinct_source_patterns": 5, "training_patterns": 3, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "vesicoureteral reflux", "distinct_source_patterns": 7, "training_patterns": 3, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "viral exanthem", "distinct_source_patterns": 492, "training_patterns": 352, "test_patterns": 46, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 2}
+{"disease": "viral hepatitis", "distinct_source_patterns": 20, "training_patterns": 13, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "viral warts", "distinct_source_patterns": 289, "training_patterns": 194, "test_patterns": 39, "test_status": "evaluated", "baseline_top3_errors": 6, "retrained_top3_errors": 4}
+{"disease": "vitamin a deficiency", "distinct_source_patterns": 1, "training_patterns": 1, "test_patterns": 0, "test_status": "insufficient_independent_profiles", "baseline_top3_errors": null, "retrained_top3_errors": null}
+{"disease": "vitamin b12 deficiency", "distinct_source_patterns": 24, "training_patterns": 17, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "vitamin d deficiency", "distinct_source_patterns": 4, "training_patterns": 3, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "vitreous degeneration", "distinct_source_patterns": 169, "training_patterns": 115, "test_patterns": 21, "test_status": "evaluated", "baseline_top3_errors": 11, "retrained_top3_errors": 7}
+{"disease": "vitreous hemorrhage", "distinct_source_patterns": 24, "training_patterns": 14, "test_patterns": 2, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 2}
+{"disease": "vocal cord polyp", "distinct_source_patterns": 21, "training_patterns": 17, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "volvulus", "distinct_source_patterns": 5, "training_patterns": 4, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "von willebrand disease", "distinct_source_patterns": 2, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "vulvar cancer", "distinct_source_patterns": 3, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "vulvar disorder", "distinct_source_patterns": 44, "training_patterns": 33, "test_patterns": 4, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "vulvodynia", "distinct_source_patterns": 1218, "training_patterns": 863, "test_patterns": 122, "test_status": "evaluated", "baseline_top3_errors": 2, "retrained_top3_errors": 3}
+{"disease": "wernicke korsakoff syndrome", "distinct_source_patterns": 3, "training_patterns": 2, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "white blood cell disease", "distinct_source_patterns": 313, "training_patterns": 230, "test_patterns": 27, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "whooping cough", "distinct_source_patterns": 13, "training_patterns": 11, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
+{"disease": "wilson disease", "distinct_source_patterns": 3, "training_patterns": 2, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 0}
+{"disease": "yeast infection", "distinct_source_patterns": 291, "training_patterns": 196, "test_patterns": 33, "test_status": "evaluated", "baseline_top3_errors": 0, "retrained_top3_errors": 0}
+{"disease": "zenker diverticulum", "distinct_source_patterns": 3, "training_patterns": 1, "test_patterns": 1, "test_status": "evaluated", "baseline_top3_errors": 1, "retrained_top3_errors": 1}
