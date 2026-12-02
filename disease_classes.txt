@@ -1,0 +1,773 @@
+1. abdominal aortic aneurysm
+2. abdominal hernia
+3. abscess of nose
+4. abscess of the lung
+5. abscess of the pharynx
+6. acanthosis nigricans
+7. acariasis
+8. achalasia
+9. acne
+10. actinic keratosis
+11. acute bronchiolitis
+12. acute bronchitis
+13. acute bronchospasm
+14. acute fatty liver of pregnancy (aflp)
+15. acute glaucoma
+16. acute kidney injury
+17. acute otitis media
+18. acute pancreatitis
+19. acute respiratory distress syndrome (ards)
+20. acute sinusitis
+21. acute stress reaction
+22. adhesive capsulitis of the shoulder
+23. adjustment reaction
+24. adrenal adenoma
+25. adrenal cancer
+26. alcohol abuse
+27. alcohol intoxication
+28. alcohol withdrawal
+29. alcoholic liver disease
+30. allergy
+31. allergy to animals
+32. alopecia
+33. alzheimer disease
+34. amblyopia
+35. amyloidosis
+36. amyotrophic lateral sclerosis (als)
+37. anal fissure
+38. anal fistula
+39. anemia
+40. anemia due to chronic kidney disease
+41. anemia due to malignancy
+42. anemia of chronic disease
+43. angina
+44. ankylosing spondylitis
+45. anxiety
+46. aortic valve disease
+47. aphakia
+48. aphthous ulcer
+49. aplastic anemia
+50. appendicitis
+51. arrhythmia
+52. arthritis of the hip
+53. ascending cholangitis
+54. asperger syndrome
+55. aspergillosis
+56. asthma
+57. astigmatism
+58. atelectasis
+59. athlete's foot
+60. atonic bladder
+61. atrial fibrillation
+62. atrial flutter
+63. atrophic skin condition
+64. atrophic vaginitis
+65. atrophy of the corpus cavernosum
+66. attention deficit hyperactivity disorder (adhd)
+67. autism
+68. autonomic nervous system disorder
+69. avascular necrosis
+70. balanitis
+71. bell palsy
+72. benign kidney cyst
+73. benign paroxysmal positional vertical (bppv)
+74. benign prostatic hyperplasia (bph)
+75. benign vaginal discharge (leukorrhea)
+76. bipolar disorder
+77. birth trauma
+78. bladder cancer
+79. bladder disorder
+80. bladder obstruction
+81. blepharitis
+82. blepharospasm
+83. bone cancer
+84. bone disorder
+85. bone spur of the calcaneous
+86. brachial neuritis
+87. brain cancer
+88. breast cancer
+89. breast cyst
+90. breast infection (mastitis)
+91. broken tooth
+92. bunion
+93. burn
+94. bursitis
+95. callus
+96. carbon monoxide poisoning
+97. carcinoid syndrome
+98. cardiac arrest
+99. cardiomyopathy
+100. carpal tunnel syndrome
+101. cat scratch disease
+102. cataract
+103. celiac disease
+104. cellulitis or abscess of mouth
+105. central atherosclerosis
+106. central retinal artery or vein occlusion
+107. cerebral edema
+108. cerebral palsy
+109. cervical cancer
+110. cervical disorder
+111. cervicitis
+112. chalazion
+113. chickenpox
+114. chlamydia
+115. cholecystitis
+116. choledocholithiasis
+117. cholesteatoma
+118. chondromalacia of the patella
+119. chorioretinitis
+120. chronic back pain
+121. chronic constipation
+122. chronic glaucoma
+123. chronic inflammatory demyelinating polyneuropathy (cidp)
+124. chronic kidney disease
+125. chronic knee pain
+126. chronic obstructive pulmonary disease (copd)
+127. chronic otitis media
+128. chronic pain disorder
+129. chronic pancreatitis
+130. chronic rheumatic fever
+131. chronic sinusitis
+132. chronic ulcer
+133. cirrhosis
+134. coagulation (bleeding) disorder
+135. cold sore
+136. colonic polyp
+137. colorectal cancer
+138. common cold
+139. complex regional pain syndrome
+140. concussion
+141. conduct disorder
+142. conductive hearing loss
+143. congenital heart defect
+144. congenital malformation syndrome
+145. conjunctivitis
+146. conjunctivitis due to allergy
+147. conjunctivitis due to bacteria
+148. conjunctivitis due to virus
+149. connective tissue disorder
+150. contact dermatitis
+151. conversion disorder
+152. cornea infection
+153. corneal abrasion
+154. corneal disorder
+155. coronary atherosclerosis
+156. cranial nerve palsy
+157. crohn disease
+158. croup
+159. crushing injury
+160. cryptococcosis
+161. cryptorchidism
+162. cushing syndrome
+163. cyst of the eyelid
+164. cystic fibrosis
+165. cysticercosis
+166. cystitis
+167. de quervain disease
+168. decubitus ulcer
+169. deep vein thrombosis (dvt)
+170. degenerative disc disease
+171. delirium
+172. dementia
+173. dengue fever
+174. dental caries
+175. depression
+176. dermatitis due to sun exposure
+177. developmental disability
+178. deviated nasal septum
+179. diabetes
+180. diabetes insipidus
+181. diabetic ketoacidosis
+182. diabetic kidney disease
+183. diabetic peripheral neuropathy
+184. diabetic retinopathy
+185. diaper rash
+186. dislocation of the ankle
+187. dislocation of the elbow
+188. dislocation of the finger
+189. dislocation of the foot
+190. dislocation of the hip
+191. dislocation of the knee
+192. dislocation of the patella
+193. dislocation of the shoulder
+194. dislocation of the vertebra
+195. dislocation of the wrist
+196. dissociative disorder
+197. diverticulitis
+198. diverticulosis
+199. down syndrome
+200. drug abuse
+201. drug abuse (barbiturates)
+202. drug abuse (cocaine)
+203. drug abuse (methamphetamine)
+204. drug abuse (opioids)
+205. drug poisoning due to medication
+206. drug reaction
+207. drug withdrawal
+208. dry eye of unknown cause
+209. dumping syndrome
+210. dyshidrosis
+211. dysthymic disorder
+212. ear drum damage
+213. ear wax impaction
+214. eating disorder
+215. ectopic pregnancy
+216. ectropion
+217. eczema
+218. edward syndrome
+219. emphysema
+220. empyema
+221. encephalitis
+222. endocarditis
+223. endometrial cancer
+224. endometrial hyperplasia
+225. endometriosis
+226. endophthalmitis
+227. envenomation from spider or animal bite
+228. ependymoma
+229. epididymitis
+230. epidural hemorrhage
+231. epilepsy
+232. erectile dysfunction
+233. erythema multiforme
+234. esophageal cancer
+235. esophageal varices
+236. esophagitis
+237. essential tremor
+238. eustachian tube dysfunction (ear disorder)
+239. extrapyramidal effect of drugs
+240. eye alignment disorder
+241. factitious disorder
+242. female genitalia infection
+243. female infertility of unknown cause
+244. fetal alcohol syndrome
+245. fibroadenoma
+246. fibrocystic breast disease
+247. fibromyalgia
+248. flat feet
+249. floaters
+250. flu
+251. fluid overload
+252. folate deficiency
+253. food allergy
+254. foreign body in the ear
+255. foreign body in the eye
+256. foreign body in the gastrointestinal tract
+257. foreign body in the nose
+258. foreign body in the throat
+259. foreign body in the vagina
+260. fracture of the ankle
+261. fracture of the arm
+262. fracture of the facial bones
+263. fracture of the finger
+264. fracture of the foot
+265. fracture of the hand
+266. fracture of the jaw
+267. fracture of the leg
+268. fracture of the neck
+269. fracture of the patella
+270. fracture of the pelvis
+271. fracture of the rib
+272. fracture of the shoulder
+273. fracture of the skull
+274. fracture of the vertebra
+275. friedrich ataxia
+276. frostbite
+277. fungal infection of the hair
+278. fungal infection of the skin
+279. g6pd enzyme deficiency
+280. galactorrhea of unknown cause
+281. gallstone
+282. ganglion cyst
+283. gas gangrene
+284. gastritis
+285. gastroduodenal ulcer
+286. gastroesophageal reflux disease (gerd)
+287. gastrointestinal hemorrhage
+288. gastroparesis
+289. genital herpes
+290. gestational diabetes
+291. glaucoma
+292. glucocorticoid deficiency
+293. goiter
+294. gonorrhea
+295. gout
+296. granuloma inguinale
+297. graves disease
+298. guillain barre syndrome
+299. gum disease
+300. gynecomastia
+301. hammer toe
+302. hashimoto thyroiditis
+303. head and neck cancer
+304. head injury
+305. headache after lumbar puncture
+306. heart attack
+307. heart block
+308. heart contusion
+309. heart failure
+310. heat exhaustion
+311. heat stroke
+312. hemangioma
+313. hemarthrosis
+314. hematoma
+315. hemiplegia
+316. hemochromatosis
+317. hemolytic anemia
+318. hemophilia
+319. hemorrhoids
+320. hepatic encephalopathy
+321. hepatitis due to a toxin
+322. herniated disk
+323. herpangina
+324. hiatal hernia
+325. hidradenitis suppurativa
+326. high blood pressure
+327. hirschsprung disease
+328. hirsutism
+329. histoplasmosis
+330. hormone disorder
+331. hpv
+332. human immunodeficiency virus infection (hiv)
+333. huntington disease
+334. hydatidiform mole
+335. hydrocele of the testicle
+336. hydrocephalus
+337. hydronephrosis
+338. hypercalcemia
+339. hypercholesterolemia
+340. hyperemesis gravidarum
+341. hypergammaglobulinemia
+342. hyperhidrosis
+343. hyperkalemia
+344. hyperlipidemia
+345. hypernatremia
+346. hyperopia
+347. hyperosmotic hyperketotic state
+348. hypertension of pregnancy
+349. hypertensive heart disease
+350. hypertrophic obstructive cardiomyopathy (hocm)
+351. hypocalcemia
+352. hypoglycemia
+353. hypokalemia
+354. hyponatremia
+355. hypothermia
+356. hypothyroidism
+357. hypovolemia
+358. idiopathic absence of menstruation
+359. idiopathic excessive menstruation
+360. idiopathic infrequent menstruation
+361. idiopathic irregular menstrual cycle
+362. idiopathic nonmenstrual bleeding
+363. idiopathic painful menstruation
+364. ileus
+365. impetigo
+366. impulse control disorder
+367. indigestion
+368. induced abortion
+369. infection of open wound
+370. infectious gastroenteritis
+371. ingrown toe nail
+372. inguinal hernia
+373. injury of the ankle
+374. injury to internal organ
+375. injury to the abdomen
+376. injury to the arm
+377. injury to the face
+378. injury to the finger
+379. injury to the hand
+380. injury to the hip
+381. injury to the knee
+382. injury to the leg
+383. injury to the shoulder
+384. injury to the spinal cord
+385. injury to the trunk
+386. insect bite
+387. insulin overdose
+388. interstitial lung disease
+389. intertrigo (skin condition)
+390. intestinal cancer
+391. intestinal disease
+392. intestinal malabsorption
+393. intestinal obstruction
+394. intracerebral hemorrhage
+395. intracranial abscess
+396. intracranial hemorrhage
+397. intussusception
+398. iridocyclitis
+399. iron deficiency anemia
+400. irritable bowel syndrome
+401. ischemia of the bowel
+402. ischemic heart disease
+403. itching of unknown cause
+404. jaw disorder
+405. joint effusion
+406. juvenile rheumatoid arthritis
+407. kaposi sarcoma
+408. kidney cancer
+409. kidney disease due to longstanding hypertension
+410. kidney failure
+411. kidney stone
+412. knee ligament or meniscus tear
+413. labyrinthitis
+414. lactose intolerance
+415. laryngitis
+416. lateral epicondylitis (tennis elbow)
+417. leukemia
+418. lewy body dementia
+419. lice
+420. lichen planus
+421. lichen simplex
+422. lipoma
+423. liver cancer
+424. liver disease
+425. lumbago
+426. lung cancer
+427. lung contusion
+428. lyme disease
+429. lymphadenitis
+430. lymphangitis
+431. lymphedema
+432. lymphogranuloma venereum
+433. lymphoma
+434. macular degeneration
+435. magnesium deficiency
+436. malaria
+437. male genitalia infection
+438. malignant hypertension
+439. marijuana abuse
+440. mastectomy
+441. mastoiditis
+442. meckel diverticulum
+443. melanoma
+444. meniere disease
+445. meningioma
+446. meningitis
+447. menopause
+448. metabolic disorder
+449. metastatic cancer
+450. migraine
+451. missed abortion
+452. mitral valve disease
+453. mittelschmerz
+454. molluscum contagiosum
+455. mononeuritis
+456. mononucleosis
+457. moyamoya disease
+458. mucositis
+459. multiple myeloma
+460. multiple sclerosis
+461. mumps
+462. muscle spasm
+463. muscular dystrophy
+464. myasthenia gravis
+465. myelodysplastic syndrome
+466. myocarditis
+467. myoclonus
+468. myopia
+469. myositis
+470. narcolepsy
+471. nasal polyp
+472. necrotizing fasciitis
+473. neonatal jaundice
+474. nerve impingement near the shoulder
+475. neuralgia
+476. neurofibromatosis
+477. neuropathy due to drugs
+478. neurosis
+479. nonalcoholic liver disease (nash)
+480. noninfectious gastroenteritis
+481. normal pressure hydrocephalus
+482. nose disorder
+483. obesity
+484. obsessive compulsive disorder (ocd)
+485. obstructive sleep apnea (osa)
+486. omphalitis
+487. onychomycosis
+488. open wound due to trauma
+489. open wound from surgical incision
+490. open wound of the abdomen
+491. open wound of the arm
+492. open wound of the back
+493. open wound of the cheek
+494. open wound of the chest
+495. open wound of the ear
+496. open wound of the eye
+497. open wound of the face
+498. open wound of the finger
+499. open wound of the foot
+500. open wound of the hand
+501. open wound of the head
+502. open wound of the jaw
+503. open wound of the knee
+504. open wound of the lip
+505. open wound of the mouth
+506. open wound of the neck
+507. open wound of the nose
+508. open wound of the shoulder
+509. oppositional disorder
+510. optic neuritis
+511. oral leukoplakia
+512. oral mucosal lesion
+513. oral thrush (yeast infection)
+514. orbital cellulitis
+515. orthostatic hypotension
+516. osteoarthritis
+517. osteochondroma
+518. osteochondrosis
+519. osteomyelitis
+520. osteoporosis
+521. otitis externa (swimmer's ear)
+522. otitis media
+523. otosclerosis
+524. ovarian cancer
+525. ovarian cyst
+526. ovarian torsion
+527. overflow incontinence
+528. pain after an operation
+529. pain disorder affecting the neck
+530. pancreatic cancer
+531. panic attack
+532. panic disorder
+533. parasitic disease
+534. parathyroid adenoma
+535. parkinson disease
+536. paronychia
+537. paroxysmal supraventricular tachycardia
+538. paroxysmal ventricular tachycardia
+539. pelvic fistula
+540. pelvic inflammatory disease
+541. pelvic organ prolapse
+542. pemphigus
+543. pericarditis
+544. peripheral arterial disease
+545. peripheral arterial embolism
+546. peripheral nerve disorder
+547. perirectal infection
+548. peritonitis
+549. peritonsillar abscess
+550. persistent vomiting of unknown cause
+551. personality disorder
+552. peyronie disease
+553. pharyngitis
+554. phimosis
+555. pilonidal cyst
+556. pinguecula
+557. pinworm infection
+558. pituitary adenoma
+559. pituitary disorder
+560. pityriasis rosea
+561. placenta previa
+562. placental abruption
+563. plantar fasciitis
+564. pleural effusion
+565. pneumoconiosis
+566. pneumonia
+567. pneumothorax
+568. poisoning due to analgesics
+569. poisoning due to anticonvulsants
+570. poisoning due to antidepressants
+571. poisoning due to antihypertensives
+572. poisoning due to antimicrobial drugs
+573. poisoning due to antipsychotics
+574. poisoning due to ethylene glycol
+575. poisoning due to gas
+576. poisoning due to opioids
+577. poisoning due to sedatives
+578. polycystic kidney disease
+579. polycystic ovarian syndrome (pcos)
+580. polycythemia vera
+581. polymyalgia rheumatica
+582. post-traumatic stress disorder (ptsd)
+583. postoperative infection
+584. postpartum depression
+585. preeclampsia
+586. pregnancy
+587. premature atrial contractions (pacs)
+588. premature ovarian failure
+589. premature rupture of amniotic membrane
+590. premature ventricular contractions (pvcs)
+591. premenstrual tension syndrome
+592. presbyacusis
+593. presbyopia
+594. priapism
+595. primary immunodeficiency
+596. primary insomnia
+597. primary kidney disease
+598. primary thrombocythemia
+599. problem during pregnancy
+600. prostate cancer
+601. prostatitis
+602. protein deficiency
+603. pseudohypoparathyroidism
+604. pseudotumor cerebri
+605. psoriasis
+606. psychosexual disorder
+607. psychotic disorder
+608. pterygium
+609. pulmonary congestion
+610. pulmonary embolism
+611. pulmonary eosinophilia
+612. pulmonary fibrosis
+613. pulmonary hypertension
+614. pulmonic valve disease
+615. pyelonephritis
+616. pyloric stenosis
+617. pyogenic skin infection
+618. raynaud disease
+619. reactive arthritis
+620. rectal disorder
+621. restless leg syndrome
+622. retinal detachment
+623. retinopathy due to high blood pressure
+624. rhabdomyolysis
+625. rheumatic fever
+626. rheumatoid arthritis
+627. rocky mountain spotted fever
+628. rosacea
+629. rotator cuff injury
+630. salivary gland disorder
+631. sarcoidosis
+632. scabies
+633. scar
+634. scarlet fever
+635. schizophrenia
+636. sciatica
+637. scleritis
+638. scleroderma
+639. scoliosis
+640. scurvy
+641. seasonal allergies (hay fever)
+642. sebaceous cyst
+643. seborrheic dermatitis
+644. seborrheic keratosis
+645. sensorineural hearing loss
+646. sepsis
+647. septic arthritis
+648. shingles (herpes zoster)
+649. sialoadenitis
+650. sick sinus syndrome
+651. sickle cell anemia
+652. sickle cell crisis
+653. sinus bradycardia
+654. sjogren syndrome
+655. skin cancer
+656. skin disorder
+657. skin pigmentation disorder
+658. skin polyp
+659. smoking or tobacco addiction
+660. social phobia
+661. soft tissue sarcoma
+662. somatization disorder
+663. spermatocele
+664. spherocytosis
+665. spina bifida
+666. spinal stenosis
+667. spinocerebellar ataxia
+668. spondylitis
+669. spondylolisthesis
+670. spondylosis
+671. spontaneous abortion
+672. sporotrichosis
+673. sprain or strain
+674. stenosis of the tear duct
+675. stomach cancer
+676. strep throat
+677. stress incontinence
+678. stricture of the esophagus
+679. stroke
+680. stye
+681. subacute thyroiditis
+682. subarachnoid hemorrhage
+683. subconjunctival hemorrhage
+684. subdural hemorrhage
+685. substance-related mental disorder
+686. syndrome of inappropriate secretion of adh (siadh)
+687. syphilis
+688. syringomyelia
+689. systemic lupus erythematosis (sle)
+690. teething syndrome
+691. temporary or benign blood in urine
+692. temporomandibular joint disorder
+693. tendinitis
+694. tension headache
+695. testicular cancer
+696. testicular disorder
+697. testicular torsion
+698. thalassemia
+699. thoracic aortic aneurysm
+700. thoracic outlet syndrome
+701. threatened pregnancy
+702. thrombocytopenia
+703. thrombophlebitis
+704. thyroid cancer
+705. thyroid disease
+706. thyroid nodule
+707. tic (movement) disorder
+708. tietze syndrome
+709. tinnitus of unknown cause
+710. tonsillar hypertrophy
+711. tonsillitis
+712. tooth abscess
+713. tooth disorder
+714. torticollis
+715. tourette syndrome
+716. toxic multinodular goiter
+717. toxoplasmosis
+718. tracheitis
+719. transient ischemic attack
+720. trichiasis
+721. trichinosis
+722. trichomonas infection
+723. tricuspid valve disease
+724. trigeminal neuralgia
+725. trigger finger (finger disorder)
+726. tuberculosis
+727. tuberous sclerosis
+728. turner syndrome
+729. typhoid fever
+730. ulcerative colitis
+731. urethral disorder
+732. urethral stricture
+733. urethral valves
+734. urethritis
+735. urge incontinence
+736. urinary tract infection
+737. urinary tract obstruction
+738. uterine atony
+739. uterine cancer
+740. uterine fibroids
+741. uveitis
+742. vacterl syndrome
+743. vaginal cyst
+744. vaginal yeast infection
+745. vaginismus
+746. vaginitis
+747. valley fever
+748. varicocele of the testicles
+749. varicose veins
+750. vasculitis
+751. venous insufficiency
+752. vertebrobasilar insufficiency
+753. vesicoureteral reflux
+754. viral exanthem
+755. viral hepatitis
+756. viral warts
+757. vitamin a deficiency
+758. vitamin b12 deficiency
+759. vitamin d deficiency
+760. vitreous degeneration
+761. vitreous hemorrhage
+762. vocal cord polyp
+763. volvulus
+764. von willebrand disease
+765. vulvar cancer
+766. vulvar disorder
+767. vulvodynia
+768. wernicke korsakoff syndrome
+769. white blood cell disease
+770. whooping cough
+771. wilson disease
+772. yeast infection
+773. zenker diverticulum

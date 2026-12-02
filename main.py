@@ -102,7 +102,7 @@ def predict(patient: Patient, request: Request):
     disease = request.app.state.models["disease"]
     medicine = request.app.state.models["medicine"]
     safety_missing = [field for field in SAFETY_FIELDS if getattr(patient, field) is None]
-    d_observed = extract(patient, DDX)
+    d_observed = extract(patient, disease.get("vocabulary", DDX))
     rfv = extract(patient, medicine["vocabulary"])
     usable = {code for code in rfv.values() if str(code) in medicine["encoder"].vocabulary_}
     missing = ([] if d_observed or usable else ["symptoms"]) + severity.get("missing_information", [])
@@ -116,7 +116,11 @@ def predict(patient: Patient, request: Request):
         features = profile(d_observed.values(), patient.age, patient.sex)
         result["disease_predictions"] = ranked(disease, features, patient.top_k, "disease")
         result["matched_disease_model_symptoms"] = sorted(d_observed)
-        result["warnings"].append("Disease confidence comes from a synthetic closed-set benchmark.")
+        result["warnings"].append(
+            "Disease confidence reflects held-out patterns from an augmented symptom dataset."
+            if disease.get("dataset") else
+            "Disease confidence comes from a synthetic closed-set benchmark."
+        )
         if len(set(d_observed.values())) < 2 or result["disease_predictions"][0]["confidence"] < .2:
             result["warnings"].append("Limited evidence for the disease ranking.")
     elif severity["level"] != "emergency":
@@ -130,9 +134,10 @@ def predict(patient: Patient, request: Request):
         elif usable:
             personal = medicine["personalized"]
             features = profile(usable, patient.age if personal else None, patient.sex if personal else None)
+            screening_symptoms = set(rfv) | set(extract(patient, DDX))
             for row in ranked(medicine,features,max(patient.top_k, 8),"code"):
                 row["medicine"] = medicine["names"][row["code"]]
-                row, evidence = assess_candidate(db,row,patient,set(rfv) | set(d_observed),
+                row, evidence = assess_candidate(db,row,patient,screening_symptoms,
                                                  safety_missing,severity)
                 if severity["level"] == "low_apparent_urgency" and row.get("indication") and (
                         row.get("ingredients") == ("naproxen",)

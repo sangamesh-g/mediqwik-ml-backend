@@ -5,7 +5,34 @@ from pathlib import Path
 
 import joblib
 import numpy as np
+from scipy import sparse
 from scipy.special import expit, logit, softmax
+from sklearn.base import BaseEstimator, TransformerMixin
+
+
+class SymptomPairFeatures(TransformerMixin, BaseEstimator):
+    """Add weighted co-occurrence features to sparse positive symptoms."""
+
+    def fit(self, features, y=None):
+        return self
+
+    def transform(self, features):
+        features = features.tocsr()
+        bucket_count = 1024
+        width = features.shape[1]
+        indices = []
+        offsets = [0]
+        for start, stop in zip(features.indptr[:-1], features.indptr[1:]):
+            active = sorted(features.indices[start:stop].tolist())
+            indices.extend((left * width + right) % bucket_count
+                           for i, left in enumerate(active) for right in active[i + 1:])
+            offsets.append(len(indices))
+        pairs = sparse.csr_matrix(
+            (np.full(len(indices), .3, dtype=np.float32), indices, offsets),
+            shape=(features.shape[0], bucket_count),
+        )
+        pairs.sum_duplicates()
+        return sparse.hstack((features, pairs), format="csr")
 
 ROOT = Path(__file__).resolve().parent
 DDX = {
