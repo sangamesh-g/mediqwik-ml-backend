@@ -25,7 +25,9 @@ jobs:
 
               prediction = client.post("/predict", json={"symptom_text": "fever and cough"})
               prediction.raise_for_status()
-              assert prediction.json()["disease_predictions"]
+              assert prediction.json()["disease_status"] == "needs_follow_up"
+              narrative = client.post("/predict", json={"symptom_text": "red itchy dry scaly patches on my arms and legs"})
+              assert narrative.json()["disease_predictions"][0]["disease"] == "psoriasis"
               assert prediction.json()["medicines_for_review"]
 
               referral = client.post("/predict", json={"symptom_text": "I cannot breathe"})
