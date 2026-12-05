@@ -2,6 +2,11 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 .venv/
+/.venv-packages/
+/.hf-cache/
+/.training-cache/
+/data/processed/
+.env
 1
 
 # Source datasets for training, evaluation, and rebuilding the safety database.

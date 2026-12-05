@@ -1,0 +1,824 @@
+{
+  "health": {
+    "status": "ok",
+    "models": {
+      "disease": "ready",
+      "medicine": "uncalibrated"
+    }
+  },
+  "synthetic_cases": {
+    "disease_example": {
+      "endpoint": "/predict/diseases",
+      "request": {
+        "symptom_text": "My arms and legs have red, itchy, dry scaly patches."
+      },
+      "response": {
+        "original_description": "My arms and legs have red, itchy, dry scaly patches.",
+        "extracted_symptoms": [
+          {
+            "name": "itching",
+            "surface": "itchy",
+            "assertion": "present",
+            "temporality": "current",
+            "experiencer": "patient",
+            "duration": null,
+            "duration_days": null,
+            "severity": null,
+            "onset": null,
+            "progression": null,
+            "locations": [
+              "arms",
+              "legs"
+            ],
+            "source": "text"
+          },
+          {
+            "name": "rash",
+            "surface": "scaly patches",
+            "assertion": "present",
+            "temporality": "current",
+            "experiencer": "patient",
+            "duration": null,
+            "duration_days": null,
+            "severity": null,
+            "onset": null,
+            "progression": null,
+            "locations": [
+              "arms",
+              "legs"
+            ],
+            "source": "text"
+          }
+        ],
+        "symptom_groups": [
+          {
+            "text": "My arms and legs have red, itchy, dry scaly patches",
+            "symptom_indices": [
+              0,
+              1
+            ]
+          }
+        ],
+        "conflicts": [],
+        "reported_context": {
+          "conditions": [],
+          "medications": [],
+          "allergies": []
+        },
+        "status": "completed",
+        "model": {
+          "algorithm": "MPML-C",
+          "score_type": "cosine_similarity",
+          "embedding_model": "sentence-transformers/all-mpnet-base-v2",
+          "model_version": "1.0.0",
+          "models": {
+            "disease": {
+              "task": "disease",
+              "source": "symptom2disease",
+              "mode": "whole",
+              "encoder": {
+                "name": "sentence-transformers/all-mpnet-base-v2",
+                "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+                "digest": "56a47f025ff3a398028c98aa85711d9915d99dc95e77ac5872708e4138a31151",
+                "dimension": 768,
+                "representation": "overlapping-token-windows-v1"
+              },
+              "model_version": "1.0.0",
+              "max_prototypes": 10,
+              "training_records": 704,
+              "validation_records": 228
+            },
+            "medicine": {
+              "task": "medicine",
+              "source": "openfda",
+              "mode": "whole",
+              "encoder": {
+                "name": "sentence-transformers/all-mpnet-base-v2",
+                "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+                "digest": "56a47f025ff3a398028c98aa85711d9915d99dc95e77ac5872708e4138a31151",
+                "dimension": 768,
+                "representation": "overlapping-token-windows-v1"
+              },
+              "model_version": "1.0.0",
+              "max_prototypes": 1,
+              "training_records": 8,
+              "validation_records": 0
+            },
+            "disease_contextual": {
+              "task": "disease_contextual",
+              "source": "symptom2disease",
+              "mode": "groups",
+              "encoder": {
+                "name": "sentence-transformers/all-mpnet-base-v2",
+                "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+                "digest": "56a47f025ff3a398028c98aa85711d9915d99dc95e77ac5872708e4138a31151",
+                "dimension": 768,
+                "representation": "overlapping-token-windows-v1"
+              },
+              "model_version": "1.0.0",
+              "max_prototypes": 1,
+              "training_records": 704,
+              "validation_records": 228
+            }
+          }
+        },
+        "severity": {
+          "level": "insufficient_information",
+          "hospital_referral": null,
+          "reason": "The available evidence and rule coverage cannot establish an urgency level.",
+          "red_flags": [],
+          "sources": []
+        },
+        "existing_conditions": [],
+        "disease_predictions": [
+          {
+            "disease": "psoriasis",
+            "similarity_score": 0.8250977993011475,
+            "score_type": "cosine_similarity",
+            "matched_symptoms": [
+              "itching",
+              "rash"
+            ],
+            "matched_symptom_groups": [],
+            "matched_prototype": {
+              "id": 102,
+              "source": "Symptom2Disease",
+              "origin": "unverified"
+            },
+            "supporting_evidence": [
+              "itching",
+              "rash"
+            ],
+            "contradictory_evidence": [],
+            "status": "candidate_for_review",
+            "clinical_urgency": null,
+            "dataset_source": "Symptom2Disease",
+            "model_version": "1.0.0",
+            "representation": "disease"
+          }
+        ],
+        "differential_diagnosis_groups": [],
+        "potential_coexisting_conditions": [],
+        "medicine_predictions": [],
+        "medicines_for_review": [],
+        "rejected_medicines": [],
+        "drug_interactions": [],
+        "follow_up_questions": [
+          "When did each current symptom start?",
+          "Did the symptoms come on suddenly or gradually?",
+          "Have the symptoms been getting worse, improving, or staying the same?"
+        ],
+        "missing_information": [
+          "duration",
+          "onset",
+          "progression"
+        ],
+        "warnings": [],
+        "sources": [
+          "https://www.kaggle.com/datasets/niyarrbarman/symptom2disease"
+        ],
+        "disease_status": "candidates_for_review",
+        "medicine_status": "not_requested"
+      },
+      "warm_http_ms_median": 65.99
+    },
+    "multiple_symptom_patterns": {
+      "endpoint": "/predict",
+      "request": {
+        "symptom_text": "I have a runny nose, sneezing and a sore throat for three days. I have also been feeling extremely thirsty and urinating frequently for the last month."
+      },
+      "response": {
+        "original_description": "I have a runny nose, sneezing and a sore throat for three days. I have also been feeling extremely thirsty and urinating frequently for the last month.",
+        "extracted_symptoms": [
+          {
+            "name": "runny nose",
+            "surface": "runny nose",
+            "assertion": "present",
+            "temporality": "current",
+            "experiencer": "patient",
+            "duration": "for three days",
+            "duration_days": 3.0,
+            "severity": null,
+            "onset": null,
+            "progression": null,
+            "locations": [
+              "nose",
+              "throat"
+            ],
+            "source": "text"
+          },
+          {
+            "name": "sneezing",
+            "surface": "sneezing",
+            "assertion": "present",
+            "temporality": "current",
+            "experiencer": "patient",
+            "duration": "for three days",
+            "duration_days": 3.0,
+            "severity": null,
+            "onset": null,
+            "progression": null,
+            "locations": [
+              "nose",
+              "throat"
+            ],
+            "source": "text"
+          },
+          {
+            "name": "sore throat",
+            "surface": "sore throat",
+            "assertion": "present",
+            "temporality": "current",
+            "experiencer": "patient",
+            "duration": "for three days",
+            "duration_days": 3.0,
+            "severity": null,
+            "onset": null,
+            "progression": null,
+            "locations": [
+              "nose",
+              "throat"
+            ],
+            "source": "text"
+          },
+          {
+            "name": "excessive thirst",
+            "surface": "extremely thirsty",
+            "assertion": "present",
+            "temporality": "historical",
+            "experiencer": "patient",
+            "duration": null,
+            "duration_days": null,
+            "severity": "extremely",
+            "onset": null,
+            "progression": null,
+            "locations": [],
+            "source": "text"
+          },
+          {
+            "name": "frequent urination",
+            "surface": "urinating frequently",
+            "assertion": "present",
+            "temporality": "historical",
+            "experiencer": "patient",
+            "duration": null,
+            "duration_days": null,
+            "severity": "extremely",
+            "onset": null,
+            "progression": null,
+            "locations": [],
+            "source": "text"
+          }
+        ],
+        "symptom_groups": [
+          {
+            "text": "I have a runny nose, sneezing and a sore throat for three days",
+            "symptom_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "text": "I have also been feeling extremely thirsty and urinating frequently for the last month",
+            "symptom_indices": [
+              3,
+              4
+            ]
+          }
+        ],
+        "conflicts": [],
+        "reported_context": {
+          "conditions": [],
+          "medications": [],
+          "allergies": []
+        },
+        "status": "completed",
+        "model": {
+          "algorithm": "MPML-C",
+          "score_type": "cosine_similarity",
+          "embedding_model": "sentence-transformers/all-mpnet-base-v2",
+          "model_version": "1.0.0",
+          "models": {
+            "disease": {
+              "task": "disease",
+              "source": "symptom2disease",
+              "mode": "whole",
+              "encoder": {
+                "name": "sentence-transformers/all-mpnet-base-v2",
+                "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+                "digest": "56a47f025ff3a398028c98aa85711d9915d99dc95e77ac5872708e4138a31151",
+                "dimension": 768,
+                "representation": "overlapping-token-windows-v1"
+              },
+              "model_version": "1.0.0",
+              "max_prototypes": 10,
+              "training_records": 704,
+              "validation_records": 228
+            },
+            "medicine": {
+              "task": "medicine",
+              "source": "openfda",
+              "mode": "whole",
+              "encoder": {
+                "name": "sentence-transformers/all-mpnet-base-v2",
+                "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+                "digest": "56a47f025ff3a398028c98aa85711d9915d99dc95e77ac5872708e4138a31151",
+                "dimension": 768,
+                "representation": "overlapping-token-windows-v1"
+              },
+              "model_version": "1.0.0",
+              "max_prototypes": 1,
+              "training_records": 8,
+              "validation_records": 0
+            },
+            "disease_contextual": {
+              "task": "disease_contextual",
+              "source": "symptom2disease",
+              "mode": "groups",
+              "encoder": {
+                "name": "sentence-transformers/all-mpnet-base-v2",
+                "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+                "digest": "56a47f025ff3a398028c98aa85711d9915d99dc95e77ac5872708e4138a31151",
+                "dimension": 768,
+                "representation": "overlapping-token-windows-v1"
+              },
+              "model_version": "1.0.0",
+              "max_prototypes": 1,
+              "training_records": 704,
+              "validation_records": 228
+            }
+          }
+        },
+        "severity": {
+          "level": "insufficient_information",
+          "hospital_referral": null,
+          "reason": "The available evidence and rule coverage cannot establish an urgency level.",
+          "red_flags": [],
+          "sources": []
+        },
+        "existing_conditions": [],
+        "disease_predictions": [],
+        "differential_diagnosis_groups": [],
+        "potential_coexisting_conditions": [],
+        "medicine_predictions": [],
+        "medicines_for_review": [],
+        "rejected_medicines": [],
+        "drug_interactions": [],
+        "follow_up_questions": [
+          "Did the symptoms come on suddenly or gradually?",
+          "Have the symptoms been getting worse, improving, or staying the same?"
+        ],
+        "missing_information": [
+          "onset",
+          "progression"
+        ],
+        "warnings": [],
+        "sources": [],
+        "disease_status": "insufficient_evidence",
+        "medicine_status": "uncalibrated_model"
+      },
+      "warm_http_ms_median": 73.26
+    },
+    "emergency": {
+      "endpoint": "/predict",
+      "request": {
+        "symptom_text": "I have a sore throat. Today I developed sudden severe chest pain and difficulty breathing.",
+        "proposed_medications": [
+          "naproxen"
+        ]
+      },
+      "response": {
+        "original_description": "I have a sore throat. Today I developed sudden severe chest pain and difficulty breathing.",
+        "extracted_symptoms": [
+          {
+            "name": "sore throat",
+            "surface": "sore throat",
+            "assertion": "present",
+            "temporality": "current",
+            "experiencer": "patient",
+            "duration": null,
+            "duration_days": null,
+            "severity": null,
+            "onset": null,
+            "progression": null,
+            "locations": [
+              "throat"
+            ],
+            "source": "text"
+          },
+          {
+            "name": "chest pain",
+            "surface": "chest pain",
+            "assertion": "present",
+            "temporality": "current",
+            "experiencer": "patient",
+            "duration": null,
+            "duration_days": null,
+            "severity": "severe",
+            "onset": "sudden",
+            "progression": null,
+            "locations": [
+              "chest"
+            ],
+            "source": "text"
+          },
+          {
+            "name": "breathing difficulty",
+            "surface": "difficulty breathing",
+            "assertion": "present",
+            "temporality": "current",
+            "experiencer": "patient",
+            "duration": null,
+            "duration_days": null,
+            "severity": "severe",
+            "onset": "sudden",
+            "progression": null,
+            "locations": [
+              "chest"
+            ],
+            "source": "text"
+          }
+        ],
+        "symptom_groups": [
+          {
+            "text": "I have a sore throat",
+            "symptom_indices": [
+              0
+            ]
+          },
+          {
+            "text": "I developed sudden severe chest pain and difficulty breathing",
+            "symptom_indices": [
+              1,
+              2
+            ]
+          }
+        ],
+        "conflicts": [],
+        "reported_context": {
+          "conditions": [],
+          "medications": [],
+          "allergies": []
+        },
+        "status": "emergency_referral",
+        "model": {
+          "algorithm": "MPML-C",
+          "score_type": "cosine_similarity",
+          "embedding_model": "sentence-transformers/all-mpnet-base-v2",
+          "model_version": "1.0.0",
+          "models": {
+            "disease": {
+              "task": "disease",
+              "source": "symptom2disease",
+              "mode": "whole",
+              "encoder": {
+                "name": "sentence-transformers/all-mpnet-base-v2",
+                "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+                "digest": "56a47f025ff3a398028c98aa85711d9915d99dc95e77ac5872708e4138a31151",
+                "dimension": 768,
+                "representation": "overlapping-token-windows-v1"
+              },
+              "model_version": "1.0.0",
+              "max_prototypes": 10,
+              "training_records": 704,
+              "validation_records": 228
+            },
+            "medicine": {
+              "task": "medicine",
+              "source": "openfda",
+              "mode": "whole",
+              "encoder": {
+                "name": "sentence-transformers/all-mpnet-base-v2",
+                "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+                "digest": "56a47f025ff3a398028c98aa85711d9915d99dc95e77ac5872708e4138a31151",
+                "dimension": 768,
+                "representation": "overlapping-token-windows-v1"
+              },
+              "model_version": "1.0.0",
+              "max_prototypes": 1,
+              "training_records": 8,
+              "validation_records": 0
+            },
+            "disease_contextual": {
+              "task": "disease_contextual",
+              "source": "symptom2disease",
+              "mode": "groups",
+              "encoder": {
+                "name": "sentence-transformers/all-mpnet-base-v2",
+                "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+                "digest": "56a47f025ff3a398028c98aa85711d9915d99dc95e77ac5872708e4138a31151",
+                "dimension": 768,
+                "representation": "overlapping-token-windows-v1"
+              },
+              "model_version": "1.0.0",
+              "max_prototypes": 1,
+              "training_records": 704,
+              "validation_records": 228
+            }
+          }
+        },
+        "severity": {
+          "level": "emergency",
+          "hospital_referral": true,
+          "reason": "Seek emergency help now. Call your local emergency services.",
+          "red_flags": [
+            "Current chest pain with breathing difficulty",
+            "Severe breathing difficulty",
+            "Sudden severe chest pain"
+          ],
+          "sources": [
+            "https://www.nhs.uk/symptoms/chest-pain/",
+            "https://www.nhs.uk/symptoms/shortness-of-breath/"
+          ]
+        },
+        "existing_conditions": [],
+        "disease_predictions": [],
+        "differential_diagnosis_groups": [],
+        "potential_coexisting_conditions": [],
+        "medicine_predictions": [],
+        "medicines_for_review": [],
+        "rejected_medicines": [
+          {
+            "medicine": "naproxen",
+            "status": "blocked_by_emergency_assessment"
+          }
+        ],
+        "drug_interactions": [],
+        "follow_up_questions": [],
+        "missing_information": [],
+        "warnings": [],
+        "sources": [
+          "https://www.nhs.uk/symptoms/chest-pain/",
+          "https://www.nhs.uk/symptoms/shortness-of-breath/"
+        ],
+        "disease_status": "blocked_by_emergency_assessment",
+        "medicine_status": "blocked_by_emergency_assessment"
+      },
+      "warm_http_ms_median": 3.38
+    },
+    "negated_emergency_signals": {
+      "endpoint": "/assess/severity",
+      "request": {
+        "symptom_text": "I do not have chest pain or difficulty breathing."
+      },
+      "response": {
+        "level": "insufficient_information",
+        "hospital_referral": null,
+        "reason": "The available evidence and rule coverage cannot establish an urgency level.",
+        "red_flags": [],
+        "sources": []
+      },
+      "warm_http_ms_median": 2.83
+    },
+    "interactions": {
+      "endpoint": "/check/interactions",
+      "request": {
+        "current_medications": [
+          "warfarin"
+        ],
+        "proposed_medications": [
+          "ibuprofen",
+          "unknown product"
+        ]
+      },
+      "response": {
+        "status": "findings_detected",
+        "drug_interactions": [
+          {
+            "products": [
+              "warfarin",
+              "ibuprofen"
+            ],
+            "ingredients": [
+              "ibuprofen",
+              "warfarin"
+            ],
+            "status": "interaction_detected",
+            "source": "https://ddinter2.scbdd.com/download/",
+            "evidence": [
+              {
+                "severity": "Major",
+                "snapshot": "DDInter / ddinter_2_0/ddinter_downloads_code_B.csv"
+              },
+              {
+                "severity": "Major",
+                "snapshot": "DDInter / ddinter_2_0/ddinter_downloads_code_R.csv"
+              }
+            ]
+          }
+        ],
+        "medicines_for_review": [
+          {
+            "medicine": "unknown product",
+            "ingredients": [],
+            "status": "insufficient_information",
+            "reasons": [
+              "Verified indication compatibility has not been established for this proposal.",
+              "Active ingredients could not be resolved."
+            ],
+            "missing_information": [
+              "pregnant",
+              "kidney_condition",
+              "liver_condition",
+              "heavy_alcohol_use",
+              "pain_reliever_reaction",
+              "perioperative_heart_surgery",
+              "stomach_bleeding_risk",
+              "age",
+              "allergy_history"
+            ],
+            "interaction_coverage": "unknown",
+            "patient_risk_factors": {
+              "pregnant": null,
+              "kidney_condition": null,
+              "liver_condition": null,
+              "heavy_alcohol_use": null,
+              "pain_reliever_reaction": null,
+              "perioperative_heart_surgery": null,
+              "stomach_bleeding_risk": null
+            },
+            "age": null,
+            "label": null
+          }
+        ],
+        "rejected_medicines": [
+          {
+            "medicine": "ibuprofen",
+            "ingredients": [
+              "ibuprofen"
+            ],
+            "status": "interaction_or_duplicate_detected",
+            "reasons": [
+              "Review the recorded interaction or ingredient overlap.",
+              "Verified indication compatibility has not been established for this proposal."
+            ],
+            "missing_information": [
+              "pregnant",
+              "kidney_condition",
+              "liver_condition",
+              "heavy_alcohol_use",
+              "pain_reliever_reaction",
+              "perioperative_heart_surgery",
+              "stomach_bleeding_risk",
+              "age",
+              "allergy_history"
+            ],
+            "interaction_coverage": "unknown",
+            "patient_risk_factors": {
+              "pregnant": null,
+              "kidney_condition": null,
+              "liver_condition": null,
+              "heavy_alcohol_use": null,
+              "pain_reliever_reaction": null,
+              "perioperative_heart_surgery": null,
+              "stomach_bleeding_risk": null
+            },
+            "age": null,
+            "label": null
+          }
+        ],
+        "severity": {
+          "level": "insufficient_information",
+          "hospital_referral": null,
+          "reason": "The available evidence and rule coverage cannot establish an urgency level.",
+          "red_flags": [],
+          "sources": []
+        }
+      },
+      "warm_http_ms_median": 5.39
+    },
+    "medication_abstention": {
+      "endpoint": "/predict/medicines",
+      "request": {
+        "symptom_text": "headache"
+      },
+      "response": {
+        "original_description": "headache",
+        "extracted_symptoms": [
+          {
+            "name": "headache",
+            "surface": "headache",
+            "assertion": "present",
+            "temporality": "current",
+            "experiencer": "patient",
+            "duration": null,
+            "duration_days": null,
+            "severity": null,
+            "onset": null,
+            "progression": null,
+            "locations": [],
+            "source": "text"
+          }
+        ],
+        "symptom_groups": [
+          {
+            "text": "headache",
+            "symptom_indices": [
+              0
+            ]
+          }
+        ],
+        "conflicts": [],
+        "reported_context": {
+          "conditions": [],
+          "medications": [],
+          "allergies": []
+        },
+        "status": "completed",
+        "model": {
+          "algorithm": "MPML-C",
+          "score_type": "cosine_similarity",
+          "embedding_model": "sentence-transformers/all-mpnet-base-v2",
+          "model_version": "1.0.0",
+          "models": {
+            "disease": {
+              "task": "disease",
+              "source": "symptom2disease",
+              "mode": "whole",
+              "encoder": {
+                "name": "sentence-transformers/all-mpnet-base-v2",
+                "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+                "digest": "56a47f025ff3a398028c98aa85711d9915d99dc95e77ac5872708e4138a31151",
+                "dimension": 768,
+                "representation": "overlapping-token-windows-v1"
+              },
+              "model_version": "1.0.0",
+              "max_prototypes": 10,
+              "training_records": 704,
+              "validation_records": 228
+            },
+            "medicine": {
+              "task": "medicine",
+              "source": "openfda",
+              "mode": "whole",
+              "encoder": {
+                "name": "sentence-transformers/all-mpnet-base-v2",
+                "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+                "digest": "56a47f025ff3a398028c98aa85711d9915d99dc95e77ac5872708e4138a31151",
+                "dimension": 768,
+                "representation": "overlapping-token-windows-v1"
+              },
+              "model_version": "1.0.0",
+              "max_prototypes": 1,
+              "training_records": 8,
+              "validation_records": 0
+            },
+            "disease_contextual": {
+              "task": "disease_contextual",
+              "source": "symptom2disease",
+              "mode": "groups",
+              "encoder": {
+                "name": "sentence-transformers/all-mpnet-base-v2",
+                "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+                "digest": "56a47f025ff3a398028c98aa85711d9915d99dc95e77ac5872708e4138a31151",
+                "dimension": 768,
+                "representation": "overlapping-token-windows-v1"
+              },
+              "model_version": "1.0.0",
+              "max_prototypes": 1,
+              "training_records": 704,
+              "validation_records": 228
+            }
+          }
+        },
+        "severity": {
+          "level": "insufficient_information",
+          "hospital_referral": null,
+          "reason": "The available evidence and rule coverage cannot establish an urgency level.",
+          "red_flags": [],
+          "sources": []
+        },
+        "existing_conditions": [],
+        "disease_predictions": [],
+        "differential_diagnosis_groups": [],
+        "potential_coexisting_conditions": [],
+        "medicine_predictions": [],
+        "medicines_for_review": [],
+        "rejected_medicines": [],
+        "drug_interactions": [],
+        "follow_up_questions": [
+          "When did each current symptom start?",
+          "Did the symptoms come on suddenly or gradually?",
+          "Have the symptoms been getting worse, improving, or staying the same?"
+        ],
+        "missing_information": [
+          "duration",
+          "onset",
+          "progression"
+        ],
+        "warnings": [],
+        "sources": [],
+        "disease_status": "not_requested",
+        "medicine_status": "uncalibrated_model"
+      },
+      "warm_http_ms_median": 3.12
+    }
+  },
+  "runtime_rss_bytes": {
+    "before_startup": 62001152,
+    "models_loaded": 938127360,
+    "after_examples": 931831808
+  },
+  "long_text_tail_changes_embedding": true
+}

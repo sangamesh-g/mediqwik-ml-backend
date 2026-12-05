@@ -1,0 +1,726 @@
+[
+  {
+    "set_id": "0005aafa-08f8-4990-a54d-cc097195708f",
+    "label": "acetaminophen",
+    "ingredients": [
+      "acetaminophen"
+    ],
+    "brands": [
+      "Pain Reliever Extra Strength"
+    ],
+    "generic_names": [
+      "ACETAMINOPHEN"
+    ],
+    "category": [],
+    "application_numbers": [
+      "M013"
+    ],
+    "prescription_status": "HUMAN OTC DRUG",
+    "indications": [
+      "Uses temporarily relieves minor aches and pains due to: headache the common cold backache minor pain of arthritis toothache muscular aches premenstrual and menstrual cramps temporarily reduces fever"
+    ],
+    "label_sections": {
+      "purpose": [
+        "Purpose Pain reliever/fever reducer"
+      ],
+      "warnings": [
+        "Warnings Liver warning: This product contains acetaminophen. Severe liver damage may occur if you take more than 4,000 mg of acetaminophen in 24 hours with other drugs containing acetaminophen 3 or more alcoholic drinks every day while using this product Allergy alert: Acetaminophen may cause severe skin reactions. Symptoms may include: skin reddening blisters rash If a skin reaction occurs, stop use and seek medical help right away. Do not use if you are allergic to acetaminophen or any of the inactive ingredients in this product with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist. Ask a doctor before use if you have liver disease. Ask a doctor or pharmacist before use if you are taking the blood thinning drug warfarin. Stop use and ask a doctor if new symptoms occur pain gets worse or lasts more than 10 days fever gets worse or lasts more than 3 days redness or swelling is present These could be signs of a serious condition. If pregnant or breast-feeding, ask a health professional before use. Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away. Prompt medical attention is critical for adults as well as for children even if you do not notice any signs or symptoms."
+      ],
+      "do_not_use": [
+        "Do not use if you are allergic to acetaminophen or any of the inactive ingredients in this product with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist."
+      ],
+      "ask_doctor": [
+        "Ask a doctor before use if you have liver disease."
+      ],
+      "ask_doctor_or_pharmacist": [
+        "Ask a doctor or pharmacist before use if you are taking the blood thinning drug warfarin."
+      ],
+      "pregnancy_or_breast_feeding": [
+        "If pregnant or breast-feeding, ask a health professional before use."
+      ],
+      "dosage_and_administration": [
+        "Directions do not take more than directed adults and children 12 years and over take 2 gelcaps every 6 hours while symptoms last do not take more than 6 gelcaps in 24 hours, unless directed by a doctor do not take for more than 10 days unless directed by a doctor children under 12 years: ask a doctor"
+      ]
+    },
+    "jurisdiction": "US",
+    "effective_date": "20260102",
+    "version": "20",
+    "source": "https://open.fda.gov/data/spl/",
+    "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0005aafa-08f8-4990-a54d-cc097195708f"
+  },
+  {
+    "set_id": "00146b91-008d-4b16-95b0-6077f98821be",
+    "label": "acetaminophen",
+    "ingredients": [
+      "acetaminophen"
+    ],
+    "brands": [
+      "basic care acetaminophen"
+    ],
+    "generic_names": [
+      "ACETAMINOPHEN"
+    ],
+    "category": [],
+    "application_numbers": [
+      "M013"
+    ],
+    "prescription_status": "HUMAN OTC DRUG",
+    "indications": [
+      "Uses \u2022 temporarily relieves minor aches and pains due to: \u2022 headache \u2022 muscular aches \u2022 backache \u2022 minor pain of arthritis \u2022 the common cold \u2022 toothache \u2022 premenstrual and menstrual cramps \u2022 temporarily reduces fever"
+    ],
+    "label_sections": {
+      "purpose": [
+        "Purpose Pain reliever/fever reducer"
+      ],
+      "warnings": [
+        "Warnings Liver warning: This product contains acetaminophen. Severe liver damage may occur if you take \u2022 more than 4,000 mg of acetaminophen in 24 hours \u2022 with other drugs containing acetaminophen \u2022 3 or more alcoholic drinks every day while using this product Allergy alert: Acetaminophen may cause severe skin reactions. Symptoms may include: \u2022 skin reddening \u2022 blisters \u2022 rash If a skin reaction occurs, stop use and seek medical help right away. Do not use \u2022 with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist. \u2022 if you have ever had an allergic reaction to this product or any of its ingredients Ask a doctor before use if you have liver disease Ask a doctor or pharmacist before use if you are taking the blood thinning drug warfarin Stop use and ask a doctor if \u2022 pain gets worse or lasts more than 10 days \u2022 fever gets worse or lasts more than 3 days \u2022 new symptoms occur \u2022 redness or swelling is present These could be signs of a serious condition. If pregnant or breast-feeding, ask a health professional before use. Keep out of reach of children. Overdose warning: In case of overdose, get medical help or contact a Poison Control Center right away (1-800-222-1222). Quick medical attention is critical for adults as well as for children even if you do not notice any signs or symptoms."
+      ],
+      "do_not_use": [
+        "Do not use \u2022 with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist. \u2022 if you have ever had an allergic reaction to this product or any of its ingredients"
+      ],
+      "ask_doctor": [
+        "Ask a doctor before use if you have liver disease"
+      ],
+      "ask_doctor_or_pharmacist": [
+        "Ask a doctor or pharmacist before use if you are taking the blood thinning drug warfarin"
+      ],
+      "pregnancy_or_breast_feeding": [
+        "If pregnant or breast-feeding, ask a health professional before use."
+      ],
+      "dosage_and_administration": [
+        "Directions \u2022 do not take more than directed (see overdose warning) adults and children 12 years and over \u2022 take 2 caplets every 6 hours while symptoms last \u2022 do not take more than 6 caplets in 24 hours, unless directed by a doctor \u2022 do not use for more than 10 days unless directed by a doctor children under 12 years ask a doctor"
+      ]
+    },
+    "jurisdiction": "US",
+    "effective_date": "20241024",
+    "version": "3",
+    "source": "https://open.fda.gov/data/spl/",
+    "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00146b91-008d-4b16-95b0-6077f98821be"
+  },
+  {
+    "set_id": "001817ea-906e-47f7-8605-41ba5a9abd21",
+    "label": "esomeprazole magnesium",
+    "ingredients": [
+      "esomeprazole magnesium"
+    ],
+    "brands": [
+      "Acid Reducer"
+    ],
+    "generic_names": [
+      "ESOMEPRAZOLE MAGNESIUM"
+    ],
+    "category": [],
+    "application_numbers": [
+      "ANDA212088"
+    ],
+    "prescription_status": "HUMAN OTC DRUG",
+    "indications": [
+      "Uses treats frequent heartburn (occurs 2 or more days a week) not intended for immediate relief of heartburn; this drug may take 1 to 4 days for full effect"
+    ],
+    "label_sections": {
+      "purpose": [
+        "Purpose Acid reducer"
+      ],
+      "warnings": [
+        "Warnings Allergy alert : Do not use if you are allergic to esomeprazole. Esomeprazole may cause severe skin reactions. Symptoms may include: skin reddening blisters rash If an allergic reaction occurs, stop use and seek medical help right away."
+      ],
+      "do_not_use": [
+        "Do not use if you have: trouble or pain swallowing food, vomiting with blood, or bloody or black stools heartburn with lightheadedness, sweating or dizziness chest pain or shoulder pain with shortness of breath; sweating; pain spreading to arms, neck or shoulders; or lightheadedness frequent chest pain These may be signs of a serious condition. See your doctor."
+      ],
+      "ask_doctor": [
+        "Ask a doctor before use if you have had heartburn over 3 months. This may be a sign of a more serious condition. frequent wheezing, particularly with heartburn unexplained weight loss nausea or vomiting stomach pain"
+      ],
+      "ask_doctor_or_pharmacist": [
+        "Ask a doctor or pharmacist before use if you are taking taking a prescription drug. Acid reducers may interact with certain prescription drugs."
+      ],
+      "pregnancy_or_breast_feeding": [
+        "If pregnant or breast-feeding, ask a health professional before use."
+      ],
+      "dosage_and_administration": [
+        "Directions adults 18 years of age and older this product is to be used once a day (every 24 hours), every day for 14 days may take 1 to 4 days for full effect 14-Day Course of Treatment \u2022 swallow 1 tablet with a glass of water before eating in the morning \u2022 take every day for 14 days \u2022 do not take more than 1 tablet a day \u2022 swallow whole. Do not crush or chew capsules. \u2022 do not use for more than 14 days unless directed by your doctor Repeated 14-Day Courses (if needed) \u2022 you may repeat a 14-day course every 4 months \u2022 do not take for more than 14 days or more often than every 4 months unless directed by a doctor children under 18 years of age: ask a doctor before use. Heartburn in children may sometimes be caused by a serious condition ."
+      ]
+    },
+    "jurisdiction": "US",
+    "effective_date": "20260121",
+    "version": "6",
+    "source": "https://open.fda.gov/data/spl/",
+    "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=001817ea-906e-47f7-8605-41ba5a9abd21"
+  },
+  {
+    "set_id": "002052df-83ac-4efd-926c-b60a8f64cec4",
+    "label": "naproxen sodium",
+    "ingredients": [
+      "naproxen sodium"
+    ],
+    "brands": [
+      "Naproxen Sodium 220mg"
+    ],
+    "generic_names": [
+      "NAPROXEN SODIUM 220MG"
+    ],
+    "category": [],
+    "application_numbers": [
+      "ANDA090545"
+    ],
+    "prescription_status": "HUMAN OTC DRUG",
+    "indications": [
+      "Uses temporarily relieves minor aches and pains due to: minor pain of arthritis muscular aches backache menstrual cramps headache toothache the common cold temporarily reduces fever"
+    ],
+    "label_sections": {
+      "purpose": [
+        "Purpose Pain reliever/fever reducer"
+      ],
+      "warnings": [
+        "Warnings Allergy alert: Naproxen sodium may cause a severe allergic reaction, especially in people allergic to aspirin. Symptoms may include hives facial swelling asthma (wheezing) shock skin reddening rash blisters If an allergic reaction occurs, stop use and seek medical help right away. Stomach bleeding warning: This product contains an NSAID, which may cause severe stomach bleeding. The chance is higher if you are age 60 or older have had stomach ulcers or bleeding problems take a blood thinning (anticoagulant) or steroid drug take other drugs containing prescription or nonprescription NSAIDs (aspirin, ibuprofen, naproxen, or others) have 3 or more alcoholic drinks every day while using this product take more or for a longer time than directed. Heart attack and stroke warning: NSAIDs, except aspirin, increase the risk of heart attack, heart failure, and stroke. These can be fatal. The risk is higher if you use more than directed or for longer than directed. Do not use if you have ever had an allergic reaction to any other pain reliever/fever reducer right before or after heart surgery Ask a doctor before use if the stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, or kidney disease you are taking a diuretic you have problems or serious side effects from taking pain relievers or fever reducers you have asthma Ask a doctor or pharmacist before use if you are under a doctor\u2019s care for any serious condition taking any other drug When using this product take with food or milk if stomach upset occurs the risk of heart attack or stroke may increase if you use more than directed or for longer than directed Stop use and ask a doctor if you experience any of the following signs of stomach bleeding: feel faint vomit blood have bloody or black stools have stomach pain that does not get better you have symptoms of heart problems or stroke: chest pain trouble breathing weakness in one part or side of body slurred speech leg swelling pain gets worse or lasts more than 10 days fever gets worse or lasts more than 3 days you have difficulty swallowing it feels like the pill is stuck in your throat redness or swelling is present in the painful area any new symptoms appear If pregnant or breast-feeding, If pregnant or breast-feeding, ask a health professional before use. It is especially important not to use naproxen sodium during the last 3 months of pregnancy unless definitely directed to do so by a doctor because it may cause problems in the unborn child or complications during delivery. Keep out of reach of children Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center (1-800-222-1222) right away."
+      ],
+      "do_not_use": [
+        "Do not use if you have ever had an allergic reaction to any other pain reliever/fever reducer right before or after heart surgery"
+      ],
+      "ask_doctor": [
+        "Ask a doctor before use if the stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, or kidney disease you are taking a diuretic you have problems or serious side effects from taking pain relievers or fever reducers you have asthma"
+      ],
+      "ask_doctor_or_pharmacist": [
+        "Ask a doctor or pharmacist before use if you are under a doctor\u2019s care for any serious condition taking any other drug"
+      ],
+      "pregnancy_or_breast_feeding": [
+        "If pregnant or breast-feeding, If pregnant or breast-feeding, ask a health professional before use. It is especially important not to use naproxen sodium during the last 3 months of pregnancy unless definitely directed to do so by a doctor because it may cause problems in the unborn child or complications during delivery."
+      ],
+      "dosage_and_administration": [
+        "Directions do not take more than directed the smallest effective dose should be used drink a full glass of water with each dose Adults and children 12 years and older: take 1 caplet every 8 to 12 hours while symptoms last for the first dose you may take 2 caplets within the first hour do not exceed 2 caplets in any 8 to 12 hour period do not exceed 3 caplets in a 24 hour period Children under 12 years: ask a doctor"
+      ]
+    },
+    "jurisdiction": "US",
+    "effective_date": "20181214",
+    "version": "1",
+    "source": "https://open.fda.gov/data/spl/",
+    "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=002052df-83ac-4efd-926c-b60a8f64cec4"
+  },
+  {
+    "set_id": "0028be18-5162-ff51-e063-6294a90ae517",
+    "label": "menthol",
+    "ingredients": [
+      "menthol"
+    ],
+    "brands": [
+      "Equate Honey Lemon Cough Drops"
+    ],
+    "generic_names": [
+      "MENTHOL"
+    ],
+    "category": [],
+    "application_numbers": [
+      "M012"
+    ],
+    "prescription_status": "HUMAN OTC DRUG",
+    "indications": [
+      "Uses temporarily relieves: cough as may occur with a cold occasional minor irritation and sore throat"
+    ],
+    "label_sections": {
+      "purpose": [
+        "Purpose Cough suppressant / Oral anesthetic"
+      ],
+      "warnings": [
+        "Warnings Sore throat warning: if sor throat is severe, persists for more than 2 days, is accompanied or followed by fever, headache, rash, swelling, nausea, or vomiting, consult a doctor promptly. If sore mouth symptoms do not improve in 7 days, see your dentist or doctor promptly. These symptoms may be serious."
+      ],
+      "ask_doctor": [
+        "Ask a doctor before use if you have persistent or chronic cough such as occurs with smoking, asthma, or emphysema cough accompanied by excessive phlegm (mucus)"
+      ],
+      "pregnancy_or_breast_feeding": [
+        "If pregnant or breast-feeding , ask a health professional before use."
+      ],
+      "dosage_and_administration": [
+        "Directions adults and children 5 years and over - dissolve 1 lozenge slowly in mouth. Repeat every 2 hours as needed or as directed by a doctor. children under 5 years - ask a doctor"
+      ]
+    },
+    "jurisdiction": "US",
+    "effective_date": "20251223",
+    "version": "3",
+    "source": "https://open.fda.gov/data/spl/",
+    "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0028be18-5162-ff51-e063-6294a90ae517"
+  },
+  {
+    "set_id": "0035a4fd-8dd5-4534-a1b5-f510d637f721",
+    "label": "acetaminophen",
+    "ingredients": [
+      "acetaminophen"
+    ],
+    "brands": [
+      "Acetaminophen"
+    ],
+    "generic_names": [
+      "ACETAMINOPHEN"
+    ],
+    "category": [],
+    "application_numbers": [
+      "ANDA207229"
+    ],
+    "prescription_status": "HUMAN OTC DRUG",
+    "indications": [
+      "Uses temporarily relieves minor aches and pains due to: minor pain of arthritis muscular aches backache premenstrual and menstrual cramp toothache the common cold headache toothache temporarily reduces fever"
+    ],
+    "label_sections": {
+      "purpose": [
+        "Purpose Pain reliever/fever reducer"
+      ],
+      "warnings": [
+        "Warnings Liver warning: This product contains acetaminophen. Severe liver damage may occur if you take more than 6 tablets in 24 hours, which is the maximum daily amount with other drugs containing acetaminophen 3 or more alcoholic drinks every day while using this product Allergy alert: acetaminophen may cause severe skin reactions. Symptoms may include: skin reddening blisters rash If a skin reaction occurs, stop use and seek medical help right away."
+      ],
+      "do_not_use": [
+        "Do not use with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist. if you are allergic to acetaminophen or any of the inactive ingredients in this product. Ask a doctor before use if you have liver disease. Ask a doctor or pharmacist before use if you are taking the blood thinning drug warfarin"
+      ],
+      "dosage_and_administration": [
+        "Directions do not take more than directed (see overdose warning). Adults: take 2 tablets every 8 hours with water swallow whole; do not crush, chew, split or dissolve do not take more than 6 tablets in 24 hours do not use for more than 10 days unless directed by a doctor. Under 18 years of age: ask a doctor"
+      ]
+    },
+    "jurisdiction": "US",
+    "effective_date": "20240124",
+    "version": "3",
+    "source": "https://open.fda.gov/data/spl/",
+    "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0035a4fd-8dd5-4534-a1b5-f510d637f721"
+  },
+  {
+    "set_id": "0035e6a4-b3ef-4e0b-aa7f-7453dd065f4d",
+    "label": "diphenhydramine hcl",
+    "ingredients": [
+      "diphenhydramine hcl"
+    ],
+    "brands": [
+      "Childrens Allergy Relief"
+    ],
+    "generic_names": [
+      "DIPHENHYDRAMINE HCL"
+    ],
+    "category": [],
+    "application_numbers": [
+      "M012"
+    ],
+    "prescription_status": "HUMAN OTC DRUG",
+    "indications": [
+      "Uses temporarily relieves these symptoms due to hay fever or other respiratory allergies: \u25a0 sneezing \u25a0 itching of the nose or throat \u25a0 runny nose \u25a0 itchy watery eyes \u25a0temporarily relieves these symptoms due to the common cold: \u25a0 sneezing \u25a0 runny nose"
+    ],
+    "label_sections": {
+      "purpose": [
+        "Purpose Antihistamine"
+      ],
+      "warnings": [
+        "Warnings Do not use \u25a0 with any other product containing diphenhydramine, even one used on skin \u25a0 to make a child sleepy Ask a doctor before use if the child has \u25a0 glaucoma \u25a0 a breathing problem such as chronic bronchitis"
+      ],
+      "ask_doctor_or_pharmacist": [
+        "Ask a doctor or pharmacist before use if the child is taking sedatives or tranquillizers"
+      ],
+      "dosage_and_administration": [
+        "Directions \u25a0 if needed, take every 4-6 hours \u25a0 do not take more than 6 doses in 24-hours children under 4 years of age Do not use children 4 to under 6 years of age Do not use unless directed by a doctor children 6 to under 12 years of age 1 to 2 teaspoonfuls (5 ml to 10 ml)"
+      ]
+    },
+    "jurisdiction": "US",
+    "effective_date": "20250122",
+    "version": "1",
+    "source": "https://open.fda.gov/data/spl/",
+    "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0035e6a4-b3ef-4e0b-aa7f-7453dd065f4d"
+  },
+  {
+    "set_id": "003a229c-b014-e9f3-e063-6294a90aa5ed",
+    "label": "menthol",
+    "ingredients": [
+      "menthol"
+    ],
+    "brands": [
+      "Equate SF Menthol Cough Drops"
+    ],
+    "generic_names": [
+      "MENTHOL"
+    ],
+    "category": [],
+    "application_numbers": [
+      "M012"
+    ],
+    "prescription_status": "HUMAN OTC DRUG",
+    "indications": [
+      "Uses temporarily relieves: cough as may occur with a cold occasional minor irritation and sore throat"
+    ],
+    "label_sections": {
+      "purpose": [
+        "Purpose Cough suppressant / Oral anesthetic"
+      ],
+      "warnings": [
+        "Warnings Sore throat warning: if sore throat is severe, persists for more than 2 days, is accompanied or followed by fever, headache, rash, swelling, nausea, or vomiting, consult a doctor promptly. If sore mouth symptoms do not improve in 7 days, see your dentist or doctor promptly. These symptoms may be serious."
+      ],
+      "ask_doctor": [
+        "Ask a doctor before use if you have persistent or chronic cough such as occurs with smoking, asthma, or emphysema cough accompanied by excessive phlegm (mucus)"
+      ],
+      "pregnancy_or_breast_feeding": [
+        "If pregnant or breast-feeding , ask a health professional before use."
+      ],
+      "dosage_and_administration": [
+        "Directions adults and children 5 years and over - dissolve 1 lozenge slowly in mouth. Repeat every 2 hours as needed or as directed by a doctor. children under 5 years - ask a doctor"
+      ]
+    },
+    "jurisdiction": "US",
+    "effective_date": "20251223",
+    "version": "3",
+    "source": "https://open.fda.gov/data/spl/",
+    "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=003a229c-b014-e9f3-e063-6294a90aa5ed"
+  },
+  {
+    "set_id": "0044c53c-11dd-41a9-a5d9-622dd8b1c144",
+    "label": "acetaminophen + dextromethorphan hydrobromide + phenylephrine hydrochloride",
+    "ingredients": [
+      "acetaminophen",
+      "dextromethorphan hydrobromide",
+      "phenylephrine hydrochloride"
+    ],
+    "brands": [
+      "Daytime Cold and Flu"
+    ],
+    "generic_names": [
+      "ACETAMINOPHEN, DEXTROMETHORPHAN HBR, PHENYLEPHRINE HCL"
+    ],
+    "category": [],
+    "application_numbers": [
+      "M012"
+    ],
+    "prescription_status": "HUMAN OTC DRUG",
+    "indications": [
+      "Uses temporarily relieves these symptoms due to a cold minor aches and pains headache nasal and sinus congestion sore throat cough due to minor throat and bronchial irritation temporarily reduces fever"
+    ],
+    "label_sections": {
+      "purpose": [
+        "Purposes Pain reliever/fever reducer Cough suppressant Nasal decongestant"
+      ],
+      "warnings": [
+        "Warnings Liver warning: This product contains acetaminophen. Severe liver damage may occur if you take: more than 4,000 mg of acetaminophen in 24 hours with other drugs containing acetaminophen 3 or more alcoholic drinks every day while using this product Allergy alert: Acetaminophen may cause severe skin reactions. Symptoms may inclide: skin reddening blisters rash If a skin reaction occurs, stop use and seek medical help right away. Sore throat warning: If sore throat is severe, persists for more than 2 days, is accompanied or followed by fever, headache, rash, nausea, or vomiting, consult a doctor promptly. Do not use if you are now taking a prescription monoamine oxidase inhibitor (MAOI) (certain drugs for depression, psychiatric or emotional conditions, or Parkinson's disease) or for 2 weeks after stopping the MAOI drug. If you do not know if your prescription drug contains an MAOI, ask a doctor or pharmacist before taking this product. with any other drug containing acetaminophen (prescription or non-prescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist. Ask a doctor before use if you have liver disease heart disease diabetes high blood pressure thyroid disease trouble urinating due to an enlarged prostate gland cough that occurs with too much phlegm (mucus) persistent or chronic cough such as occurs with smoking, asthma, or emphysema Ask a doctor or pharmacist before use if you are taking the blood thinning drug warfarin. When using this product, do not exceed recommended dosage Stop use and ask a doctor if nervousness, dizziness, or sleeplessness occur pain, cough, or nasal congestion gets worse or lasts more than 7 days fever gets worse or lasts more than 3 days redness or swelling is present new symptoms occur cough comes back or occurs with a rash or headache that lasts. These could be signs of a serious condition. If pregnant or breast-feeding, ask a health professional before use. Keep out of reach of children. Overdose warning: Taking more than the recommended dose (overdose) may cause liver damage. In case of overdose, get medical help or contact a Poison Control Center (1-800-222-1222) right away. Quick medical attention is critical for adults as well as for children even if you do not notice any signs or symptoms."
+      ],
+      "do_not_use": [
+        "Do not use if you are now taking a prescription monoamine oxidase inhibitor (MAOI) (certain drugs for depression, psychiatric or emotional conditions, or Parkinson's disease) or for 2 weeks after stopping the MAOI drug. If you do not know if your prescription drug contains an MAOI, ask a doctor or pharmacist before taking this product. with any other drug containing acetaminophen (prescription or non-prescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist."
+      ],
+      "ask_doctor": [
+        "Ask a doctor before use if you have liver disease heart disease diabetes high blood pressure thyroid disease trouble urinating due to an enlarged prostate gland cough that occurs with too much phlegm (mucus) persistent or chronic cough such as occurs with smoking, asthma, or emphysema"
+      ],
+      "ask_doctor_or_pharmacist": [
+        "Ask a doctor or pharmacist before use if you are taking the blood thinning drug warfarin."
+      ],
+      "pregnancy_or_breast_feeding": [
+        "If pregnant or breast-feeding, ask a health professional before use."
+      ],
+      "dosage_and_administration": [
+        "Directions do not take more than directed (see overdose warning ) do not take more than 6 doses (180 mL) in any 24-hour period measure only with dosing cup provided. Do not use any other dosing device. mL= milliliter keep dosing cup with product adults and children 12 years and over 30 mL every 4 hours chlldren under 12 years of age: do not use"
+      ]
+    },
+    "jurisdiction": "US",
+    "effective_date": "20240327",
+    "version": "3",
+    "source": "https://open.fda.gov/data/spl/",
+    "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0044c53c-11dd-41a9-a5d9-622dd8b1c144"
+  },
+  {
+    "set_id": "004c39cd-b4f4-1cae-e063-6394a90a0697",
+    "label": "acetaminophen",
+    "ingredients": [
+      "acetaminophen"
+    ],
+    "brands": [
+      "Acetaminophen"
+    ],
+    "generic_names": [
+      "ACETAMINOPHEN"
+    ],
+    "category": [],
+    "application_numbers": [
+      "M013"
+    ],
+    "prescription_status": "HUMAN OTC DRUG",
+    "indications": [
+      "Uses temporarily relieves minor aches and pains due to: headache muscular aches backache minor pain of arthritis the common cold toothache premenstrual and menstrual cramps temporarily reduces fever"
+    ],
+    "label_sections": {
+      "purpose": [
+        "Purpose Pain reliever/fever reducer"
+      ],
+      "warnings": [
+        "Warnings Liver warning: This product contains acetaminophen. The maximum daily dose of this product is 10 tablets (3,250 mg) in 24 hours for adults or 5 tablets (1,625 mg) in 24 hours for children. Severe liver damage may occur if adult takes more than 4,000 mg of acetaminophen in 24 hours child takes more than 5 doses in 24 hours, which is the maximum daily amount taken with other drugs containing acetaminophen adult has 3 or more alcoholic drinks every day while using this product Allergy alert: acetaminophen may cause severe skin reactions. Symptoms may include: \u2022 skin reddening \u2022 blisters \u2022 rash If a skin reaction occurs, stop use and seek medical help right away. Do not use with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist if you are allergic to acetaminophen or any of the inactive ingredients in this product Ask a doctor before use if the user has liver disease Ask a doctor or pharmacist before use if the user is taking the blood thinning drug warfarin Stop use and ask a doctor if pain gets worse or lasts more than 10 days in adults pain gets worse or lasts more than 5 days in children under 12 years fever gets worse or lasts more than 3 days new symptoms occur redness or swelling is present These could be signs of a serious condition. If pregnant or breast-feeding, ask a health professional before use. Keep out of the reach of children. Overdose warning: In the case of overdose, get medical help or contact a Poison Control Center right away. (1-800-222-1222) Quick medical attention is critical for adults as well as for children even if you do not notice any signs or symptoms."
+      ],
+      "do_not_use": [
+        "Do not use with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist if you are allergic to acetaminophen or any of the inactive ingredients in this product"
+      ],
+      "ask_doctor": [
+        "Ask a doctor before use if the user has liver disease"
+      ],
+      "ask_doctor_or_pharmacist": [
+        "Ask a doctor or pharmacist before use if the user is taking the blood thinning drug warfarin"
+      ],
+      "pregnancy_or_breast_feeding": [
+        "If pregnant or breast-feeding, ask a health professional before use."
+      ],
+      "dosage_and_administration": [
+        "Directions do not take more than directed (see overdose warning) adults and children 12 years and over take 2 tablets, every 4 to 6 hours while symptoms last do not take more than 10 tablets in 24 hours, unless directe by a doctor do not use for more than 10 days unless directed by a doctor children 6 to under 12 years take 1 tablet every 4 to 6 hours while symptoms last do not take more than 5 tablets in 24 hours do not use for more than 5 days unless directed by a doctor children under 6 years ask a doctor"
+      ]
+    },
+    "jurisdiction": "US",
+    "effective_date": "20251003",
+    "version": "5",
+    "source": "https://open.fda.gov/data/spl/",
+    "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=004c39cd-b4f4-1cae-e063-6394a90a0697"
+  },
+  {
+    "set_id": "004d12e1-6e3d-84c8-e063-6394a90aa653",
+    "label": "dextromethorphan hydrobromide + guaifenesin",
+    "ingredients": [
+      "dextromethorphan hydrobromide",
+      "guaifenesin"
+    ],
+    "brands": [
+      "Rompe Pechito DM for Kids"
+    ],
+    "generic_names": [
+      "DEXTROMETHORPHAN HBR, GUAIFENESIN"
+    ],
+    "category": [],
+    "application_numbers": [
+      "M012"
+    ],
+    "prescription_status": "HUMAN OTC DRUG",
+    "indications": [
+      "Uses Uses: temporarily relieves cough due to minor throat and bronchial irritation as may occur with a cold helps loosen phlegm (mucus) and thin bronchial secretions to drain bronchial tubes."
+    ],
+    "label_sections": {
+      "purpose": [
+        "Purpose Cough Suppressant Expectorant"
+      ],
+      "warnings": [
+        "Warnings Do not use in child who is taking a prescription monoamine oxidase inhibitor (MAOI) (certain drugs for depression, psychiatric, or emotional condition, or Parkinson\u2019s disease), or for 2 weeks after stopping the MAOI drug. If you do not know if your child\u2019s prescription drug contains an MAOI, ask a doctor or pharmacist before giving this product."
+      ],
+      "do_not_use": [
+        "Do not use Do not use in child who is taking a prescription monoamine oxidase inhibitor (MAOI) (certain drugs for depression, psychiatric, or emotional condition, or Parkinson\u2019s disease), or for 2 weeks after stopping the MAOI drug. If you do not know if your child\u2019s prescription drug contains an MAOI, ask a doctor or pharmacist before giving this product."
+      ],
+      "ask_doctor": [
+        "Stop use and ask a doctor if \uf06e cough that occurs with too much phlegm (mucus) \uf06e persistent or chronic cough, such as occurs with asthma or chronic bronchitis. These could be signs of a serious condition.",
+        "Ask a doctor before use if the child has cough that occurs with too much phlegm (mucus) persistent or chronic cough, such as occurs with asthma or chronic bronchitis"
+      ],
+      "dosage_and_administration": [
+        "Directions Do not give more than 6 doses in any 24 hours period \uf06e shake well before use \uf06e measure only with dosing cup provided \uf06e keep dosing cup with product \uf06e mL = milliliter Age Dose Children 6 to under 12 years of age 5 mL every 4 hours Children 4 to under 6 years of age 2.5 mL every 4 hours Children under 4 years of age Do not use"
+      ]
+    },
+    "jurisdiction": "US",
+    "effective_date": "20251014",
+    "version": "5",
+    "source": "https://open.fda.gov/data/spl/",
+    "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=004d12e1-6e3d-84c8-e063-6394a90aa653"
+  },
+  {
+    "set_id": "00689aa5-ed39-4c9a-92b8-105d2c0e2e15",
+    "label": "acetaminophen + diphenhydramine hydrochloride + phenylephrine hydrochloride",
+    "ingredients": [
+      "acetaminophen",
+      "diphenhydramine hydrochloride",
+      "phenylephrine hydrochloride"
+    ],
+    "brands": [
+      "Childrens Delsym Cough Plus Cold Night Time"
+    ],
+    "generic_names": [
+      "ACETAMINOPHEN, DIPHENHYDRAMINE HYDROCHLORIDE, AND PHENYLEPHRINE HYDROCHLORIDE"
+    ],
+    "category": [],
+    "application_numbers": [
+      "M012"
+    ],
+    "prescription_status": "HUMAN OTC DRUG",
+    "indications": [
+      "Uses temporarily relieves these common cold and flu symptoms: cough nasal congestion minor aches and pains sore throat headache runny nose sneezing temporarily reduces fever controls cough to help your child get to sleep"
+    ],
+    "label_sections": {
+      "purpose": [
+        "Active ingredients (in each 10 mL) Purposes Acetaminophen 325 mg Pain reliever/fever reducer Diphenhydramine HCl 12.5 mg Antihistamine/cough suppressant Phenylephrine HCl 5 mg Nasal decongestant"
+      ],
+      "warnings": [
+        "Warnings Liver warning This product contains acetaminophen. Severe liver damage may occur if your child takes: more than 5 doses in 24 hours, which is the maximum daily amount with other drugs containing acetaminophen Allergy alert Acetaminophen may cause severe skin reactions. Symptoms may include: skin reddening blisters rash If a skin reaction occurs, stop use and seek medical help right away. Sore throat warning I f sore throat is severe, persists for more than 2 days, is accompanied or followed by fever, headache, rash, nausea, or vomiting, consult a doctor promptly. Do not use with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist. to make a child sleepy with any other product containing diphenhydramine, even one used on the skin in a child who is taking a prescription monoamine oxidase inhibitor (MAOI) (certain drugs for depression, psychiatric, or emotional conditions, or Parkinson's disease), or for 2 weeks after stopping the MAOI drug. If you do not know if your child's prescription drug contains an MAOI, ask a doctor or pharmacist before giving this product. Ask a doctor before use if the child has liver disease heart disease diabetes high blood pressure thyroid disease glaucoma a breathing problem such as chronic bronchitis persistent or chronic cough such as occurs with asthma cough that occurs with too much phlegm (mucus) Ask a doctor or pharmacist before use if the child is taking the blood thinning drug warfarin taking sedatives or tranquilizers When using this product do not use more than directed (see Overdose warning ) excitability may occur, especially in children marked drowsiness may occur sedatives and tranquilizers may increase drowsiness Stop use and ask a doctor if nervousness, dizziness, or sleeplessness occur pain, nasal congestion, or cough gets worse or lasts more than 5 days fever gets worse or lasts more than 3 days redness or swelling is present new symptoms occur cough comes back, or occurs with fever, rash, or headache that lasts. These could be signs of a serious condition. Keep out of reach of children. Overdose warning Taking more than the recommended dose (overdose) may cause liver damage. I n case of overdose, get medical help or contact a Poison Control Center right away. Quick medical attention is critical even if you do not notice any signs or symptoms."
+      ],
+      "do_not_use": [
+        "Do not use with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist. to make a child sleepy with any other product containing diphenhydramine, even one used on the skin in a child who is taking a prescription monoamine oxidase inhibitor (MAOI) (certain drugs for depression, psychiatric, or emotional conditions, or Parkinson's disease), or for 2 weeks after stopping the MAOI drug. If you do not know if your child's prescription drug contains an MAOI, ask a doctor or pharmacist before giving this product."
+      ],
+      "ask_doctor": [
+        "Ask a doctor before use if the child has liver disease heart disease diabetes high blood pressure thyroid disease glaucoma a breathing problem such as chronic bronchitis persistent or chronic cough such as occurs with asthma cough that occurs with too much phlegm (mucus)"
+      ],
+      "ask_doctor_or_pharmacist": [
+        "Ask a doctor or pharmacist before use if the child is taking the blood thinning drug warfarin taking sedatives or tranquilizers"
+      ],
+      "dosage_and_administration": [
+        "Directions this product does not contain directions or complete warnings for adult use do not give more than directed (see Overdose warning ) measure only with dosing cup provided do not use dosing cup with other products dose as follows or as directed by a doctor children 6 to under 12 years of age: 10 mL in dosing cup provided every 4 hours while symptoms last; do not give more than 5 doses in any 24-hour period children under 6 years of age: do not use"
+      ]
+    },
+    "jurisdiction": "US",
+    "effective_date": "20260527",
+    "version": "10",
+    "source": "https://open.fda.gov/data/spl/",
+    "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00689aa5-ed39-4c9a-92b8-105d2c0e2e15"
+  },
+  {
+    "set_id": "00a58373-77ab-4a46-9862-d179e17c731a",
+    "label": "calcium carbonate",
+    "ingredients": [
+      "calcium carbonate"
+    ],
+    "brands": [
+      "Premier Value Chewable Antacid Assorted Fruit"
+    ],
+    "generic_names": [
+      "ANTACID TABLETS"
+    ],
+    "category": [],
+    "application_numbers": [
+      "M001"
+    ],
+    "prescription_status": "HUMAN OTC DRUG",
+    "indications": [
+      "Uses relieves: \u2022 heartburn \u2022 sour stomach \u2022 acid indigestion \u2022 upset stomach associated with these symptoms"
+    ],
+    "label_sections": {
+      "purpose": [
+        "Purpose Antacid"
+      ],
+      "warnings": [
+        "Warnings Ask a doctor or pharmacist before use if you are taking a prescription drug. Antacids may interact with certain prescription drugs. When using this product \u2022 do not take more than 15 tablets in 24 hours \u2022 do not use the maximum dosage for more than 2 weeks except under the advice and supervision of a doctor"
+      ],
+      "dosage_and_administration": [
+        "Directions \u2022 adults and children 12 years of age and over: chew 2-4 tablets as symptoms occur, or as directed by a doctor. Do not swallow tablets whole. \u2022 do not take for symptoms that persist for more than 2 weeks unless advised by a doctor"
+      ]
+    },
+    "jurisdiction": "US",
+    "effective_date": "20241025",
+    "version": "7",
+    "source": "https://open.fda.gov/data/spl/",
+    "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00a58373-77ab-4a46-9862-d179e17c731a"
+  },
+  {
+    "set_id": "00df8a42-296f-80dd-98af-ee8b30eb38cc",
+    "label": "ranitidine hydrochloride",
+    "ingredients": [
+      "ranitidine hydrochloride"
+    ],
+    "brands": [
+      "Ranitidine"
+    ],
+    "generic_names": [
+      "RANITIDINE"
+    ],
+    "category": [],
+    "application_numbers": [
+      "ANDA078192"
+    ],
+    "prescription_status": "HUMAN OTC DRUG",
+    "indications": [
+      "Use(s) relieves heartburn associated with acid indigestion and sour stomach prevents heartburn associated with acid indigestion and sour stomach brought on by eating or drinking certain foods and beverages"
+    ],
+    "label_sections": {
+      "purpose": [
+        "Purpose Acid reducer"
+      ],
+      "warnings": [
+        "Warnings Allergy alert: Do not use if you are allergic to ranitidine or other acid reducers Do not use if you have trouble or pain swallowing food, vomiting with blood, or bloody or black stools.These may be signs of a serious condition. See your doctor. with other acid reducers Ask a doctor before use if you have had heartburn over 3 months. This may be a sign of a more serious condition. heartburn with lightheadedness, sweating or dizziness chest pain or shoulder pain with shortness of breath; sweating; pain spreading to arms, neck or shoulders; or lightheadedness frequent chest pain frequent wheezing, particularly with heartburn unexplained weight loss nausea or vomiting stomach pain kidney disease Ask a doctor or pharmacist before use if you are \u2022 taking a prescription drug. Acid reducers may interact with certain prescription drugs. Stop use and ask doctor if your heartburn continues or worsens you need to take this product for more than 14 days If pregnant or breast-feeding, ask a health professional before use. Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away (1-800-222-1222)."
+      ],
+      "do_not_use": [
+        "Do not use if you have trouble or pain swallowing food, vomiting with blood, or bloody or black stools.These may be signs of a serious condition. See your doctor. with other acid reducers"
+      ],
+      "ask_doctor": [
+        "Ask a doctor before use if you have had heartburn over 3 months. This may be a sign of a more serious condition. heartburn with lightheadedness, sweating or dizziness chest pain or shoulder pain with shortness of breath; sweating; pain spreading to arms, neck or shoulders; or lightheadedness frequent chest pain frequent wheezing, particularly with heartburn unexplained weight loss nausea or vomiting stomach pain kidney disease"
+      ],
+      "pregnancy_or_breast_feeding": [
+        "If pregnant or breast-feeding, ask a health professional before use."
+      ],
+      "dosage_and_administration": [
+        "Directions adults and children 12 years and over: to relieve symptoms, swallow 1 tablet with a glass of water to prevent symptoms, swallow 1 tablet with a glass of water 30 to 60 minutes before eating food or drinking beverages that cause heartburn can be used up to twice daily (do not take more than 2 tablets in 24 hours) children under 12 years: ask a doctor"
+      ]
+    },
+    "jurisdiction": "US",
+    "effective_date": "20250523",
+    "version": "12",
+    "source": "https://open.fda.gov/data/spl/",
+    "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00df8a42-296f-80dd-98af-ee8b30eb38cc"
+  },
+  {
+    "set_id": "0108b97f-02e9-4f86-9f33-cde4f919affd",
+    "label": "calcium carbonate",
+    "ingredients": [
+      "calcium carbonate"
+    ],
+    "brands": [
+      "ANTACID"
+    ],
+    "generic_names": [
+      "CALCIUM CARBONATE"
+    ],
+    "category": [],
+    "application_numbers": [
+      "part331"
+    ],
+    "prescription_status": "HUMAN OTC DRUG",
+    "indications": [
+      "Uses relieves acid indigestion heartburn sour stomach upset stomach associated with these symptoms"
+    ],
+    "label_sections": {
+      "purpose": [
+        "Purpose Antacid"
+      ],
+      "warnings": [
+        "Warnings Ask a doctor or pharmacist before use if you are taking a prescription drug. Antacids may interact with certain prescription drugs. Stop use and ask a doctor if symptoms last more than 2 weeks. If pregnant or breast-feeding, ask a health professional before use."
+      ],
+      "dosage_and_administration": [
+        "Directions take one to four tablets daily. do not take more than 4 tablets in 24 hours do not use the maximum dosage for more than 2 weeks"
+      ]
+    },
+    "jurisdiction": "US",
+    "effective_date": "20171222",
+    "version": "2",
+    "source": "https://open.fda.gov/data/spl/",
+    "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0108b97f-02e9-4f86-9f33-cde4f919affd"
+  },
+  {
+    "set_id": "015b1c8f-9d5b-4afc-a55c-1a731b5fc72a",
+    "label": "omeprazole",
+    "ingredients": [
+      "omeprazole"
+    ],
+    "brands": [
+      "omeprazole"
+    ],
+    "generic_names": [
+      "OMEPRAZOLE"
+    ],
+    "category": [],
+    "application_numbers": [
+      "NDA022032"
+    ],
+    "prescription_status": "HUMAN OTC DRUG",
+    "indications": [
+      "Use \u2022 treats frequent heartburn (occurs 2 or more days a week) \u2022 not intended for immediate relief of heartburn; this drug may take 1 to 4 days for full effect"
+    ],
+    "label_sections": {
+      "purpose": [
+        "Purpose Acid reducer"
+      ],
+      "warnings": [
+        "Warnings Allergy alert: \u2022 do not use if you are allergic to omeprazole. \u2022 omeprazole may cause severe skin reactions. Symptoms may include: \u2022 skin reddening \u2022 blisters \u2022 rash If an allergic reaction occurs, stop use and seek medical help right away. Do not use if you have: \u2022 trouble or pain swallowing food, vomiting with blood, or bloody or black stools \u2022 heartburn with lightheadedness, sweating or dizziness \u2022 chest pain or shoulder pain with shortness of breath; sweating; pain spreading to arms, neck or shoulders; or lightheadedness \u2022 frequent chest pain These may be signs of a serious condition. See your doctor. Ask a doctor before use if you have: \u2022 had heartburn over 3 months. This may be a sign of a more serious condition. \u2022 frequent wheezing, particularly with heartburn \u2022 unexplained weight loss \u2022 nausea or vomiting \u2022 stomach pain Ask a doctor or pharmacist before use if you are taking a prescription drug. Acid reducers may interact with certain prescription drugs. Stop use and ask a doctor if: \u2022 your heartburn continues or worsens \u2022 you need to take this product for more than 14 days \u2022 you need to take more than 1 course of treatment every 4 months \u2022 you get diarrhea \u2022 you develop a rash or joint pain If pregnant or breast-feeding, ask a health professional before use. Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away (1-800-222-1222)."
+      ],
+      "do_not_use": [
+        "Do not use if you have: \u2022 trouble or pain swallowing food, vomiting with blood, or bloody or black stools \u2022 heartburn with lightheadedness, sweating or dizziness \u2022 chest pain or shoulder pain with shortness of breath; sweating; pain spreading to arms, neck or shoulders; or lightheadedness \u2022 frequent chest pain These may be signs of a serious condition. See your doctor."
+      ],
+      "ask_doctor": [
+        "Ask a doctor before use if you have: \u2022 had heartburn over 3 months. This may be a sign of a more serious condition. \u2022 frequent wheezing, particularly with heartburn \u2022 unexplained weight loss \u2022 nausea or vomiting \u2022 stomach pain"
+      ],
+      "ask_doctor_or_pharmacist": [
+        "Ask a doctor or pharmacist before use if you are taking a prescription drug. Acid reducers may interact with certain prescription drugs."
+      ],
+      "pregnancy_or_breast_feeding": [
+        "If pregnant or breast-feeding, ask a health professional before use."
+      ],
+      "dosage_and_administration": [
+        "Directions \u2022 for adults 18 years of age and older \u2022 this product is to be used once a day (every 24 hours), every day for 14 days \u2022 it may take 1 to 4 days for full effect; some people get complete relief of symptoms within 24 hours 14-Day Course of Treatment \u2022 swallow 1 tablet with a glass of water before eating in the morning \u2022 take every day for 14 days \u2022 do not take more than 1 tablet a day \u2022 do not use for more than 14 days unless directed by your doctor \u2022 swallow whole. Do not chew or crush tablets Repeated 14-Day Courses (if needed) \u2022 you may repeat a 14-day course every 4 months \u2022 do not take for more than 14 days or more often than every 4 months unless directed by a doctor \u2022 children under 18 years of age: ask a doctor. Heartburn in children may sometimes be caused by a serious condition."
+      ]
+    },
+    "jurisdiction": "US",
+    "effective_date": "20251208",
+    "version": "9",
+    "source": "https://open.fda.gov/data/spl/",
+    "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=015b1c8f-9d5b-4afc-a55c-1a731b5fc72a"
+  }
+]

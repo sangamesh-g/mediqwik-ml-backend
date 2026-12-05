@@ -1,4 +1,4 @@
-name: Research prototype tests
+name: MediQwik research prototype tests
 on: [push, pull_request]
 permissions:
   contents: read
@@ -10,28 +10,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.14'
-      - run: python -m pip install -r requirements.txt
-      - run: python -m py_compile main.py predictor.py safety.py
-      - name: Check startup, prediction and referral
-        run: |
-          python - <<'PY'
-          from fastapi.testclient import TestClient
-          from main import app
-
-          with TestClient(app) as client:
-              schema = client.get("/openapi.json")
-              schema.raise_for_status()
-              assert set(schema.json()["paths"]) == {"/predict"}
-
-              prediction = client.post("/predict", json={"symptom_text": "fever and cough"})
-              prediction.raise_for_status()
-              assert prediction.json()["disease_status"] == "needs_follow_up"
-              narrative = client.post("/predict", json={"symptom_text": "red itchy dry scaly patches on my arms and legs"})
-              assert narrative.json()["disease_predictions"][0]["disease"] == "psoriasis"
-              assert prediction.json()["medicines_for_review"]
-
-              referral = client.post("/predict", json={"symptom_text": "I cannot breathe"})
-              referral.raise_for_status()
-              assert referral.json()["severity"]["hospital_referral"]
-          PY
-
+      - run: python -m pip install 'fastapi>=0.115,<1' 'numpy>=2,<3' 'pytest>=8.3,<10' 'httpx>=0.28,<1'
+      - run: python -m pytest -q
