@@ -70,7 +70,7 @@ def test_multiple_spherical_prototypes_and_ties():
 ])
 def test_context(client, text, name, assertion, time, who):
     result = client.post("/extract/symptoms", json={"symptom_text": text}).json()
-    row = next(row for row in result["extracted_symptoms"] if row["name"] == name)
+    row = next(row for row in result["symptoms"] if row["name"] == name)
     assert (row["assertion"], row["temporality"], row["experiencer"]) == (assertion, time, who)
 
 
@@ -79,10 +79,9 @@ def test_context(client, text, name, assertion, time, who):
                                   "Very mild cough. " * 400 + "I am struggling to breathe and have chest pain."])
 def test_emergency_bypasses_models_and_medicine(client, text):
     result = client.post("/predict", json={"symptom_text": text, "proposed_medications": ["naproxen"]}).json()
-    assert result["severity"]["hospital_referral"] is True
-    assert not result["disease_predictions"]
-    assert not result["follow_up_questions"]
-    assert result["rejected_medicines"][0]["status"] == "blocked_by_emergency_assessment"
+    assert set(result) == {"message"}
+    assert "emergency" in result["message"].lower()
+
 
 
 @pytest.mark.parametrize("text", ["I do not have chest pain or difficulty breathing.",
@@ -97,11 +96,11 @@ def test_single_group_separate_groups_and_unknown(client):
     def predictions(text):
         return client.post("/predict/diseases", json={"symptom_text": text}).json()
 
-    assert len(predictions("cough")["disease_predictions"]) == 1
-    assert len(predictions("cough, fever")["disease_predictions"]) == 1
-    assert len(predictions("cough. headache")["potential_coexisting_conditions"]) == 1
-    assert not predictions("unfamiliar")["disease_predictions"]
-    assert predictions("")["follow_up_questions"]
+    assert len(predictions("cough")["diseases"]) == 1
+    assert len(predictions("cough, fever")["diseases"]) == 1
+    assert len(predictions("cough. headache")["diseases"]) == 2
+    assert predictions("unfamiliar")["diseases"] == []
+    assert predictions("") == {"diseases": []}
 
 
 def test_overlap_differential_and_chronic_context():
@@ -111,15 +110,14 @@ def test_overlap_differential_and_chronic_context():
     model.metadata = {"mode": "combined", "model_version": "test"}
     result = PredictionService({"disease": model}, FixtureEncoder()).predict(Patient(
         symptom_text="cough", existing_conditions=["Type 2 Diabetes"]), "disease")
-    assert result.existing_conditions == ["type 2 diabetes"]
-    assert result.differential_diagnosis_groups[0]["alternative_candidates"] == ["alternative a", "alternative b"]
+    assert [item.name for item in result.diseases] == ["alternative a", "alternative b"]
+
 
 
 def test_conflict_validation_and_body_limit(client):
     result = client.post("/predict", json={"symptom_text": "I do not have cough",
                                            "symptoms": [{"name": "cough"}]}).json()
-    assert result["conflicts"]
-    assert result["disease_status"] == "conflicting_input"
+    assert "conflicting" in result["message"]
     invalid = client.post("/predict", json={"age": -1, "symptom_text": "private text", "progression": "typo"})
     assert invalid.status_code == 422 and "private text" not in invalid.text
     assert client.post("/predict", content=b"x" * 150000).status_code == 413
@@ -132,7 +130,7 @@ def test_structured_timeline_conflict(client):
         "symptom_text": "I have severe cough for three days.",
         "symptoms": [{"name": "cough", "duration_days": 10, "severity": 1}],
     }).json()
-    assert result["extracted_symptoms"][0]["duration_days"] == 3
+    assert result["symptoms"][0]["duration_days"] == 3
     assert len(result["conflicts"]) == 2
 
 
@@ -147,9 +145,9 @@ def test_opt_in_post_quota(monkeypatch):
 def test_interaction_duplicate_and_unknown(client):
     body = dict(current_medications=["warfarin"], proposed_medications=["ibuprofen", "unmapped medicine"])
     result = client.post("/check/interactions", json=body).json()
-    assert any(row["status"] == "interaction_detected" for row in result["drug_interactions"])
-    assert result["medicines_for_review"][0]["interaction_coverage"] == "unknown"
-    assert result["medicines_for_review"][0]["status"] == "insufficient_information"
+    assert any(row["finding"] == "interaction_detected" for row in result["medication_alerts"])
+    assert any(row["finding"] == "insufficient_information" for row in result["medication_alerts"])
+
 
 
 def test_allergy_and_combination():
@@ -178,8 +176,8 @@ def test_label_pregnancy_renal_hepatic():
 
 def test_insufficient_medicine_evidence_abstains(client):
     result = client.post("/predict/medicines", json={"symptom_text": "unfamiliar"}).json()
-    assert not result["medicine_predictions"]
-    assert result["medicine_status"] == "model_unavailable"
+    assert result["medicines_for_professional_review"] == []
+    assert "closest_symptom_match" not in result
 
 
 def test_split_disjointness_and_conflicting_records():
@@ -196,3 +194,22 @@ def test_split_disjointness_and_conflicting_records():
 def test_json_contains_no_probability(client):
     result = client.post("/predict", json={"symptom_text": "cough"}).json()
     assert "probability" not in json.dumps(result)
+
+def test_mixed_input_never_returns_follow_up_questions(client):
+    payload = {
+        "symptom_text": "Patient is experiencing a mild sore throat, runny nose, sneezing, occasional cough, and mild headache.",
+        "symptoms": [
+            {"name": name, "severity": severity, "duration_days": days, "onset": onset}
+            for name, severity, days, onset in [
+                ("sore throat", 4, 3, "gradual"), ("runny nose", 3, 3, "gradual"),
+                ("sneezing", 3, 2, "sudden"), ("cough", 4, 2, "gradual"),
+                ("mild headache", 3, 2, "gradual"),
+            ]
+        ],
+        "severity": 4, "duration_days": 3, "progression": "stable", "top_k": 5,
+    }
+    result = client.post("/predict", json=payload)
+    result.raise_for_status()
+    assert "follow_up_questions" not in result.json(), result.json()
+    payload["symptoms"].pop()
+    assert "follow_up_questions" not in client.post("/predict", json=payload).json()

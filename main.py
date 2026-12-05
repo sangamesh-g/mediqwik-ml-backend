@@ -12,8 +12,8 @@ from fastapi.responses import JSONResponse
 
 from mediqwik.datasets import ROOT
 from mediqwik.safety import assess_urgency
-from mediqwik.schemas import Extraction, InteractionAssessment, Patient, Prediction, Urgency
-from mediqwik.service import PredictionService
+from mediqwik.schemas import Patient, PatientResult
+from mediqwik.service import PredictionService, medication_alerts
 
 
 class RequestLimits:
@@ -60,6 +60,9 @@ class RequestLimits:
 
 
 def create_app(service=None):
+    path = ROOT / "reports/dataset_registry.json"
+    dataset_names = sorted({row["dataset"] for row in json.loads(path.read_text(encoding="utf8"))["datasets"]}) if path.is_file() else []
+
     @asynccontextmanager
     async def lifespan(app):
         app.state.service = service if service is not None else PredictionService.load()
@@ -79,39 +82,42 @@ def create_app(service=None):
         return JSONResponse(status_code=422, content={"detail": [
             {"loc": row["loc"], "type": row["type"]} for row in exc.errors()]})
 
-    @app.post("/predict", response_model=Prediction)
+    @app.post("/predict", response_model=PatientResult, response_model_exclude_none=True)
     def predict(patient: Patient, request: Request):
-        return request.app.state.service.predict(patient)
+        return request.app.state.service.predict(patient, "both")
 
-    @app.post("/predict/diseases", response_model=Prediction)
+    @app.post("/predict/diseases", response_model=PatientResult, response_model_exclude_none=True)
     def diseases(patient: Patient, request: Request):
         return request.app.state.service.predict(patient, "disease")
 
-    @app.post("/predict/medicines", response_model=Prediction)
+    @app.post("/predict/medicines", response_model=PatientResult, response_model_exclude_none=True)
     def medicines(patient: Patient, request: Request):
         return request.app.state.service.predict(patient, "medicine")
 
-    @app.post("/extract/symptoms", response_model=Extraction)
+    @app.post("/extract/symptoms")
     def extract(patient: Patient, request: Request):
-        return request.app.state.service.parse(patient)
+        parsed = request.app.state.service.parse(patient)
+        symptoms = [{key: value for key, value in row.items()
+                     if key not in {"surface", "source"} and value is not None and value != []}
+                    for row in parsed.extracted_symptoms]
+        return {"symptoms": symptoms, **({"conflicts": parsed.conflicts} if parsed.conflicts else {})}
 
-    @app.post("/assess/severity", response_model=Urgency)
+    @app.post("/assess/severity")
     def severity(patient: Patient, request: Request):
         parsed = request.app.state.service.parse(patient)
-        return assess_urgency(patient, parsed.extracted_symptoms)
+        urgency = assess_urgency(patient, parsed.extracted_symptoms)
+        return {"level": urgency.level, "message": urgency.reason}
 
-    @app.post("/check/interactions", response_model=InteractionAssessment)
+    @app.post("/check/interactions")
     def interactions(patient: Patient, request: Request):
         service = request.app.state.service
         parsed = service.parse(patient)
         urgency = assess_urgency(patient, parsed.extracted_symptoms)
-        emergency = urgency.level == "emergency"
-        review, rejected, entries = service.safety.screen(patient, reported=parsed.reported_context,
-                                                          emergency=emergency)
-        return dict(status="blocked_by_emergency_assessment" if emergency else
-                    "findings_detected" if entries or rejected else "interaction_coverage_unknown",
-                    drug_interactions=entries, medicines_for_review=review, rejected_medicines=rejected,
-                    severity=urgency)
+        if urgency.level == "emergency":
+            return {"message": urgency.reason}
+        review, rejected, entries = service.safety.screen(patient, reported=parsed.reported_context)
+        alerts = medication_alerts(review, rejected, entries)
+        return {"medication_alerts": alerts} if alerts else {"message": "Interaction coverage is incomplete."}
 
     @app.get("/classes/diseases")
     def disease_classes(request: Request):
@@ -127,8 +133,7 @@ def create_app(service=None):
 
     @app.get("/datasets/info")
     def dataset_info():
-        path = ROOT / "reports/dataset_registry.json"
-        return json.loads(path.read_text(encoding="utf8")) if path.is_file() else {"datasets": []}
+        return {"datasets": dataset_names}
 
     @app.get("/health")
     def health(request: Request):

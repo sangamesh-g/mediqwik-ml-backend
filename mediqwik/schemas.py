@@ -72,62 +72,20 @@ class SymptomGroup(TypedDict):
     symptom_indices: list[int]
 
 
-class DiseaseCandidate(TypedDict):
-    disease: str
-    similarity_score: float
-    score_type: Literal["cosine_similarity"]
-    matched_symptoms: list[str]
-    matched_symptom_groups: list[int]
-    matched_prototype: dict
-    supporting_evidence: list[str]
-    contradictory_evidence: list[str]
-    status: Literal["candidate_for_review", "existing_condition_match"]
-    clinical_urgency: str | None
-    dataset_source: str | None
-    model_version: str
-    representation: str
-
-
-class MedicineCandidate(TypedDict):
-    medicine: str
-    similarity_score: float
-    matched_indication: list[str]
-    label_url: str
-    score_type: Literal["cosine_similarity"]
-    status: Literal["indication_relevance_requires_review"]
-
-
 class Extraction(BaseModel):
-    original_description: str
     extracted_symptoms: list[SymptomEvidence]
     symptom_groups: list[SymptomGroup]
     conflicts: list[str]
     reported_context: dict[str, list[str]]
 
 
-class Prediction(Extraction):
-    status: str
-    model: dict
-    severity: Urgency
-    existing_conditions: list[str]
-    disease_predictions: list[DiseaseCandidate] = Field(default_factory=list)
-    differential_diagnosis_groups: list[dict] = Field(default_factory=list)
-    potential_coexisting_conditions: list[dict] = Field(default_factory=list)
-    medicine_predictions: list[MedicineCandidate] = Field(default_factory=list)
-    medicines_for_review: list[dict] = Field(default_factory=list)
-    rejected_medicines: list[dict] = Field(default_factory=list)
-    drug_interactions: list[dict] = Field(default_factory=list)
-    follow_up_questions: list[str] = Field(default_factory=list)
-    missing_information: list[str] = Field(default_factory=list)
-    warnings: list[str] = Field(default_factory=list)
-    sources: list[str] = Field(default_factory=list)
-    disease_status: str
-    medicine_status: str
+class ScoredCandidate(BaseModel):
+    name: str
+    cosine_similarity: float = Field(ge=-1, le=1)
 
 
-class InteractionAssessment(BaseModel):
-    status: str
-    drug_interactions: list[dict]
-    medicines_for_review: list[dict] = Field(default_factory=list)
-    rejected_medicines: list[dict] = Field(default_factory=list)
-    severity: Urgency
+class PatientResult(BaseModel):
+    message: str | None = None
+    diseases: list[ScoredCandidate] | None = None
+    medicines_for_professional_review: list[ScoredCandidate] | None = None
+    medication_alerts: list[dict] | None = None

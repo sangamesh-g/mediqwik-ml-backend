@@ -56,14 +56,14 @@ def main():
             examples[name] = dict(endpoint=path, request=request, response=response.json(),
                                   warm_http_ms_median=round(median(timings), 2))
         emergency = examples["emergency"]["response"]
-        assert emergency["status"] == "emergency_referral" and not emergency["medicine_predictions"]
-        assert not emergency["follow_up_questions"]
+        assert set(emergency) == {"message"}
+        assert "emergency" in emergency["message"].lower()
         assert examples["negated_emergency_signals"]["response"]["level"] != "emergency"
-        assert any(row["status"] == "interaction_detected"
-                   for row in examples["interactions"]["response"]["drug_interactions"])
-        assert examples["disease_example"]["response"]["disease_predictions"]
+        assert any(row["finding"] == "interaction_detected"
+                   for row in examples["interactions"]["response"]["medication_alerts"])
+        assert examples["disease_example"]["response"]["diseases"]
         if health["models"]["medicine"] == "uncalibrated":
-            assert not examples["medication_abstention"]["response"]["medicine_predictions"]
+            assert examples["medication_abstention"]["response"]["medicines_for_professional_review"] == []
         encoder = app.state.service.encoder
         prefix = " check-in" * 450
         encoded = encoder.encode([prefix + " mild itching", prefix + " chest pain"])

@@ -4,16 +4,14 @@ MediQwik is a local research prototype that retrieves possible disease classes w
 
 ## Start in this workspace
 
-The Windows workspace already contains the local dependencies, MPNet snapshot, and trained artifacts from this build.
+The Windows workspace already contains the MPNet snapshot and trained artifacts from this build. With the project virtual environment active, start MediQwik directly. Startup uses the workspace's `.hf-cache` and the encoder revision recorded in the artifacts. Set `HF_HOME` or `HF_HUB_CACHE` to use a different cache.
 
 ```powershell
 Set-Location 'D:\mediqwik model'
-$env:PYTHONPATH = "$PWD/.venv-packages"
-$env:HF_HOME = "$PWD/.hf-cache"
-python -m uvicorn main:app --host 127.0.0.1 --port 8000 --no-access-log
+python -m uvicorn main:app --host 127.0.0.1 --port 8001 --no-access-log
 ```
 
-Open [Swagger UI](http://127.0.0.1:8000/docs). Check model status through `GET /health`. Both classifiers load once on startup and share an encoder. An artifact whose encoder or representation differs from the configured encoder fails startup validation.
+Open [Swagger UI](http://127.0.0.1:8001/docs). Check model status through `GET /health`. Both classifiers load once on startup and share an encoder. An artifact whose encoder or representation differs from the configured encoder fails startup validation.
 
 ## Reproduce the build
 
@@ -46,12 +44,12 @@ docker run --rm -p 127.0.0.1:8000:8000 -e HF_HOME=/hf -v "${PWD}/.hf-cache:/hf:r
 | Method | Route | Purpose |
 | --- | --- | --- |
 | POST | `/predict` | Evidence extraction, urgency, disease candidates, and medicine checks |
-| POST | `/predict/diseases` | Disease candidates and supporting evidence |
+| POST | `/predict/diseases` | Disease candidates above their class thresholds, with cosine similarity scores |
 | POST | `/predict/medicines` | Indication retrieval and medicine checks |
 | POST | `/extract/symptoms` | English symptom mentions and context |
 | POST | `/assess/severity` | Rule-based referral assessment |
 | POST | `/check/interactions` | Check submitted products and return known-positive evidence |
-| GET | `/classes/diseases`, `/classes/medicines` | Fitted and threshold-supported labels |
+| GET | `/classes/diseases`, `/classes/medicines` | Threshold-supported labels |
 | GET | `/models/info`, `/datasets/info`, `/health` | Model metadata, dataset inventory, and readiness |
 
 ```powershell
@@ -59,10 +57,10 @@ $body = @{
     symptom_text = 'My arms and legs have red, itchy, dry scaly patches.'
     top_k = 5
 } | ConvertTo-Json
-Invoke-RestMethod -Method Post -Uri http://127.0.0.1:8000/predict -ContentType application/json -Body $body
+Invoke-RestMethod -Method Post -Uri http://127.0.0.1:8001/predict -ContentType application/json -Body $body
 ```
 
-`top_k` limits returned candidates after thresholding. Cosine similarity measures embedding alignment. Optional medical attributes accept `null` for unknown. Evidence groups describe symptom patterns. Competing candidates and potentially coexisting candidates remain hypotheses for review. Clients can supply clinician-reviewed conditions in `reviewed_disease_candidates` for medicine indication matching. An emergency result returns before classification and skips follow-up questions.
+`top_k` limits returned candidates after thresholding. Cosine similarity measures embedding alignment. Optional medical attributes accept `null` for unknown. Evidence groups describe symptom patterns. Competing candidates and potentially coexisting candidates remain hypotheses for review. Clients can supply clinician-reviewed conditions in `reviewed_disease_candidates` for medicine indication matching. An emergency result returns before classification.
 
 ## Reports
 

@@ -12,6 +12,7 @@ import numpy as np
 from .algorithm import unit
 
 DEFAULT_MODEL = "sentence-transformers/all-mpnet-base-v2"
+WORKSPACE_HUB = Path(__file__).resolve().parents[1] / ".hf-cache" / "hub"
 
 
 class Encoder(Protocol):
@@ -23,6 +24,7 @@ class Encoder(Protocol):
 class SentenceEncoder:
     def __init__(self, model=DEFAULT_MODEL, revision=None, device="cpu", batch_size=32, cache=None):
         from huggingface_hub import snapshot_download
+        from huggingface_hub.errors import LocalEntryNotFoundError
         from sentence_transformers import SentenceTransformer
         import torch
 
@@ -30,10 +32,23 @@ class SentenceEncoder:
             torch.set_num_threads(int(os.getenv("MEDIQWIK_THREADS", "4")))
         directory = Path(model)
         if not directory.is_dir():
-            directory = Path(snapshot_download(
-                model, revision=revision, local_files_only=True,
-                allow_patterns=["*.json", "*.txt", "model.safetensors"],
-            ))
+            options = dict(revision=revision, local_files_only=True,
+                           allow_patterns=["*.json", "*.txt", "model.safetensors"])
+            cache_dirs = [None]
+            if WORKSPACE_HUB.is_dir() and not (os.getenv("HF_HOME") or os.getenv("HF_HUB_CACHE")):
+                cache_dirs.insert(0, WORKSPACE_HUB)
+            for cache_dir in cache_dirs:
+                try:
+                    directory = Path(snapshot_download(model, cache_dir=cache_dir, **options))
+                    break
+                except LocalEntryNotFoundError:
+                    continue
+            else:
+                raise RuntimeError(
+                    f"Encoder {model} ({revision or 'default revision'}) is missing from the local "
+                    "Hugging Face cache. Set HF_HOME to the directory containing the cached hub "
+                    "or download the matching snapshot using the README setup steps."
+                ) from None
         digest = hashlib.sha256()
         for file in sorted(directory.rglob("*")):
             if file.is_file() and file.suffix in {".safetensors", ".json", ".txt"}:

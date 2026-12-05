@@ -48,8 +48,9 @@ PROFILE_CUES = re.compile(r"\b(?:diagnosed with|history of|allergic to|allergy t
 
 def canonical(name):
     name = re.sub(r"\s+", " ", name.casefold()).strip()
+    unqualified = re.sub(r"^(?:mild|moderate|severe)\s+", "", name)
     for label, pattern in MATCHERS.items():
-        if pattern.fullmatch(name):
+        if pattern.fullmatch(name) or pattern.fullmatch(unqualified):
             return label
     return name
 
