@@ -1,0 +1,17 @@
+{
+  "services": {
+    "mediqwik-fastapi": {
+      "root": ".",
+      "entrypoint": "main:app"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": {
+        "type": "service",
+        "service": "mediqwik-fastapi"
+      }
+    }
+  ]
+}

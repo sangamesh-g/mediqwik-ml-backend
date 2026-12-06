@@ -1,1 +1,0 @@
-"""MediQwik research decision support."""

@@ -1,6 +1,0 @@
-*
-!requirements.txt
-!main.py
-!mediqwik/
-!mediqwik/**
-**/__pycache__/
