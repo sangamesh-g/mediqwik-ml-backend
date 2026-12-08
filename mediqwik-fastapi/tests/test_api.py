@@ -49,7 +49,10 @@ class ApiTest(unittest.TestCase):
     def test_urgency_preserves_label_lookup(self):
         for label in ('Emergency', 'Urgent'):
             with patch.object(app.state.urgency, 'rank', return_value=[(label, .9)]):
-                result = self.client.post('/assess', json={'symptoms':'I have had a headache since early this morning'}).json()
+                with patch.object(app.state.disease, 'assess', return_value=(
+                    {'status': 'consider_condition_candidates', 'message': 'Test decision'}, [])):
+                    result = self.client.post('/assess', json={
+                        'symptoms': 'I have had a headache since early this morning'}).json()
             self.assertFalse(result['medicine_lookup_withheld'])
             self.assertTrue(result['medicine_reference_only'])
             self.assertEqual(result['severity_warning']['predicted_urgency'], label)

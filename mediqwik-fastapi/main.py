@@ -62,9 +62,7 @@ def assess(payload: AssessmentInput, request: Request):
     history = state.encoder.embed(payload.medical_history) if payload.medical_history else []
     urgency, score = state.urgency.rank(symptoms[0])[0]
     decision, diseases = state.disease.assess(payload.symptoms)
-    # The first percentile of source narratives is nine whitespace-separated words.
-    # Outside that range the full-narrative score cannot support a triage claim.
-    sparse = len(payload.symptoms.split()) < 9
+    insufficient_context = decision['status'] in ('insufficient_specificity', 'possible_everyday_response')
     references = state.medicines.rank(symptoms[0], history, payload.medicine_limit)
 
     return {
@@ -82,9 +80,9 @@ def assess(payload: AssessmentInput, request: Request):
         'reported_symptoms': payload.symptoms,
         'medicines': references,
         'severity_warning': {
-            'predicted_urgency': 'Insufficient context' if sparse else urgency,
-            'confidence': None if sparse else score,
-            'warning': ('Describe onset, duration, intensity and other symptoms. If symptoms are severe or rapidly worsening, seek urgent medical help.' if sparse else
+            'predicted_urgency': 'Insufficient context' if insufficient_context else urgency,
+            'confidence': None if insufficient_context else score,
+            'warning': ('Describe onset, duration, intensity and other symptoms. If symptoms are severe or rapidly worsening, seek urgent medical help.' if insufficient_context else
                         'Seek urgent medical assessment. OTC references do not treat an emergency.' if urgency in ('Emergency', 'Urgent') else
                         'Research estimate from synthetic triage examples. Individual urgency requires clinical assessment.'),
         },
