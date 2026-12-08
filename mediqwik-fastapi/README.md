@@ -34,3 +34,5 @@ The checked-in artifacts include the [MiniLM ONNX encoder and tokenizer](https:/
 
 - Vercel detects FastAPI from `main.py`. Deploy this folder with `vercel deploy`, or select `mediqwik-fastapi` as the root directory when importing the parent repository. [Vercel FastAPI guide](https://vercel.com/docs/frameworks/backend/fastapi)
 - Render can use `render.yaml` when this folder is the repository root. For a web service built from the parent repository, set the root directory to `mediqwik-fastapi` and use the build and start commands in the blueprint. [Render FastAPI guide](https://render.com/docs/deploy-fastapi)
+
+GitHub Actions runs the embedding API smoke test on pushes and pull requests. Vercel's Git integration handles deployments from the repository, with `main` as the production branch and `mediqwik-fastapi` as the project root. GitHub Actions and Vercel run independently.

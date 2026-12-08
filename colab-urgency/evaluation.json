@@ -1,0 +1,118 @@
+{
+  "urgency": {
+    "held_out_cases": 276,
+    "exact_duplicates_removed_from_holdout": 2,
+    "validation_macro_f1": {
+      "2": 0.5090312211460503,
+      "4": 0.5302763408613734,
+      "6": 0.6626343184751815
+    },
+    "prototypes_per_class": 6,
+    "held_out_accuracy": 0.34057971014492755,
+    "held_out_macro_f1": 0.29021858638583375,
+    "class_metrics": {
+      "Emergency": {
+        "precision": 0.12307692307692308,
+        "recall": 0.47058823529411764,
+        "f1-score": 0.1951219512195122,
+        "support": 17.0
+      },
+      "Observation": {
+        "precision": 0.18518518518518517,
+        "recall": 0.43478260869565216,
+        "f1-score": 0.2597402597402597,
+        "support": 23.0
+      },
+      "Routine": {
+        "precision": 0.6,
+        "recall": 0.41379310344827586,
+        "f1-score": 0.4897959183673469,
+        "support": 145.0
+      },
+      "Urgent": {
+        "precision": 0.2807017543859649,
+        "recall": 0.17582417582417584,
+        "f1-score": 0.21621621621621623,
+        "support": 91.0
+      },
+      "accuracy": 0.34057971014492755,
+      "macro avg": {
+        "precision": 0.2972409656620183,
+        "recall": 0.3737470308155554,
+        "f1-score": 0.29021858638583375,
+        "support": 276.0
+      },
+      "weighted avg": {
+        "precision": 0.43078053116191944,
+        "recall": 0.34057971014492755,
+        "f1-score": 0.36227240211485023,
+        "support": 276.0
+      }
+    },
+    "label_order": [
+      "Emergency",
+      "Observation",
+      "Routine",
+      "Urgent"
+    ],
+    "confusion_matrix": [
+      [
+        8,
+        0,
+        3,
+        6
+      ],
+      [
+        1,
+        10,
+        8,
+        4
+      ],
+      [
+        15,
+        39,
+        60,
+        31
+      ],
+      [
+        41,
+        5,
+        29,
+        16
+      ]
+    ]
+  },
+  "lookup": {
+    "pseudoephedrine": {
+      "ranked_products": [
+        "Nasal Decongestant Maximum Strength (pseudoephedrine hydrochloride)",
+        "MUCINEX (GUAIFENESIN)"
+      ],
+      "expected_in_top_two": true
+    },
+    "acetaminophen": {
+      "ranked_products": [
+        "TYLENOL EXTRA STRENGTH, TRAVEL BASIX (ACETAMINOPHEN)",
+        "ADVIL (IBUPROFEN)"
+      ],
+      "expected_in_top_two": true
+    },
+    "guaifenesin": {
+      "ranked_products": [
+        "MUCINEX (GUAIFENESIN)",
+        "Nasal Decongestant Maximum Strength (pseudoephedrine hydrochloride)"
+      ],
+      "expected_in_top_two": true
+    },
+    "decongestant_warning_checks": {
+      "diabetes": {
+        "mentioned_in_selected_passage": true,
+        "section": "ask_doctor"
+      },
+      "heart disease": {
+        "mentioned_in_selected_passage": true,
+        "section": "ask_doctor"
+      }
+    }
+  }
+}
