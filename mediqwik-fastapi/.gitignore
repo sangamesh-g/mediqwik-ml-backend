@@ -3,3 +3,10 @@ __pycache__/
 .vercel/
 
 .vercel
+
+.qdrant/
+
+qdrant/.lock
+qdrant/**/*.sqlite-wal
+qdrant/**/*.sqlite-shm
+artifacts/biomed_*/model.onnx

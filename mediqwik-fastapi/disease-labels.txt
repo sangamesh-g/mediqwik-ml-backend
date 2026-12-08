@@ -1,0 +1,916 @@
+abdominal aortic aneurysm
+abdominal hernia
+abscess of nose
+abscess of the lung
+abscess of the pharynx
+acanthosis nigricans
+acariasis
+achalasia
+acne
+actinic keratosis
+acute bronchiolitis
+acute bronchitis
+acute bronchospasm
+acute fatty liver of pregnancy (aflp)
+acute flaccid myelitis
+acute glaucoma
+acute kidney injury
+acute lymphocytic leukemia
+acute myeloid leukemia
+acute otitis media
+acute pancreatitis
+acute respiratory distress syndrome (ards)
+acute sinusitis
+acute stress reaction
+adhesive capsulitis of the shoulder
+adjustment reaction
+adrenal adenoma
+adrenal cancer
+alcohol abuse
+alcohol intoxication
+alcohol withdrawal
+alcoholic liver disease
+allergy
+allergy to animals
+alopecia
+alpha-1 antitrypsin deficiency
+alzheimer disease
+alzheimer's disease
+amblyopia
+amyloidosis
+amyotrophic lateral sclerosis
+amyotrophic lateral sclerosis (als)
+anal cancer
+anal disorders
+anal fissure
+anal fistula
+anemia
+anemia due to chronic kidney disease
+anemia due to malignancy
+anemia of chronic disease
+angina
+ankylosing spondylitis
+anxiety
+aortic aneurysm
+aortic valve disease
+aphakia
+aphthous ulcer
+aplastic anemia
+appendicitis
+arrhythmia
+arteriovenous malformations
+arthritis
+arthritis of the hip
+ascending cholangitis
+asperger syndrome
+aspergillosis
+asthma
+asthma in children
+astigmatism
+atelectasis
+atherosclerosis
+athlete's foot
+atonic bladder
+atrial fibrillation
+atrial flutter
+atrophic skin condition
+atrophic vaginitis
+atrophy of the corpus cavernosum
+attention deficit hyperactivity disorder
+attention deficit hyperactivity disorder (adhd)
+autism
+autoimmune diseases
+autonomic nervous system disorder
+avascular necrosis
+balanitis
+bell palsy
+benign kidney cyst
+benign paroxysmal positional vertical (bppv)
+benign prostatic hyperplasia (bph)
+benign vaginal discharge (leukorrhea)
+bipolar disorder
+bird flu
+birth trauma
+bladder cancer
+bladder disorder
+bladder obstruction
+blepharitis
+blepharospasm
+blood clots
+body lice
+bone cancer
+bone disorder
+bone spur of the calcaneous
+brachial neuritis
+brain cancer
+breast cancer
+breast cyst
+breast diseases
+breast infection (mastitis)
+broken tooth
+bunion
+burn
+bursitis
+c. diff infections
+callus
+cancer
+carbon monoxide poisoning
+carcinoid syndrome
+cardiac arrest
+cardiomyopathy
+carpal tunnel syndrome
+cat scratch disease
+cataract
+celiac disease
+cellulitis or abscess of mouth
+central atherosclerosis
+central retinal artery or vein occlusion
+cerebral edema
+cerebral palsy
+cervical cancer
+cervical disorder
+cervicitis
+cervix disorders
+chagas disease
+chalazion
+chickenpox
+childhood leukemia
+chlamydia
+chlamydia infections
+cholecystitis
+choledocholithiasis
+cholesteatoma
+chondromalacia of the patella
+chorioretinitis
+chronic back pain
+chronic bronchitis
+chronic constipation
+chronic glaucoma
+chronic inflammatory demyelinating polyneuropathy (cidp)
+chronic kidney disease
+chronic knee pain
+chronic lymphocytic leukemia
+chronic myeloid leukemia
+chronic obstructive pulmonary disease (copd)
+chronic otitis media
+chronic pain
+chronic pain disorder
+chronic pancreatitis
+chronic rheumatic fever
+chronic sinusitis
+chronic ulcer
+cirrhosis
+coagulation (bleeding) disorder
+cold sore
+colonic polyp
+colonic polyps
+colorectal cancer
+common cold
+complex regional pain syndrome
+concussion
+conduct disorder
+conductive hearing loss
+congenital heart defect
+congenital heart defects
+congenital malformation syndrome
+conjunctivitis
+conjunctivitis due to allergy
+conjunctivitis due to bacteria
+conjunctivitis due to virus
+connective tissue disorder
+contact dermatitis
+conversion disorder
+copd
+cornea infection
+corneal abrasion
+corneal disorder
+coronary artery disease
+coronary atherosclerosis
+cranial nerve palsy
+crohn disease
+crohn's disease
+croup
+crushing injury
+cryptococcosis
+cryptorchidism
+cryptosporidiosis
+cushing syndrome
+cyst of the eyelid
+cystic fibrosis
+cysticercosis
+cystitis
+de quervain disease
+decubitus ulcer
+deep vein thrombosis (dvt)
+degenerative disc disease
+dehydration
+delirium
+dementia
+dengue
+dengue fever
+dental caries
+depression
+dermatitis due to sun exposure
+developmental disability
+deviated nasal septum
+diabetes
+diabetes and kidney disease
+diabetes insipidus
+diabetes type 1
+diabetes type 2
+diabetic eye problems
+diabetic heart disease
+diabetic ketoacidosis
+diabetic kidney disease
+diabetic peripheral neuropathy
+diabetic retinopathy
+diaper rash
+diarrhea
+dislocated shoulder
+dislocation of the ankle
+dislocation of the elbow
+dislocation of the finger
+dislocation of the foot
+dislocation of the hip
+dislocation of the knee
+dislocation of the patella
+dislocation of the shoulder
+dislocation of the vertebra
+dislocation of the wrist
+dissociative disorder
+diverticulitis
+diverticulosis
+diverticulosis and diverticulitis
+down syndrome
+drug abuse
+drug abuse (barbiturates)
+drug abuse (cocaine)
+drug abuse (methamphetamine)
+drug abuse (opioids)
+drug poisoning due to medication
+drug reaction
+drug withdrawal
+dry eye of unknown cause
+dry mouth
+dumping syndrome
+dyshidrosis
+dysthymic disorder
+ear disorders
+ear drum damage
+ear wax impaction
+eating disorder
+eating disorders
+ebola
+ectopic pregnancy
+ectropion
+eczema
+edward syndrome
+emphysema
+empyema
+encephalitis
+endocarditis
+endometrial cancer
+endometrial hyperplasia
+endometriosis
+endophthalmitis
+enlarged prostate (bph)
+envenomation from spider or animal bite
+eosinophilic esophagitis
+ependymoma
+epididymitis
+epidural hemorrhage
+epilepsy
+erectile dysfunction
+erythema multiforme
+esophageal cancer
+esophageal varices
+esophagitis
+esophagus disorders
+essential tremor
+eustachian tube dysfunction (ear disorder)
+extrapyramidal effect of drugs
+eye alignment disorder
+eye diseases
+eyelid disorders
+factitious disorder
+female genitalia infection
+female infertility of unknown cause
+fetal alcohol syndrome
+fibroadenoma
+fibrocystic breast disease
+fibromyalgia
+fifth disease
+flat feet
+floaters
+flu
+fluid overload
+folate deficiency
+food allergy
+foreign body in the ear
+foreign body in the eye
+foreign body in the gastrointestinal tract
+foreign body in the nose
+foreign body in the throat
+foreign body in the vagina
+fracture of the ankle
+fracture of the arm
+fracture of the facial bones
+fracture of the finger
+fracture of the foot
+fracture of the hand
+fracture of the jaw
+fracture of the leg
+fracture of the neck
+fracture of the patella
+fracture of the pelvis
+fracture of the rib
+fracture of the shoulder
+fracture of the skull
+fracture of the vertebra
+fractures
+friedrich ataxia
+frostbite
+fungal infection of the hair
+fungal infection of the skin
+g6pd enzyme deficiency
+galactorrhea of unknown cause
+gallstone
+ganglion cyst
+gas gangrene
+gastritis
+gastroduodenal ulcer
+gastroenteritis
+gastroesophageal reflux disease (gerd)
+gastrointestinal hemorrhage
+gastroparesis
+genital herpes
+genital warts
+gerd
+gestational diabetes
+giant cell arteritis
+glaucoma
+glucocorticoid deficiency
+goiter
+gonorrhea
+gout
+granuloma inguinale
+graves disease
+guillain barre syndrome
+gum disease
+gynecomastia
+hammer toe
+hashimoto thyroiditis
+head and neck cancer
+head injury
+head lice
+headache after lumbar puncture
+heart attack
+heart block
+heart contusion
+heart disease in women
+heart diseases
+heart failure
+heart valve diseases
+heat exhaustion
+heat stroke
+hemangioma
+hemarthrosis
+hematoma
+hemiplegia
+hemochromatosis
+hemolytic anemia
+hemophilia
+hemorrhagic stroke
+hemorrhoids
+hepatic encephalopathy
+hepatitis
+hepatitis a
+hepatitis b
+hepatitis c
+hepatitis due to a toxin
+herniated disk
+herpangina
+hiatal hernia
+hidradenitis suppurativa
+high blood pressure
+high blood pressure in pregnancy
+high cholesterol in children and teens
+hirschsprung disease
+hirsutism
+histoplasmosis
+hiv
+hodgkin lymphoma
+hormone disorder
+hpv
+human immunodeficiency virus infection (hiv)
+huntington disease
+hydatidiform mole
+hydrocele of the testicle
+hydrocephalus
+hydronephrosis
+hypercalcemia
+hypercholesterolemia
+hyperemesis gravidarum
+hypergammaglobulinemia
+hyperglycemia
+hyperhidrosis
+hyperkalemia
+hyperlipidemia
+hypernatremia
+hyperopia
+hyperosmotic hyperketotic state
+hypertension of pregnancy
+hypertensive heart disease
+hyperthyroidism
+hypertrophic obstructive cardiomyopathy (hocm)
+hypocalcemia
+hypoglycemia
+hypokalemia
+hyponatremia
+hypothermia
+hypothyroidism
+hypovolemia
+idiopathic absence of menstruation
+idiopathic excessive menstruation
+idiopathic infrequent menstruation
+idiopathic irregular menstrual cycle
+idiopathic nonmenstrual bleeding
+idiopathic painful menstruation
+ileus
+impetigo
+impulse control disorder
+indigestion
+induced abortion
+infection of open wound
+infections and pregnancy
+infectious diseases
+infectious gastroenteritis
+infectious mononucleosis
+ingrown toe nail
+inguinal hernia
+injury of the ankle
+injury to internal organ
+injury to the abdomen
+injury to the arm
+injury to the face
+injury to the finger
+injury to the hand
+injury to the hip
+injury to the knee
+injury to the leg
+injury to the shoulder
+injury to the spinal cord
+injury to the trunk
+insect bite
+insomnia
+insulin overdose
+interstitial lung disease
+intertrigo (skin condition)
+intestinal cancer
+intestinal disease
+intestinal malabsorption
+intestinal obstruction
+intracerebral hemorrhage
+intracranial abscess
+intracranial hemorrhage
+intussusception
+iridocyclitis
+iron deficiency anemia
+irritable bowel syndrome
+ischemia of the bowel
+ischemic heart disease
+ischemic stroke
+itching of unknown cause
+jaw disorder
+joint effusion
+juvenile arthritis
+juvenile rheumatoid arthritis
+kaposi sarcoma
+kawasaki disease
+kidney cancer
+kidney disease due to longstanding hypertension
+kidney failure
+kidney stone
+klinefelter syndrome
+knee ligament or meniscus tear
+labyrinthitis
+lactose intolerance
+laryngitis
+lateral epicondylitis (tennis elbow)
+legionnaires' disease
+leukemia
+leukodystrophies
+lewy body dementia
+lice
+lichen planus
+lichen simplex
+lipoma
+liver cancer
+liver disease
+long covid
+lumbago
+lung cancer
+lung contusion
+lupus
+lyme disease
+lymphadenitis
+lymphangitis
+lymphedema
+lymphogranuloma venereum
+lymphoma
+macular degeneration
+magnesium deficiency
+malaria
+male genitalia infection
+malignant hypertension
+malnutrition
+marijuana abuse
+mastectomy
+mastoiditis
+meckel diverticulum
+melanoma
+meniere disease
+meningioma
+meningitis
+meningococcal disease
+menopause
+menstruation
+metabolic disorder
+metabolic syndrome
+metastatic cancer
+migraine
+missed abortion
+mitral valve disease
+mitral valve prolapse
+mittelschmerz
+molluscum contagiosum
+mononeuritis
+mononucleosis
+moyamoya disease
+mpox
+mucositis
+multiple myeloma
+multiple sclerosis
+mumps
+muscle spasm
+muscular dystrophy
+myalgic encephalomyelitis/chronic fatigue syndrome
+myasthenia gravis
+myelodysplastic syndrome
+myocarditis
+myoclonus
+myopia
+myositis
+narcolepsy
+nasal polyp
+necrotizing fasciitis
+neonatal jaundice
+nerve impingement near the shoulder
+neuralgia
+neuroblastoma
+neurofibromatosis
+neuropathy due to drugs
+neurosis
+nonalcoholic liver disease (nash)
+noninfectious gastroenteritis
+normal pressure hydrocephalus
+nose disorder
+obesity
+obsessive compulsive disorder (ocd)
+obsessive-compulsive disorder
+obstructive sleep apnea (osa)
+omphalitis
+onychomycosis
+open wound due to trauma
+open wound from surgical incision
+open wound of the abdomen
+open wound of the arm
+open wound of the back
+open wound of the cheek
+open wound of the chest
+open wound of the ear
+open wound of the eye
+open wound of the face
+open wound of the finger
+open wound of the foot
+open wound of the hand
+open wound of the head
+open wound of the jaw
+open wound of the knee
+open wound of the lip
+open wound of the mouth
+open wound of the neck
+open wound of the nose
+open wound of the shoulder
+oppositional disorder
+optic neuritis
+oral cancer
+oral leukoplakia
+oral mucosal lesion
+oral thrush (yeast infection)
+orbital cellulitis
+orthostatic hypotension
+osteoarthritis
+osteochondroma
+osteochondrosis
+osteomyelitis
+osteoporosis
+otitis externa (swimmer's ear)
+otitis media
+otosclerosis
+ovarian cancer
+ovarian cyst
+ovarian disorders
+ovarian torsion
+overflow incontinence
+paget's disease of bone
+pain after an operation
+pain disorder affecting the neck
+pancreatic cancer
+panic attack
+panic disorder
+parasitic disease
+parathyroid adenoma
+parkinson disease
+paronychia
+paroxysmal supraventricular tachycardia
+paroxysmal ventricular tachycardia
+pelvic fistula
+pelvic inflammatory disease
+pelvic organ prolapse
+pemphigus
+pericarditis
+peripheral arterial disease
+peripheral arterial embolism
+peripheral nerve disorder
+peripheral nerve disorders
+perirectal infection
+peritonitis
+peritonsillar abscess
+persistent vomiting of unknown cause
+personality disorder
+personality disorders
+peyronie disease
+pharyngitis
+phimosis
+pilonidal cyst
+pinguecula
+pinworm infection
+pituitary adenoma
+pituitary disorder
+pityriasis rosea
+placenta previa
+placental abruption
+plantar fasciitis
+pleural effusion
+pneumoconiosis
+pneumocystis infections
+pneumonia
+pneumothorax
+poisoning due to analgesics
+poisoning due to anticonvulsants
+poisoning due to antidepressants
+poisoning due to antihypertensives
+poisoning due to antimicrobial drugs
+poisoning due to antipsychotics
+poisoning due to ethylene glycol
+poisoning due to gas
+poisoning due to opioids
+poisoning due to sedatives
+polio and post-polio syndrome
+polycystic kidney disease
+polycystic ovarian syndrome (pcos)
+polycystic ovary syndrome
+polycythemia vera
+polymyalgia rheumatica
+post-traumatic stress disorder
+post-traumatic stress disorder (ptsd)
+postoperative infection
+postpartum depression
+prediabetes
+preeclampsia
+pregnancy
+premature atrial contractions (pacs)
+premature ovarian failure
+premature rupture of amniotic membrane
+premature ventricular contractions (pvcs)
+premenstrual syndrome
+premenstrual tension syndrome
+presbyacusis
+presbyopia
+priapism
+primary immunodeficiency
+primary insomnia
+primary kidney disease
+primary ovarian insufficiency
+primary thrombocythemia
+problem during pregnancy
+progressive supranuclear palsy
+prostate cancer
+prostate diseases
+prostatitis
+protein deficiency
+pseudohypoparathyroidism
+pseudotumor cerebri
+psoriasis
+psychosexual disorder
+psychotic disorder
+pterygium
+pubic lice
+pulmonary congestion
+pulmonary embolism
+pulmonary eosinophilia
+pulmonary fibrosis
+pulmonary hypertension
+pulmonic valve disease
+pyelonephritis
+pyloric stenosis
+pyogenic skin infection
+raynaud disease
+raynaud phenomenon
+reactive arthritis
+rectal disorder
+reflux in children
+reflux in infants
+refractive errors
+respiratory failure
+respiratory syncytial virus infections
+restless leg syndrome
+retinal detachment
+retinal disorders
+retinopathy due to high blood pressure
+rhabdomyolysis
+rheumatic fever
+rheumatoid arthritis
+rocky mountain spotted fever
+rosacea
+rotator cuff injuries
+rotator cuff injury
+salivary gland disorder
+sarcoidosis
+scabies
+scar
+scarlet fever
+schizophrenia
+sciatica
+scleritis
+scleroderma
+scoliosis
+scurvy
+seasonal allergies (hay fever)
+sebaceous cyst
+seborrheic dermatitis
+seborrheic keratosis
+sensorineural hearing loss
+sepsis
+septic arthritis
+sexually transmitted infections
+shingles
+shingles (herpes zoster)
+sialoadenitis
+sick sinus syndrome
+sickle cell anemia
+sickle cell crisis
+sickle cell disease
+sinus bradycardia
+sjogren syndrome
+sjögren's disease
+skin cancer
+skin disorder
+skin infections
+skin pigmentation disorder
+skin polyp
+sleep disorders
+smoking or tobacco addiction
+social phobia
+soft tissue sarcoma
+somatization disorder
+spermatocele
+spherocytosis
+spina bifida
+spinal muscular atrophy
+spinal stenosis
+spinocerebellar ataxia
+spondylitis
+spondylolisthesis
+spondylosis
+spontaneous abortion
+sporotrichosis
+sprain or strain
+staphylococcal infections
+steatotic liver disease
+stenosis of the tear duct
+stomach cancer
+strep throat
+streptococcal infections
+stress incontinence
+stricture of the esophagus
+stroke
+stye
+subacute thyroiditis
+subarachnoid hemorrhage
+subconjunctival hemorrhage
+subdural hemorrhage
+substance-related mental disorder
+sudden cardiac arrest
+syndrome of inappropriate secretion of adh (siadh)
+syphilis
+syringomyelia
+systemic lupus erythematosis (sle)
+teen depression
+teething syndrome
+temporary or benign blood in urine
+temporomandibular disorders
+temporomandibular joint disorder
+tendinitis
+tension headache
+testicular cancer
+testicular disorder
+testicular torsion
+thalassemia
+thoracic aortic aneurysm
+thoracic outlet syndrome
+threatened pregnancy
+thrombocytopenia
+thrombophlebitis
+thyroid cancer
+thyroid disease
+thyroid nodule
+tic (movement) disorder
+tietze syndrome
+tinnitus of unknown cause
+tonsillar hypertrophy
+tonsillitis
+tooth abscess
+tooth decay
+tooth disorder
+tooth disorders
+torticollis
+tourette syndrome
+toxic multinodular goiter
+toxoplasmosis
+tracheitis
+transient ischemic attack
+traumatic brain injury
+tremor
+trichiasis
+trichinosis
+trichomonas infection
+tricuspid valve disease
+trigeminal neuralgia
+trigger finger (finger disorder)
+tuberculosis
+tuberous sclerosis
+turner syndrome
+typhoid fever
+ulcerative colitis
+urethral disorder
+urethral stricture
+urethral valves
+urethritis
+urge incontinence
+urinary tract infection
+urinary tract obstruction
+uterine atony
+uterine cancer
+uterine diseases
+uterine fibroids
+uveitis
+vacterl syndrome
+vaginal cancer
+vaginal cyst
+vaginal yeast infection
+vaginismus
+vaginitis
+valley fever
+varicocele of the testicles
+varicose veins
+vascular diseases
+vasculitis
+venous insufficiency
+vertebrobasilar insufficiency
+vesicoureteral reflux
+viral exanthem
+viral hepatitis
+viral warts
+vitamin a deficiency
+vitamin b12 deficiency
+vitamin d deficiency
+vitreous degeneration
+vitreous hemorrhage
+vocal cord polyp
+volvulus
+von hippel-lindau syndrome
+von willebrand disease
+vulvar cancer
+vulvar disorder
+vulvar disorders
+vulvodynia
+wernicke korsakoff syndrome
+west nile virus
+white blood cell disease
+whooping cough
+wilson disease
+wrist injuries and disorders
+yeast infection
+zenker diverticulum

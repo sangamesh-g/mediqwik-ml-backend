@@ -1,3 +1,4 @@
+
 from contextlib import asynccontextmanager
 from typing import Annotated
 
@@ -5,51 +6,42 @@ from fastapi import FastAPI, Request
 from fastapi.responses import RedirectResponse
 from pydantic import BaseModel, ConfigDict, Field, StringConstraints
 
+from disease_search import DiseaseSearch
 from medicine import MedicineLookup
-from model import ENCODER_NAME, PrototypeClassifier, SentenceEncoder
+from model import ResearchClassifier, SentenceEncoder
 
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     app.state.encoder = SentenceEncoder()
-    app.state.model = PrototypeClassifier.load()
-    app.state.urgency = PrototypeClassifier.load('urgency_prototypes.npz')
+    app.state.urgency = ResearchClassifier('urgency')
     app.state.medicines = MedicineLookup(app.state.encoder)
-    yield
+    app.state.disease = DiseaseSearch()
+    try:
+        yield
+    finally:
+        app.state.disease.client.close()
 
 
 app = FastAPI(
     title="Mediqwik Symptom Ranking",
-    description="Experimental ranking across the benchmark's supported conditions. "
-                "Cosine similarity scores are model scores, not diagnostic probabilities.",
-    version="2.1.0",
+    description="BioMedBERT disease reference search with Qdrant and OTC label lookup. "
+                "Disease relevance and experimental urgency scores have different meanings.",
+    version="5.1.0",
     lifespan=lifespan,
 )
 
 
-class PredictionInput(BaseModel):
+class AssessmentInput(BaseModel):
     model_config = ConfigDict(str_strip_whitespace=True)
 
     symptoms: str = Field(min_length=1, max_length=2000, examples=[
         "Burning when urinating, frequent urge and lower abdominal pressure."
     ])
-    top_k: int = Field(default=3, ge=1, le=22)
-
-
-class Condition(BaseModel):
-    condition: str
-    cosine_similarity: float
-
-
-class Prediction(BaseModel):
-    predictions: list[Condition]
-
-
-class AssessmentInput(PredictionInput):
     medical_history: list[Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=200)]] = Field(
         default_factory=list, max_length=10, examples=[['diabetes', 'heart disease']],
     )
-    medicine_limit: int = Field(default=3, ge=1, le=4)
+    medicine_limit: int | None = Field(default=None, ge=1, le=100)
 
 
 @app.get("/", include_in_schema=False)
@@ -62,35 +54,56 @@ def health():
     return {"status": "ok"}
 
 
-@app.get("/conditions")
-def conditions(request: Request):
-    model = request.app.state.model
-    return {"conditions": model.labels.tolist(), "encoder": ENCODER_NAME,
-            "prototypes_per_condition": model.prototypes.shape[1]}
-
-
-@app.post("/predict", response_model=Prediction)
-def predict(payload: PredictionInput, request: Request):
-    embeddings = request.app.state.encoder.embed([payload.symptoms])
-    ranked = request.app.state.model.rank(embeddings)[0]
-    return Prediction(predictions=[Condition(condition=label, cosine_similarity=score)
-                                   for label, score in ranked[:payload.top_k]])
-
-
+@app.post("/predict")
 @app.post("/assess")
 def assess(payload: AssessmentInput, request: Request):
     state = request.app.state
     symptoms = state.encoder.embed([payload.symptoms])
     history = state.encoder.embed(payload.medical_history) if payload.medical_history else []
-    diseases = state.model.rank(symptoms)[0][:payload.top_k]
-    urgency, score = state.urgency.rank(symptoms)[0][0]
+    urgency, score = state.urgency.rank(symptoms[0])[0]
+    decision, diseases = state.disease.assess(payload.symptoms)
+    # The first percentile of source narratives is nine whitespace-separated words.
+    # Outside that range the full-narrative score cannot support a triage claim.
+    sparse = len(payload.symptoms.split()) < 9
+    references = state.medicines.rank(symptoms[0], history, payload.medicine_limit)
+
     return {
-        'confidence_type': 'uncalibrated_cosine_similarity',
-        'disease_matches': [{'condition': label, 'confidence': value} for label, value in diseases],
-        'medicines': state.medicines.rank(symptoms[0], history, payload.medicine_limit),
+        'confidence_type': 'temperature_scaled_research_dataset_score',
+        'medicine_score_type': 'uncalibrated_cosine_similarity',
+        'medicine_lookup_withheld': False,
+        'medicine_reference_only': True,
+        'medicine_lookup_status': 'label_matches' if references else 'no_matching_otc_indication',
+        'disease_match_status': 'retrieved_candidates' if diseases else decision['status'],
+        'disease_decision': decision,
+        'emergency_alert': decision['message'] if decision['status'] == 'escalate_review' else None,
+        'disease_interpretation': 'Similar reference passages. A match cannot establish a diagnosis or whether symptoms are harmless.',
+        'disease_score_type': 'cross_encoder_relevance_logit',
+        'disease_matches': diseases,
+        'reported_symptoms': payload.symptoms,
+        'medicines': references,
         'severity_warning': {
-            'predicted_urgency': urgency,
-            'confidence': score,
-            'warning': 'Experimental urgency estimate. Do not use it to decide when to seek medical care.',
+            'predicted_urgency': 'Insufficient context' if sparse else urgency,
+            'confidence': None if sparse else score,
+            'warning': ('Describe onset, duration, intensity and other symptoms. If symptoms are severe or rapidly worsening, seek urgent medical help.' if sparse else
+                        'Seek urgent medical assessment. OTC references do not treat an emergency.' if urgency in ('Emergency', 'Urgent') else
+                        'Research estimate from synthetic triage examples. Individual urgency requires clinical assessment.'),
         },
     }
+
+
+@app.post("/medicine-lookup")
+def medicine_lookup(payload: AssessmentInput, request: Request):
+    """Search source labels independently of a patient assessment."""
+    state = request.app.state
+    vector = state.encoder.embed([payload.symptoms])[0]
+    history = state.encoder.embed(payload.medical_history) if payload.medical_history else []
+    return {
+        'reference_only': True,
+        'score_type': 'uncalibrated_cosine_similarity',
+        'medicines': state.medicines.rank(vector, history, payload.medicine_limit),
+    }
+
+
+@app.get("/conditions")
+def disease_labels(request: Request):
+    return {'conditions': request.app.state.disease.labels}

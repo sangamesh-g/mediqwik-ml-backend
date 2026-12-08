@@ -1,0 +1,119 @@
+"""Local biomedical disease retrieval. Only reference passages enter Qdrant."""
+from pathlib import Path
+import re
+import zlib
+import hashlib
+import json
+import os
+import tempfile
+import numpy as np
+from qdrant_client import QdrantClient, models
+from model import ARTIFACTS, ROOT, SentenceEncoder
+from evidence_decision import EvidenceDecision
+
+CORPUS = ROOT / 'data/disease_passages.json'
+VECTORS = ARTIFACTS / 'disease_vectors.npz'
+
+
+def document(row):
+    return row['condition'] + '. ' + row['passage']
+
+
+def lexical_vector(text):
+    stop_words = {'and', 'after', 'all', 'are', 'can', 'day', 'does', 'during',
+                  'excessive', 'feel', 'feeling', 'for', 'frequent', 'from', 'had',
+                  'has', 'have', 'into', 'mild', 'more', 'often', 'only', 'out',
+                  'some', 'that', 'the', 'this', 'very', 'was', 'were', 'with', 'without'}
+    words = re.findall(r'[a-z]{3,}', text.casefold())
+    indices = sorted({zlib.crc32(word[:5].encode()) for word in words if word not in stop_words})
+    return models.SparseVector(indices=indices, values=[1.0] * len(indices))
+
+
+def build_vectors():
+    rows = json.loads(CORPUS.read_bytes())
+    encoder = SentenceEncoder(ARTIFACTS / 'biomed_encoder')
+    vectors = np.vstack([encoder.embed([document(row) for row in rows[i:i+8]])
+                         for i in range(0, len(rows), 8)])
+    np.savez_compressed(VECTORS, vectors=vectors, corpus_sha=hashlib.sha256(CORPUS.read_bytes()).hexdigest())
+
+
+class DiseaseSearch:
+    def __init__(self):
+        self.encoder = SentenceEncoder(ARTIFACTS / 'biomed_encoder')
+        self.reranker = SentenceEncoder(ARTIFACTS / 'biomed_reranker')
+        self.open_index()
+        try:
+            self.decision = EvidenceDecision(self.client)
+        except Exception:
+            self.client.close()
+            raise
+
+    def open_index(self):
+        rows = json.loads(CORPUS.read_bytes())
+        self.labels = sorted({row['condition'].casefold() for row in rows})
+        with np.load(VECTORS, allow_pickle=False) as stored:
+            vectors = stored['vectors']
+            if stored['corpus_sha'].item() != hashlib.sha256(CORPUS.read_bytes()).hexdigest():
+                raise ValueError('Disease corpus changed. Run python disease_search.py to rebuild vectors.')
+        self.collection = 'hybrid_v2_' + hashlib.sha256(VECTORS.read_bytes()).hexdigest()[:16]
+        default_dir = ROOT / 'qdrant'
+        if os.getenv('VERCEL'):
+            default_dir = Path(tempfile.gettempdir()) / 'mediqwik-qdrant'
+        self.client = QdrantClient(path=os.getenv('MEDIQWIK_QDRANT_PATH', str(default_dir)))
+        try:
+            if not self.client.collection_exists(self.collection):
+                self.client.create_collection(self.collection, vectors_config={'biomed': models.VectorParams(
+                    size=768, distance=models.Distance.COSINE)}, sparse_vectors_config={
+                        'terms': models.SparseVectorParams(modifier=models.Modifier.IDF)})
+            if self.client.count(self.collection).count != len(rows):
+                for i in range(0, len(rows), 128):
+                    batch = models.Batch(ids=list(range(i, min(i+128, len(rows)))),
+                                         vectors={'biomed': vectors[i:i+128].tolist(),
+                                                  'terms': [lexical_vector(document(r)) for r in rows[i:i+128]]},
+                                         payloads=rows[i:i+128])
+                    self.client.upsert(self.collection, batch, wait=True)
+        except Exception:
+            self.client.close()
+            raise
+
+    def assess(self, symptoms):
+        vector = self.encoder.embed([symptoms])[0]
+        decision = self.decision.classify(vector)
+        matches = self.rank(symptoms, vector) if decision['status'] == 'consider_condition_candidates' else []
+        return decision, matches
+
+    def rank(self, symptoms, vector):
+        dense = self.client.query_points(self.collection, query=vector.tolist(), using='biomed',
+                                         limit=16, with_vectors=['biomed']).points
+        sparse = self.client.query_points(self.collection, query=lexical_vector(symptoms), using='terms',
+                                          limit=12, with_vectors=['biomed']).points
+        hits = list({hit.id: hit for hit in dense + sparse}.values())
+        pairs = [(symptoms, document(hit.payload)) for hit in hits]
+        logits = np.concatenate([self.reranker.infer(pairs[i:i+4], 'logits')[0].reshape(-1)
+                                 for i in range(0, len(pairs), 4)])
+        # Reciprocal rank fusion retains strong symptom overlap when reranker
+        # logits are close. The cross-encoder and lexical match each receive twice the dense weight.
+        ordering = np.argsort(-logits, kind='stable')
+        fused = {hit.id: 2 / (10 + position) for position, hit in enumerate(
+            (hits[i] for i in ordering), start=1)}
+        for retrieved, weight in ((dense, 1), (sparse, 2)):
+            for position, hit in enumerate(retrieved, start=1):
+                fused[hit.id] += weight / (10 + position)
+        results = []
+        seen = set()
+        for i in sorted(ordering, key=lambda index: fused[hits[index].id], reverse=True):
+            hit = hits[i]
+            name = hit.payload['condition'].casefold()
+            if name in seen:
+                continue
+            seen.add(name)
+            results.append({'condition':hit.payload['condition'], 'score':float(logits[i]), 'ranking_score':fused[hit.id],
+                            'cosine_similarity':float(np.dot(vector, hit.vector['biomed'])), 'matched_passage':hit.payload['passage'],
+                            'source':hit.payload['source']})
+            if len(results) == 3:
+                break
+        return results
+
+
+if __name__ == '__main__':
+    build_vectors()

@@ -1,96 +1,75 @@
+"""Train research classifiers from the pinned local parquet datasets."""
 import json
 import re
 
 import numpy as np
-from sklearn.cluster import KMeans
-from sklearn.metrics import f1_score
+import pandas as pd
+from sklearn.cluster import MiniBatchKMeans
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import accuracy_score, balanced_accuracy_score, classification_report, log_loss
 from sklearn.model_selection import train_test_split
-from sklearn.preprocessing import MultiLabelBinarizer
 from threadpoolctl import threadpool_limits
 
-from model import ARTIFACTS, ENCODER_REVISION, ROOT, PrototypeClassifier, SentenceEncoder, normalize
+from model import ARTIFACTS, ROOT, SentenceEncoder, normalize
 
 
-def read_split(name, seen):
-    texts, targets = [], []
-    with (ROOT / 'data' / f'gretel_{name}.jsonl').open(encoding='utf-8-sig') as stream:
-        for line in stream:
-            row = json.loads(line)
-            text = row['input_text']
-            key = ' '.join(re.findall(r'\w+', text.casefold()))
-            if key in seen:
-                continue
-            seen.add(key)
-            texts.append(text)
-            targets.append([row['output_text'].strip().casefold()])
-    return texts, targets
+def encode(texts):
+    return np.vstack([encoder.embed(texts[i:i+32]) for i in range(0, len(texts), 32)])
 
 
-def fit_prototypes(vectors, targets, labels, count):
+def fit(name, x, labels):
+    indices = np.arange(len(labels))
+    train, rest = train_test_split(indices, stratify=labels, test_size=.4, random_state=42)
+    val, test = train_test_split(rest, stratify=labels[rest], test_size=.5, random_state=43)
+    model = LogisticRegression(C=10, max_iter=400).fit(x[train], labels[train])
+    classes = model.classes_
     centers = []
+    for c in classes:
+        rows = x[train][labels[train] == c]
+        centers.append(normalize(MiniBatchKMeans(n_clusters=min(6,len(rows)), random_state=42,
+                                                  n_init=3).fit(rows).cluster_centers_))
+    def proto(ids):
+        return np.column_stack([(x[ids] @ v.T).max(axis=1) for v in centers])
+    def metric(scores, ids):
+        return balanced_accuracy_score(labels[ids], classes[scores.argmax(axis=1)])
+    methods = {'prototype': proto(val), 'linear': model.decision_function(x[val])}
+    quality = {k:float(metric(v,val)) for k,v in methods.items()}
+    method = max(quality,key=quality.get)
+    def probabilities(scores,t):
+        a=np.exp((scores-scores.max(axis=1,keepdims=True))/t)
+        return a/a.sum(axis=1,keepdims=True)
+    temp = min(np.geomspace(.015,3,45), key=lambda t:log_loss(labels[val], probabilities(methods[method],t),labels=classes))
+    scores = proto(test) if method=='prototype' else model.decision_function(x[test])
+    pred=classes[scores.argmax(axis=1)]
+    np.savez_compressed(ARTIFACTS/f'{name}_research.npz',classes=classes.astype(str),method=method,
+                        weights=model.coef_.astype('f'),bias=model.intercept_.astype('f'),
+                        centers=np.vstack(centers),counts=[len(v) for v in centers],temperature=temp)
+    return dict(validation_balanced_accuracy=quality,selected=method,split_counts=list(map(len,(train,val,test))),
+                test_accuracy=accuracy_score(labels[test],pred),test_balanced_accuracy=metric(scores,test),
+                test_log_loss=log_loss(labels[test], probabilities(scores,temp),labels=classes),
+                urgency_metrics=classification_report(labels[test],pred,output_dict=True) if name=='urgency' else None)
+
+
+if __name__=='__main__':
+    encoder=SentenceEncoder()
+    d=pd.read_parquet(ROOT/'data/diagnosis.parquet')
+    s=d.text.str.extract(r'(?i)^Patient reported these symptoms:\s*(.*?)\.\s*based on these symptoms',expand=False)
+    d['parts']=s.dropna().map(lambda t:tuple(sorted(set(w.strip().lower() for w in re.split(r'\s*,\s*| and (?=[^,]*$)',t.removesuffix(' may indicate').strip()) if w.strip()))))
+    d=d.dropna(subset=['parts']).drop_duplicates(['parts','diagnosis'])
+    d=d[~d.parts.duplicated(keep=False)].sample(frac=1,random_state=42)
+    d=d.groupby('diagnosis').head(100)
+    d=d[d.groupby('diagnosis').diagnosis.transform('size')>=15]
+    terms=sorted(set(term for parts in d.parts for term in parts))
+    vectors=dict(zip(terms,encode(terms)))
+    x=normalize(np.stack([np.mean([vectors[w] for w in parts],axis=0) for parts in d.parts]))
     with threadpool_limits(limits=2):
-        for membership in targets.T:
-            positives = vectors[membership]
-            if len(positives) < count:
-                raise ValueError('A label has fewer examples than requested prototypes')
-            fit = KMeans(n_clusters=count, n_init=5, random_state=42).fit(positives)
-            centers.append(normalize(fit.cluster_centers_))
-    return PrototypeClassifier(np.asarray(labels, dtype=str), np.stack(centers))
-
-
-def ranking_metrics(classifier, vectors, targets):
-    ranks = np.argsort(-classifier.scores(vectors), axis=1, kind='stable')
-    references = targets.argmax(axis=1)
-    return {
-        'cases': len(vectors),
-        'top1': float((ranks[:, 0] == references).mean()),
-        'top3': float((ranks[:, :3] == references[:, None]).any(axis=1).mean()),
-        'macro_f1': float(f1_score(references, ranks[:, 0], average='macro')),
-    }
-
-
-def embed_batches(encoder, texts):
-    return np.concatenate([encoder.embed(texts[start:start + 32]) for start in range(0, len(texts), 32)])
-
-
-def main():
-    seen = set()
-    train_texts, train_targets = read_split('train', seen)
-    test_texts, test_targets = read_split('test', seen)
-    labels = MultiLabelBinarizer()
-    train_targets = labels.fit_transform(train_targets).astype(bool)
-    test_targets = labels.transform(test_targets).astype(bool)
-    encoder = SentenceEncoder()
-    train_vectors = embed_batches(encoder, train_texts)
-    test_vectors = embed_batches(encoder, test_texts)
-    x_fit, x_valid, y_fit, y_valid = train_test_split(
-        train_vectors, train_targets, test_size=0.25, stratify=train_targets.argmax(axis=1), random_state=42)
-    validation = {count: ranking_metrics(fit_prototypes(x_fit, y_fit, labels.classes_, count), x_valid, y_valid)
-                  for count in (1, 2, 4, 6)}
-    selected = max((2, 4, 6), key=lambda count: validation[count]['top1'])
-    model = fit_prototypes(train_vectors, train_targets, labels.classes_, selected)
-    baseline = fit_prototypes(train_vectors, train_targets, labels.classes_, 1)
-    np.savez_compressed(ARTIFACTS / 'prototypes.npz', labels=model.labels, prototypes=model.prototypes,
-                        encoder_revision=ENCODER_REVISION)
-    np.savez_compressed(ARTIFACTS / 'benchmark_embeddings.npz', train=train_vectors, test=test_vectors,
-                        train_targets=train_targets, test_targets=test_targets, labels=model.labels)
-    probes = [
-        'Burning when urinating, frequent urge and lower abdominal pressure.',
-        'Sneezing, runny nose and itchy watery eyes after dust exposure.',
-        'I am thirsty all the time, urinating often, and losing weight without trying.',
-        'I have not been thirsty and am not urinating more than usual.',
-        'I twisted my ankle while running and it is swollen.',
-    ]
-    report = {
-        'validation': validation, 'prototypes_per_label': selected,
-        'baseline_test': ranking_metrics(baseline, test_vectors, test_targets),
-        'embedding_test': ranking_metrics(model, test_vectors, test_targets),
-        'probe_rankings': dict(zip(probes, [result[:3] for result in model.rank(encoder.embed(probes))])),
-    }
-    output = json.dumps(report, indent=2)
-    (ARTIFACTS / 'evaluation.json').write_text(output + '\n', encoding='utf-8')
-    print(output)
-
-
-if __name__ == '__main__':
-    main()
+        report={'disease':fit('disease',x,d.diagnosis.to_numpy(dtype=str))}
+    u=pd.read_parquet(ROOT/'data/router.parquet')
+    u['label']=u.assistant.str.extract(r'(?i)urgency\W+(Emergency|Urgent|Routine)\s*$',expand=False).str.title()
+    u=u.dropna().copy()
+    u['key']=u.user.str.lower().str.replace(r'\W+',' ',regex=True).str.strip()
+    u=u.drop_duplicates(['key','label'])
+    u=u[~u.key.duplicated(keep=False)].sample(frac=1,random_state=42).groupby('label').head(800)
+    with threadpool_limits(limits=2):
+        report['urgency']=fit('urgency',encode(u.user.tolist()),u.label.to_numpy(dtype=str))
+    (ARTIFACTS/'research_metrics.json').write_text(json.dumps(report,indent=2))

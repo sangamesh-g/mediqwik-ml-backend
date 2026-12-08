@@ -1,51 +1,68 @@
 import unittest
+import os
+from pathlib import Path
+from shutil import copytree
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
 
 from fastapi.testclient import TestClient
-
 from main import app
 
 
 class ApiTest(unittest.TestCase):
-    def test_embedding_model_and_prediction(self):
-        with TestClient(app) as client:
-            self.assertEqual(client.get('/health').json(), {'status': 'ok'})
-            info = client.get('/conditions').json()
-            self.assertEqual(info['encoder'], 'sentence-transformers/all-MiniLM-L6-v2')
-            self.assertGreater(info['prototypes_per_condition'], 1)
-            self.assertEqual(len(info['conditions']), 22)
+    @classmethod
+    def setUpClass(cls):
+        folder = TemporaryDirectory()
+        cls.addClassCleanup(folder.cleanup)
+        snapshot = Path(__file__).resolve().parents[1] / "qdrant"
+        copytree(snapshot, folder.name, dirs_exist_ok=True)
+        cls.enterClassContext(patch.dict(os.environ, {'MEDIQWIK_QDRANT_PATH': folder.name}))
+        cls.client = cls.enterClassContext(TestClient(app))
 
-            response = client.post('/predict', json={
-                'symptoms': 'Burning when urinating, frequent urge and lower abdominal pressure.',
-            })
-            self.assertEqual(response.status_code, 200)
-            matches = response.json()['predictions']
-            self.assertEqual(len(matches), 3)
-            self.assertEqual(matches[0]['condition'], 'urinary tract infection')
-            scores = [match['cosine_similarity'] for match in matches]
-            self.assertEqual(scores, sorted(scores, reverse=True))
-            self.assertEqual(client.post('/predict', json={'symptoms': '  '}).status_code, 422)
+    def test_local_index_and_reranking(self):
+        search = app.state.disease
+        self.assertEqual(search.client.count(search.collection).count, 917)
+        self.assertIn('diabetes', self.client.get('/conditions').json()['conditions'])
+        result = self.client.post('/assess', json={'symptoms':'sneezing and runny nose'}).json()
+        matches = result['disease_matches']
+        self.assertEqual(len({m['condition'].casefold() for m in matches}), 3)
+        self.assertEqual([m['ranking_score'] for m in matches], sorted((m['ranking_score'] for m in matches), reverse=True))
+        self.assertTrue(all(m['source'].startswith('https://') and m['matched_passage'] for m in matches))
 
-    def test_assessment_with_medical_history(self):
-        with TestClient(app) as client:
-            payload = {
-                'symptoms': 'My nose is blocked and stuffy from a cold.',
-                'medical_history': ['diabetes', 'heart disease'],
-                'medicine_limit': 1,
-            }
-            response = client.post('/assess', json=payload)
-            self.assertEqual(response.status_code, 200)
-            result = response.json()
-            self.assertEqual(result['confidence_type'], 'uncalibrated_cosine_similarity')
-            self.assertEqual(len(result['disease_matches']), 3)
-            self.assertIn('warning', result['severity_warning'])
-            self.assertIn('confidence', result['severity_warning'])
-            medicine, = result['medicines']
-            self.assertIn('pseudoephedrine', medicine['medicine'].lower())
-            self.assertIn('confidence', medicine)
-            warning_text = ' '.join(match['text'] for match in medicine['history_warning_matches']).lower()
-            self.assertIn('diabetes', warning_text)
-            self.assertIn('heart disease', warning_text)
-            payload.pop('medical_history')
-            medicine, = client.post('/assess', json=payload).json()['medicines']
-            self.assertTrue(medicine['warnings'])
-            self.assertEqual(medicine['history_warning_matches'], [])
+    def test_disease_abstains_for_nonspecific_and_everyday_inputs(self):
+        for phrase in ('fever', 'feeling sleepy after lunch'):
+            result = self.client.post('/assess', json={'symptoms': phrase}).json()
+            self.assertEqual(result['disease_matches'], [])
+            self.assertIn(result['disease_decision']['status'],
+                          ('insufficient_specificity', 'possible_everyday_response'))
+
+    def test_live_models_and_contract(self):
+        for route in ('/predict', '/assess'):
+            result = self.client.post(route, json={'symptoms': 'headache'}).json()
+            self.assertEqual(result['reported_symptoms'], 'headache')
+            self.assertIn('disease_matches', result)
+            severity = result['severity_warning']
+            self.assertEqual(severity['predicted_urgency'], 'Insufficient context')
+            self.assertIsNone(severity['confidence'])
+            self.assertEqual(self.client.post(route, json={'symptoms': ' '}).status_code, 422)
+
+    def test_urgency_preserves_label_lookup(self):
+        for label in ('Emergency', 'Urgent'):
+            with patch.object(app.state.urgency, 'rank', return_value=[(label, .9)]):
+                result = self.client.post('/assess', json={'symptoms':'I have had a headache since early this morning'}).json()
+            self.assertFalse(result['medicine_lookup_withheld'])
+            self.assertTrue(result['medicine_reference_only'])
+            self.assertEqual(result['severity_warning']['predicted_urgency'], label)
+            self.assertTrue(result['medicines'])
+
+    def test_label_lookup_uses_input_and_preserves_source(self):
+        with patch.object(app.state.urgency, 'rank', return_value=[('Routine', .9)]):
+            products = []
+            for symptom in ('headache', 'occasional constipation'):
+                result = self.client.post('/medicine-lookup', json={'symptoms':symptom, 'medical_history':['diabetes']}).json()
+                first = result['medicines'][0]
+                self.assertTrue(first['history_warning_matches'])
+                self.assertIn(first['matched_passage'], ' '.join(first['indications_and_usage']))
+                self.assertTrue(first['label_url'].startswith('https://dailymed.nlm.nih.gov/'))
+                products.append(first['medicine'])
+            self.assertNotEqual(*products)

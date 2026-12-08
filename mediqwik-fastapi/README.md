@@ -1,48 +1,36 @@
-# Mediqwik FastAPI
+# Mediqwik research API
 
-Enter an English symptom description to rank supported conditions with pretrained sentence embeddings and multiple learned prototypes per condition. The benchmark contains 22 labels and one reference diagnosis per case. The classifier scores each label independently using maximum cosine similarity across its prototypes. Similarities are not diagnostic probabilities. This research model can misinterpret negated symptoms and return misleading matches for conditions outside the dataset.
-
-## Run locally
-
-From this directory with Python 3.14:
-
-```sh
-python -m pip install -r requirements.txt
-python -m uvicorn main:app
-```
-
-Open [interactive API docs](http://127.0.0.1:8000/docs) and try `POST /predict` with the following JSON.
+Run `python -m pip install -r requirements.txt` and `python -m uvicorn main:app --reload` from this folder. Open http://127.0.0.1:8000/docs. Both POST routes, `/predict` and `/assess`, take the same input.
 
 ```json
-{"symptoms": "Burning when urinating, frequent urge and lower abdominal pressure.", "top_k": 3}
+{"symptoms":"headache", "medical_history":[], "medicine_limit":3}
 ```
 
-`GET /conditions` lists supported labels and the encoder. `GET /health` checks service readiness. The server loads prebuilt artifacts at startup and embeds each submitted description locally.
+## Prediction workflow
 
-`POST /assess` also returns experimental urgency and ranked OTC label matches. For example:
+The disease response starts with an evidence decision. A logistic regression trained on BioMedBERT embeddings selects among possible everyday response, insufficient specificity, condition candidates, and emergency review. Only the condition-candidate result triggers disease retrieval. The everyday response label describes a possibility and does not establish that symptoms are harmless. Emergency review is experimental and separate from the original urgency classifier. The API exposes this result as a separate emergency alert.
 
-```json
-{"symptoms": "My nose is blocked and stuffy from a cold.", "medical_history": ["diabetes", "heart disease"]}
-```
+1. The disease branch embeds the complete English symptom description with [NeuML BioMedBERT Base Embeddings](https://huggingface.co/NeuML/biomedbert-base-embeddings/tree/8df525f81a083b5bec36290ea6c224f368460c69). It uses normalized mean pooling and 768 dimensions. Embedded Qdrant retrieves 16 passages by dense cosine similarity plus up to 12 by sparse lexical similarity.
+2. The [NeuML BioMedBERT cross-encoder](https://huggingface.co/NeuML/biomedbert-base-reranker/tree/267c8a08d6fd806ae28c40f7f6bfb63539005074) jointly reads the input and each retrieved passage. A weighted reciprocal rank combines the cross-encoder, dense and sparse ranks. The API returns up to three distinct topics, their combined ranking score, their source text and URL, cosine similarity and cross-encoder relevance score. The score is an unbounded logit. The corpus contains both mild and serious conditions. Sparse, negated or unrelated inputs can still retrieve plausible-sounding topics. GET `/conditions` lists indexed names.
+3. Urgency and OTC lookup continue using the local [MiniLM encoder](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/855bcf54d21334332f75db10bdd48970ff0ef547). For urgency, logistic regression was selected over a prototype classifier on validation balanced accuracy and temperature-scaled on validation data. Inputs under nine words return insufficient context and null urgency confidence. Longer narratives receive a research urgency score.
+4. The lookup searches manually selected verbatim treatment-target excerpts from 13 oral OTC labels. It verifies each excerpt against the bundled source indication and ranks by the best excerpt cosine. Source records without selected excerpts are excluded. All products scoring at least 0.50 may appear unless a smaller limit is requested. Responses preserve the source label, indication, warnings and history-related warning passages. History similarity does not screen allergies, interactions, age restrictions or contraindications. Lookup runs at every urgency level and can return zero matches. These are reference labels only. A Routine prediction does not establish safety.
 
-The response identifies `confidence` as uncalibrated cosine similarity. Each medicine result includes its product label link, stored warnings, and any warning passages ranked by similarity to the supplied history. The catalog contains four U.S. OTC product labels and cannot establish medication suitability. [openFDA label source](https://open.fda.gov/apis/drug/label/)
+For a direct informational medicine label search, POST the same JSON to `/medicine-lookup`. This endpoint does not assess a patient or issue prescribing advice.
 
-The bundled urgency classifier uses the same MiniLM encoder. On the held-out Colab benchmark it identified 8 of 17 emergency cases. The endpoint exposes its estimate for research and shows a warning against using it to decide when to seek care. [Colab benchmark](https://colab.research.google.com/drive/1nWMq5BbcrT7BV8POCS76I71uUJjit7I8)
+## Data and evaluation
 
-## Reproduce the benchmark
+- Evidence decisions use 6,150 synthetic wording variants generated from 26 authored symptom families by `build_decision_examples.py`. These examples are distinct strings but many share the same symptom phrase. Cross-validation holds out entire symptom families and does not establish clinical accuracy. The bundled decision embedding archive seeds a separate collection in the same local Qdrant folder. The model uses fitted linear weights to choose the decision. Synthetic examples are never shown as disease references. See [family-held-out metrics](artifacts/decision_evaluation.json).
 
-```sh
-python -m pip install -r requirements-train.txt
-python train.py
-```
+- Disease retrieval uses the [Sajjadhadi symptom and diagnosis training split](https://huggingface.co/datasets/sajjadhadi/disease-diagnosis-dataset/tree/d6112cea985c4219069791c7c20010d81e945698) and the English symptom sections in the December 5, 2026 [MedlinePlus health topic XML](https://medlineplus.gov/xml.html). The corpus builder extracts symptom lists before the answer, aggregates up to ten frequent phrases per label and prefers MedlinePlus when both sources use the same title. It indexes 917 passages covering 916 case-insensitive titles. Labels include overlapping clinical concepts and health topics. The pretrained disease models are used for retrieval without local fine-tuning.
+- Urgency training uses the [Smolify synthetic router at revision e46af18](https://huggingface.co/datasets/smolify/smolified-clinical-symptom-router/tree/e46af18). Inputs come from the user field and labels from the assistant field. The script removes normalized exact duplicates and conflicting labels and samples up to 800 examples per class. Templates and near-duplicates may still span partitions.
+- Medicine references come from the [openFDA drug label API](https://open.fda.gov/apis/drug/label/). The bundled snapshot contains selected single-ingredient products with indications and warnings. Each record includes its label set ID, effective date and DailyMed link. The catalog has limited coverage. Refreshing it may return different manufacturer records.
 
-The `data/` directory contains both unmodified splits of the [Gretel symptom_to_diagnosis dataset at revision 722cfb0](https://huggingface.co/datasets/gretelai/symptom_to_diagnosis/tree/722cfb0). Gretel marks the dataset Apache-2.0 and attributes its source to Kaggle Symptom2Disease. The API uses the training split and the benchmark evaluates on the separate test split after removing exact normalized text duplicates.
+The decision model achieved 48.9% accuracy on synthetic symptom families held out during cross-validation. The urgency classifier had 71.3% balanced accuracy on its internal synthetic test set before abstention. Emergency recall was 81.3% and Urgent recall was 56.9%. The disease classifier metrics in the historical research_metrics.json belong to the retired classifier. They do not measure this retrieval pipeline. Neither system has been validated for clinical triage or diagnosis.
 
-The checked-in artifacts include the [MiniLM ONNX encoder and tokenizer](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/855bcf54d21334332f75db10bdd48970ff0ef547), normalized 384-dimensional benchmark embeddings in `artifacts/benchmark_embeddings.npz`, trained classifier weights in `artifacts/prototypes.npz`, and held-out metrics in `artifacts/evaluation.json`. The original encoder is Apache-2.0.
+## Reproduce and test
 
-## Deploy
+Runtime uses bundled quantized ONNX weights and precomputed reference vectors. The repository includes persistent embedded Qdrant collections under `qdrant/`. A fresh empty folder is seeded automatically from the bundled vectors. The collection name includes the vector archive fingerprint. Use a writable `MEDIQWIK_QDRANT_PATH` and a single API worker per embedded database. On Vercel the default folder uses instance-local temporary storage because the deployment directory is read-only. Searches run locally. The stored collections contain reference passages and synthetic decision examples with their vectors. Incoming symptom descriptions are queried in memory.
 
-- Vercel detects FastAPI from `main.py`. Deploy this folder with `vercel deploy`, or select `mediqwik-fastapi` as the root directory when importing the parent repository. [Vercel FastAPI guide](https://vercel.com/docs/frameworks/backend/fastapi)
-- Render can use `render.yaml` when this folder is the repository root. For a web service built from the parent repository, set the root directory to `mediqwik-fastapi` and use the build and start commands in the blueprint. [Render FastAPI guide](https://render.com/docs/deploy-fastapi)
+To rebuild, install requirements-train.txt and run `python build_corpus.py PATH_TO_MEDLINEPLUS_ZIP` then `python disease_search.py`. Rebuild decision examples and the fitted model with `python build_decision_examples.py` and `python train_decision.py`. To regenerate ONNX weights, install PyTorch, Transformers, safetensors and ONNX, download the pinned checkpoints above, then run `python export_biomed.py encoder ENCODER_DIRECTORY` and `python export_biomed.py reranker RERANKER_DIRECTORY`. To reproduce the urgency training run `python train.py`. To refresh medicine labels run `python gather_labels.py` and review the excerpt selections. Run `python -m unittest discover -s tests -v` for API checks.
 
-GitHub Actions runs the embedding API smoke test on pushes and pull requests. Vercel's Git integration handles deployments from the repository, with `main` as the production branch and `mediqwik-fastapi` as the project root. GitHub Actions and Vercel run independently.
+GitHub Actions runs API tests on pushes and pull requests. The Vercel project uses this folder as its root. Local changes take effect on Vercel after deployment.
