@@ -51,11 +51,15 @@ class DiseaseSearch:
     def open_index(self):
         rows = json.loads(CORPUS.read_bytes())
         self.labels = sorted({row['condition'].casefold() for row in rows})
+        self.general_labels = sorted({
+            row['condition'].casefold() for row in rows if row['scope'] == 'general'
+        })
+        self.passage_count = len(rows)
         with np.load(VECTORS, allow_pickle=False) as stored:
             vectors = stored['vectors']
             if stored['corpus_sha'].item() != hashlib.sha256(CORPUS.read_bytes()).hexdigest():
                 raise ValueError('Disease corpus changed. Run python disease_search.py to rebuild vectors.')
-        self.collection = 'hybrid_v2_' + hashlib.sha256(VECTORS.read_bytes()).hexdigest()[:16]
+        self.collection = 'hybrid_v3_' + hashlib.sha256(VECTORS.read_bytes()).hexdigest()[:16]
         default_dir = ROOT / 'qdrant'
         if os.getenv('VERCEL'):
             default_dir = Path(tempfile.gettempdir()) / 'mediqwik-qdrant'
@@ -76,18 +80,25 @@ class DiseaseSearch:
             self.client.close()
             raise
 
-    def assess(self, symptoms):
+    def assess(self, symptoms, include_rare_phenotypes=False):
         vector = self.encoder.embed([symptoms])[0]
         decision = self.decision.classify(vector)
-        matches = self.rank(symptoms, vector) if decision['status'] == 'consider_condition_candidates' else []
+        matches = []
+        if decision['status'] == 'consider_condition_candidates':
+            matches = self.rank(symptoms, vector, include_rare_phenotypes)
         return decision, matches
 
-    def rank(self, symptoms, vector):
+    def rank(self, symptoms, vector, include_rare_phenotypes=False):
+        scope = None if include_rare_phenotypes else models.Filter(must=[
+            models.FieldCondition(key='scope', match=models.MatchValue(value='general'))
+        ])
         dense = self.client.query_points(self.collection, query=vector.tolist(), using='biomed',
-                                         limit=16, with_vectors=['biomed']).points
+                                         limit=20, query_filter=scope, with_vectors=['biomed']).points
         sparse = self.client.query_points(self.collection, query=lexical_vector(symptoms), using='terms',
-                                          limit=12, with_vectors=['biomed']).points
+                                          limit=16, query_filter=scope, with_vectors=['biomed']).points
         hits = list({hit.id: hit for hit in dense + sparse}.values())
+        if not hits:
+            return []
         pairs = [(symptoms, document(hit.payload)) for hit in hits]
         logits = np.concatenate([self.reranker.infer(pairs[i:i+4], 'logits')[0].reshape(-1)
                                  for i in range(0, len(pairs), 4)])
@@ -109,7 +120,8 @@ class DiseaseSearch:
             seen.add(name)
             results.append({'condition':hit.payload['condition'], 'score':float(logits[i]), 'ranking_score':fused[hit.id],
                             'cosine_similarity':float(np.dot(vector, hit.vector['biomed'])), 'matched_passage':hit.payload['passage'],
-                            'source':hit.payload['source']})
+                            'source':hit.payload['source'], 'dataset':hit.payload['dataset'],
+                            'scope':hit.payload['scope'], 'source_id':hit.payload.get('source_id')})
             if len(results) == 3:
                 break
         return results

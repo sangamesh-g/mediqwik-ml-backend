@@ -1,7 +1,7 @@
 import unittest
 import os
 from pathlib import Path
-from shutil import copytree
+from shutil import copytree, ignore_patterns
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
@@ -14,27 +14,40 @@ class ApiTest(unittest.TestCase):
     def setUpClass(cls):
         folder = TemporaryDirectory()
         cls.addClassCleanup(folder.cleanup)
-        snapshot = Path(__file__).resolve().parents[1] / "qdrant"
-        copytree(snapshot, folder.name, dirs_exist_ok=True)
+        snapshot = Path(os.environ.get('MEDIQWIK_QDRANT_PATH', Path(__file__).resolve().parents[1] / 'qdrant'))
+        copytree(snapshot, folder.name, dirs_exist_ok=True, ignore=ignore_patterns('.lock'))
         cls.enterClassContext(patch.dict(os.environ, {'MEDIQWIK_QDRANT_PATH': folder.name}))
         cls.client = cls.enterClassContext(TestClient(app))
 
     def test_local_index_and_reranking(self):
         search = app.state.disease
-        self.assertEqual(search.client.count(search.collection).count, 917)
+        self.assertEqual(search.client.count(search.collection).count, search.passage_count)
+        labels = self.client.get('/conditions').json()['conditions']
+        expanded = self.client.get('/conditions', params={'include_rare_phenotypes': True}).json()['conditions']
+        self.assertEqual(len(expanded), len(search.labels))
+        self.assertGreater(len(expanded), len(labels))
+        self.assertIn('urti', labels)
         self.assertIn('diabetes', self.client.get('/conditions').json()['conditions'])
         result = self.client.post('/assess', json={'symptoms':'sneezing and runny nose'}).json()
         matches = result['disease_matches']
+        self.assertIsNone(result['disease_match_message'])
         self.assertEqual(len({m['condition'].casefold() for m in matches}), 3)
         self.assertEqual([m['ranking_score'] for m in matches], sorted((m['ranking_score'] for m in matches), reverse=True))
         self.assertTrue(all(m['source'].startswith('https://') and m['matched_passage'] for m in matches))
+        self.assertTrue(all(m['scope'] == 'general' for m in matches))
+        self.assertEqual(result['disease_search_scope'], 'general')
 
     def test_disease_abstains_for_nonspecific_and_everyday_inputs(self):
-        for phrase in ('fever', 'feeling sleepy after lunch'):
-            result = self.client.post('/assess', json={'symptoms': phrase}).json()
-            self.assertEqual(result['disease_matches'], [])
-            self.assertIn(result['disease_decision']['status'],
-                          ('insufficient_specificity', 'possible_everyday_response'))
+        for route in ('/predict', '/assess'):
+            for phrase in ('fever', 'feeling sleepy after lunch'):
+                response = self.client.post(route, json={'symptoms': phrase})
+                self.assertEqual(response.status_code, 200)
+                result = response.json()
+                self.assertEqual(result['disease_matches'], [])
+                self.assertEqual(result['disease_match_message'],
+                                 'No specific disease identified from the reported symptoms.')
+                self.assertIn(result['disease_decision']['status'],
+                              ('insufficient_specificity', 'possible_everyday_response'))
 
     def test_live_models_and_contract(self):
         for route in ('/predict', '/assess'):
