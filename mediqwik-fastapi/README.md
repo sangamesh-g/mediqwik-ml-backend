@@ -19,6 +19,16 @@ Open [interactive API docs](http://127.0.0.1:8000/docs) and try `POST /predict` 
 
 `GET /conditions` lists supported labels and the encoder. `GET /health` checks service readiness. The server loads prebuilt artifacts at startup and embeds each submitted description locally.
 
+`POST /assess` also returns experimental urgency and ranked OTC label matches. For example:
+
+```json
+{"symptoms": "My nose is blocked and stuffy from a cold.", "medical_history": ["diabetes", "heart disease"]}
+```
+
+The response identifies `confidence` as uncalibrated cosine similarity. Each medicine result includes its product label link, stored warnings, and any warning passages ranked by similarity to the supplied history. The catalog contains four U.S. OTC product labels and cannot establish medication suitability. [openFDA label source](https://open.fda.gov/apis/drug/label/)
+
+The bundled urgency classifier uses the same MiniLM encoder. On the held-out Colab benchmark it identified 8 of 17 emergency cases. The endpoint exposes its estimate for research and shows a warning against using it to decide when to seek care. [Colab benchmark](https://colab.research.google.com/drive/1nWMq5BbcrT7BV8POCS76I71uUJjit7I8)
+
 ## Reproduce the benchmark
 
 ```sh

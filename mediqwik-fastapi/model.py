@@ -55,8 +55,8 @@ class PrototypeClassifier:
                 for row, indices in zip(scores, order)]
 
     @classmethod
-    def load(cls):
-        with np.load(ARTIFACTS / 'prototypes.npz', allow_pickle=False) as artifact:
+    def load(cls, filename='prototypes.npz'):
+        with np.load(ARTIFACTS / filename, allow_pickle=False) as artifact:
             if artifact['encoder_revision'].item() != ENCODER_REVISION:
                 raise ValueError('The classifier was trained with a different encoder revision')
             return cls(artifact['labels'], artifact['prototypes'])
