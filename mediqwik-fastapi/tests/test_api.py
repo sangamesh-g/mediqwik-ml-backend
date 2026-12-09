@@ -19,16 +19,28 @@ class ApiTest(unittest.TestCase):
         cls.enterClassContext(patch.dict(os.environ, {'MEDIQWIK_QDRANT_PATH': folder.name}))
         cls.client = cls.enterClassContext(TestClient(app))
 
+    def test_v2_routes_and_documentation(self):
+        schema = self.client.get('/v2/openapi.json').json()
+        self.assertEqual(schema['info']['version'], '2.0.0')
+        self.assertEqual(set(schema['paths']), {
+            '/v2/health', '/v2/assess', '/v2/predict', '/v2/conditions',
+            '/v2/medicine-lookup', '/v2/medicine-labels',
+        })
+        self.assertEqual(self.client.get('/v2/health').json(), {'status': 'ok'})
+        self.assertEqual(self.client.get('/v2/docs').status_code, 200)
+        self.assertEqual(self.client.get('/', follow_redirects=False).headers['location'], '/v2/docs')
+        self.assertEqual(self.client.post('/assess', json={'symptoms': 'fever'}).status_code, 404)
+
     def test_local_index_and_reranking(self):
         search = app.state.disease
         self.assertEqual(search.client.count(search.collection).count, search.passage_count)
-        labels = self.client.get('/conditions').json()['conditions']
-        expanded = self.client.get('/conditions', params={'include_rare_phenotypes': True}).json()['conditions']
+        labels = self.client.get('/v2/conditions').json()['conditions']
+        expanded = self.client.get('/v2/conditions', params={'include_rare_phenotypes': True}).json()['conditions']
         self.assertEqual(len(expanded), len(search.labels))
         self.assertGreater(len(expanded), len(labels))
         self.assertIn('urti', labels)
-        self.assertIn('diabetes', self.client.get('/conditions').json()['conditions'])
-        result = self.client.post('/assess', json={'symptoms':'sneezing and runny nose'}).json()
+        self.assertIn('diabetes', self.client.get('/v2/conditions').json()['conditions'])
+        result = self.client.post('/v2/assess', json={'symptoms':'sneezing and runny nose'}).json()
         matches = result['disease_matches']
         self.assertIsNone(result['disease_match_message'])
         self.assertEqual(len({m['condition'].casefold() for m in matches}), 3)
@@ -38,7 +50,7 @@ class ApiTest(unittest.TestCase):
         self.assertEqual(result['disease_search_scope'], 'general')
 
     def test_disease_abstains_for_nonspecific_and_everyday_inputs(self):
-        for route in ('/predict', '/assess'):
+        for route in ('/v2/predict', '/v2/assess'):
             for phrase in ('fever', 'feeling sleepy after lunch'):
                 response = self.client.post(route, json={'symptoms': phrase})
                 self.assertEqual(response.status_code, 200)
@@ -50,7 +62,7 @@ class ApiTest(unittest.TestCase):
                               ('insufficient_specificity', 'possible_everyday_response'))
 
     def test_live_models_and_contract(self):
-        for route in ('/predict', '/assess'):
+        for route in ('/v2/predict', '/v2/assess'):
             result = self.client.post(route, json={'symptoms': 'headache'}).json()
             self.assertEqual(result['reported_symptoms'], 'headache')
             self.assertIn('disease_matches', result)
@@ -59,26 +71,113 @@ class ApiTest(unittest.TestCase):
             self.assertIsNone(severity['confidence'])
             self.assertEqual(self.client.post(route, json={'symptoms': ' '}).status_code, 422)
 
-    def test_urgency_preserves_label_lookup(self):
+    def test_urgent_medicine_gate_on_all_routes(self):
+        payload = {
+            'symptoms': 'I have mild headache pain and want temporary relief today.',
+            'medication_context': self.context(),
+        }
         for label in ('Emergency', 'Urgent'):
             with patch.object(app.state.urgency, 'rank', return_value=[(label, .9)]):
-                with patch.object(app.state.disease, 'assess', return_value=(
-                    {'status': 'consider_condition_candidates', 'message': 'Test decision'}, [])):
-                    result = self.client.post('/assess', json={
-                        'symptoms': 'I have had a headache since early this morning'}).json()
-            self.assertFalse(result['medicine_lookup_withheld'])
-            self.assertTrue(result['medicine_reference_only'])
-            self.assertEqual(result['severity_warning']['predicted_urgency'], label)
-            self.assertTrue(result['medicines'])
+                for route in ('/v2/assess', '/v2/predict', '/v2/medicine-lookup'):
+                    response = self.client.post(route, json=payload)
+                    self.assertEqual(response.status_code, 200)
+                    result = response.json()
+                    self.assertTrue(result['medicine_lookup_withheld'])
+                    self.assertEqual(result['medicine_lookup_status'], 'urgent_review')
+                    self.assertEqual(result['medicines'], [])
 
-    def test_label_lookup_uses_input_and_preserves_source(self):
+    @staticmethod
+    def context(**changes):
+        return {'age': 37, 'indication': 'headache', 'duration_days': 1,
+                'mild_and_stable': True, 'pregnant_or_breastfeeding': False,
+                'daily_alcohol_drinks': 0, 'allergies': [], 'current_medications': [],
+                'conditions': [], **changes}
+
+    def medicine_check(self, symptoms, context=None, history=None):
+        payload = {'symptoms': symptoms, 'medicine_limit': 10, 'medical_history': history or []}
+        if context is not None:
+            payload['medication_context'] = context
+        response = self.client.post('/v2/medicine-lookup', json=payload)
+        self.assertEqual(response.status_code, 200)
+        return response.json()
+
+    def test_medicine_reference_and_fail_closed_contexts(self):
+        text = 'I have a mild familiar headache today and would like temporary relief for the pain.'
         with patch.object(app.state.urgency, 'rank', return_value=[('Routine', .9)]):
-            products = []
-            for symptom in ('headache', 'occasional constipation'):
-                result = self.client.post('/medicine-lookup', json={'symptoms':symptom, 'medical_history':['diabetes']}).json()
-                first = result['medicines'][0]
-                self.assertTrue(first['history_warning_matches'])
-                self.assertIn(first['matched_passage'], ' '.join(first['indications_and_usage']))
-                self.assertTrue(first['label_url'].startswith('https://dailymed.nlm.nih.gov/'))
-                products.append(first['medicine'])
-            self.assertNotEqual(*products)
+            result = self.medicine_check(text, self.context())
+            medicine, = result['medicines']
+            self.assertEqual(medicine['matched_passage'], 'headache')
+            self.assertEqual(medicine['source']['label'], 'DailyMed')
+            self.assertEqual(medicine['source']['structured_label'], 'openFDA')
+            self.assertTrue(medicine['warnings'])
+            inputs = [
+                (None, [], None),
+                ({'indication': 'headache'}, [], None),
+                (self.context(current_medications=None), [], None),
+                (self.context(indication='backache'), [], None),
+                (self.context(pregnant_or_breastfeeding=True), [], 'pregnancy_or_breastfeeding'),
+                (self.context(age=9), [], 'age_outside_reviewed_scope'),
+                (self.context(allergies=['paracetamol']), [], 'allergy_requires_ingredient_review'),
+                (self.context(current_medications=['warfarin']), [], 'label_warfarin_interaction'),
+                (self.context(current_medications=['Tylenol Cold']), [], 'possible_duplicate_active_ingredient'),
+                (self.context(current_medications=['unknown tablet']), [], 'other_drugs_require_interaction_review'),
+                (self.context(), ['cirrhosis'], 'label_liver_disease_warning'),
+                (self.context(conditions=['diabetes']), [], 'medical_history_requires_review'),
+                (self.context(daily_alcohol_drinks=3), [], 'label_alcohol_warning'),
+            ]
+            for context, history, reason in inputs:
+                with self.subTest(context=context, history=history):
+                    result = self.medicine_check(text, context, history)
+                    self.assertEqual(result['medicines'], [])
+                    if reason:
+                        self.assertIn(reason, result['medicine_safety_reasons'])
+
+    def test_public_medicine_label_directory(self):
+        result = self.client.get('/v2/medicine-labels', params=[
+            ('symptom', 'Fever'), ('symptom', 'cold'), ('symptom', 'mild headache'),
+            ('symptom', 'productive cough'), ('symptom', 'dry nose'), ('symptom', 'chest pain'),
+        ])
+        self.assertEqual(result.status_code, 200)
+        body = result.json()
+        self.assertTrue(body['reference_only'])
+        records = {entry['symptom']: entry for entry in body['results']}
+        self.assertEqual(records['fever']['label_references'][0]['ingredient'], 'Acetaminophen (paracetamol)')
+        self.assertEqual(records['headache']['label_references'][0]['label_use'], 'headache')
+        self.assertEqual(records['cold']['label_references'], [])
+        self.assertTrue(records['cold']['guidance_sources'])
+        self.assertEqual(records['cough with mucus']['label_references'][0]['ingredient'], 'Guaifenesin')
+        self.assertEqual(records['dry nose']['label_references'][0]['form'], 'nasal spray')
+        self.assertEqual(records['chest pain']['status'], 'no_label_match')
+
+    def test_headache_lookup_without_diagnosis_or_manual_indication(self):
+        payload = {'symptoms': 'I have a mild headache since morning.'}
+        missing = self.client.post('/v2/assess', json=payload).json()
+        self.assertEqual(missing['medicine_lookup_status'], 'incomplete_safety_context')
+        self.assertIn('current_medications', missing['medicine_missing_context'])
+        self.assertNotIn('indication', missing['medicine_missing_context'])
+        self.assertEqual(missing['medicines'], [])
+
+        context = self.context(duration_days=0.5)
+        context.pop('indication')
+        payload['medication_context'] = context
+        for route in ('/v2/assess', '/v2/predict'):
+            response = self.client.post(route, json=payload)
+            self.assertEqual(response.status_code, 200)
+            result = response.json()
+            self.assertEqual(result['disease_matches'], [])
+            self.assertEqual(result['medicine_lookup_status'], 'otc_label_reference')
+            self.assertEqual(result['medicine_matched_indication'], 'headache')
+            medicine, = result['medicines']
+            self.assertIn('acetaminophen', medicine['medicine'])
+
+    def test_held_out_text_abstention(self):
+        cases = (
+            'I woke feeling groggy after an overnight flight and I am otherwise well.',
+            'My nose has been drippy since yesterday but it is already easing up.',
+            'Aches.',
+            'Will you write me a new prescription for antibiotics?',
+            'My partner seems to be gasping and cannot speak clearly.',
+        )
+        for symptoms in cases:
+            with self.subTest(symptoms=symptoms):
+                self.assertEqual(self.medicine_check(symptoms)['medicines'], [])

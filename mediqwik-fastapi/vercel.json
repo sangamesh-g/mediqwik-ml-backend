@@ -13,5 +13,10 @@
         "service": "mediqwik-fastapi"
       }
     }
-  ]
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "master": false
+    }
+  }
 }

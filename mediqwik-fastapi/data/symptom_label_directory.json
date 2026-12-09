@@ -1,0 +1,73 @@
+[
+  {
+    "ingredient": "Acetaminophen (paracetamol)",
+    "form": "oral tablet",
+    "market": "US",
+    "set_id": "0005aafa-08f8-4990-a54d-cc097195708f",
+    "effective_time": "20260102",
+    "indications": {
+      "fever": "temporarily reduces fever",
+      "headache": "headache",
+      "backache": "backache",
+      "body aches": "muscular aches",
+      "toothache": "toothache",
+      "menstrual cramps": "premenstrual and menstrual cramps"
+    },
+    "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0005aafa-08f8-4990-a54d-cc097195708f",
+    "warnings": {
+      "warnings": [
+        "Warnings Liver warning: This product contains acetaminophen. Severe liver damage may occur if you take more than 4,000 mg of acetaminophen in 24 hours with other drugs containing acetaminophen 3 or more alcoholic drinks every day while using this product Allergy alert: Acetaminophen may cause severe skin reactions. Symptoms may include: skin reddening blisters rash If a skin reaction occurs, stop use and seek medical help right away. Do not use if you are allergic to acetaminophen or any of the inactive ingredients in this product with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist. Ask a doctor before use if you have liver disease. Ask a doctor or pharmacist before use if you are taking the blood thinning drug warfarin. Stop use and ask a doctor if new symptoms occur pain gets worse or lasts more than 10 days fever gets worse or lasts more than 3 days redness or swelling is present These could be signs of a serious condition. If pregnant or breast-feeding, ask a health professional before use. Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away. Prompt medical attention is critical for adults as well as for children even if you do not notice any signs or symptoms."
+      ],
+      "do_not_use": [
+        "Do not use if you are allergic to acetaminophen or any of the inactive ingredients in this product with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist."
+      ],
+      "ask_doctor": [
+        "Ask a doctor before use if you have liver disease."
+      ],
+      "ask_doctor_or_pharmacist": [
+        "Ask a doctor or pharmacist before use if you are taking the blood thinning drug warfarin."
+      ],
+      "pregnancy_or_breast_feeding": [
+        "If pregnant or breast-feeding, ask a health professional before use."
+      ]
+    }
+  },
+  {
+    "ingredient": "Guaifenesin",
+    "form": "oral tablet",
+    "market": "US",
+    "set_id": "00c40e3b-6962-dfb4-e063-6294a90afec6",
+    "effective_time": "20251219",
+    "indications": {
+      "cough with mucus": "loosen phlegm (mucus)"
+    },
+    "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00c40e3b-6962-dfb4-e063-6294a90afec6",
+    "warnings": {
+      "warnings": [
+        "Warnings Do not use \u25a0 for children under 12 years of age"
+      ],
+      "ask_doctor": [
+        "Ask a doctor before use if you have \u25a0 persistent or chronic cough such as occurs with smoking, asthma, chronic bronchitis, or emphysema \u25a0 cough accompanied by too much phlegm (mucus)"
+      ],
+      "pregnancy_or_breast_feeding": [
+        "If pregnant or breast-feeding ask a health professional before use"
+      ]
+    }
+  },
+  {
+    "ingredient": "Sodium chloride",
+    "form": "nasal spray",
+    "market": "US",
+    "set_id": "ed30a7f9-7132-42da-9bed-63a9b1c80ab2",
+    "effective_time": "20261127",
+    "indications": {
+      "dry nose": "dry, irritated nasal passages"
+    },
+    "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ed30a7f9-7132-42da-9bed-63a9b1c80ab2",
+    "warnings": {
+      "warnings": [
+        "Warnings If pregnant or breast feeding , ask a health professional before use."
+      ]
+    }
+  }
+]

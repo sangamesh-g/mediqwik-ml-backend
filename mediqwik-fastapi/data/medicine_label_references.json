@@ -1,0 +1,48 @@
+{
+  "labels": [
+    {
+      "set_id": "0005aafa-08f8-4990-a54d-cc097195708f",
+      "effective_time": "20260102",
+      "indications_and_usage": [
+        "Uses temporarily relieves minor aches and pains due to: headache the common cold backache minor pain of arthritis toothache muscular aches premenstrual and menstrual cramps temporarily reduces fever"
+      ],
+      "do_not_use": [
+        "Do not use if you are allergic to acetaminophen or any of the inactive ingredients in this product with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist."
+      ],
+      "ask_doctor": [
+        "Ask a doctor before use if you have liver disease."
+      ],
+      "ask_doctor_or_pharmacist": [
+        "Ask a doctor or pharmacist before use if you are taking the blood thinning drug warfarin."
+      ],
+      "warnings": [
+        "Warnings Liver warning: This product contains acetaminophen. Severe liver damage may occur if you take more than 4,000 mg of acetaminophen in 24 hours with other drugs containing acetaminophen 3 or more alcoholic drinks every day while using this product Allergy alert: Acetaminophen may cause severe skin reactions. Symptoms may include: skin reddening blisters rash If a skin reaction occurs, stop use and seek medical help right away. Do not use if you are allergic to acetaminophen or any of the inactive ingredients in this product with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist. Ask a doctor before use if you have liver disease. Ask a doctor or pharmacist before use if you are taking the blood thinning drug warfarin. Stop use and ask a doctor if new symptoms occur pain gets worse or lasts more than 10 days fever gets worse or lasts more than 3 days redness or swelling is present These could be signs of a serious condition. If pregnant or breast-feeding, ask a health professional before use. Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away. Prompt medical attention is critical for adults as well as for children even if you do not notice any signs or symptoms."
+      ],
+      "pregnancy_or_breast_feeding": [
+        "If pregnant or breast-feeding, ask a health professional before use."
+      ],
+      "ingredient": "acetaminophen",
+      "product": "Pain Reliever Extra Strength (acetaminophen)",
+      "reviewed_indications": {
+        "headache": "headache",
+        "backache": "backache",
+        "minor_muscle_aches": "muscular aches",
+        "menstrual_cramps": "premenstrual and menstrual cramps"
+      },
+      "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0005aafa-08f8-4990-a54d-cc097195708f",
+      "dailymed_xml": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/0005aafa-08f8-4990-a54d-cc097195708f.xml"
+    }
+  ],
+  "self_care_sources": [
+    {
+      "title": "CDC guidance for managing common cold symptoms",
+      "url": "https://www.cdc.gov/common-cold/treatment/",
+      "scope": "common cold"
+    },
+    {
+      "title": "MedlinePlus common cold information",
+      "url": "https://medlineplus.gov/commoncold.html",
+      "scope": "common cold"
+    }
+  ]
+}
