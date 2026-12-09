@@ -7,6 +7,7 @@ from unittest.mock import patch
 
 from fastapi.testclient import TestClient
 from main import app
+from shared.paths import QDRANT
 
 
 class ApiTest(unittest.TestCase):
@@ -14,7 +15,7 @@ class ApiTest(unittest.TestCase):
     def setUpClass(cls):
         folder = TemporaryDirectory()
         cls.addClassCleanup(folder.cleanup)
-        snapshot = Path(os.environ.get('MEDIQWIK_QDRANT_PATH', Path(__file__).resolve().parents[1] / 'qdrant'))
+        snapshot = Path(os.environ.get('MEDIQWIK_QDRANT_PATH', QDRANT))
         copytree(snapshot, folder.name, dirs_exist_ok=True, ignore=ignore_patterns('.lock'))
         cls.enterClassContext(patch.dict(os.environ, {'MEDIQWIK_QDRANT_PATH': folder.name}))
         cls.client = cls.enterClassContext(TestClient(app))

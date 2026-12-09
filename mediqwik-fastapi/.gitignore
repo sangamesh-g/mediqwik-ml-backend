@@ -4,10 +4,11 @@ __pycache__/
 
 .vercel
 
-.qdrant/
+/data/local-qdrant/
+/data/research/
 
-qdrant/.lock
-qdrant/**/*.sqlite-wal
-qdrant/**/*.sqlite-shm
-artifacts/biomed_*/model.onnx
+/data/qdrant/.lock
+/data/qdrant/**/*.sqlite-wal
+/data/qdrant/**/*.sqlite-shm
+/data/artifacts/biomed_*/model.onnx
 .env*

@@ -3,8 +3,8 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from v3_research.cases import save_partitions
-from v3_research.schema import Case, Diagnosis
+from v3.research.cases import save_partitions
+from v3.research.schema import Case, Diagnosis
 
 
 def case(source_id, group, split, label):

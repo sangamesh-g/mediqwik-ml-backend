@@ -117,5 +117,6 @@ def run_text_benchmark(train_path, test_path):
 
 
 if __name__ == '__main__':
-    _, report = run_text_benchmark('gretel_train.jsonl', 'gretel_test.jsonl')
+    data = Path(__file__).resolve().parent / 'mediqwik-fastapi' / 'data'
+    _, report = run_text_benchmark(data / 'gretel_train.jsonl', data / 'gretel_test.jsonl')
     print(json.dumps(report, indent=2))
