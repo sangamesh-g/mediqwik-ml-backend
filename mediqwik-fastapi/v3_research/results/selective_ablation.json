@@ -1,0 +1,86 @@
+{
+  "n_test": 137,
+  "n_validation": 263,
+  "brier_correct_top1": 0.19519606232643127,
+  "validation_operating_point": {
+    "threshold": 0.7000658512115479,
+    "coverage": 0.8787878787878788,
+    "count": 116,
+    "selective_error": 0.25
+  },
+  "test_operating_point": {
+    "threshold": 0.7000658512115479,
+    "coverage": 0.8978102189781022,
+    "count": 123,
+    "selective_error": 0.22764227642276424
+  },
+  "test_risk_coverage": [
+    {
+      "threshold": 0.0,
+      "coverage": 1.0,
+      "count": 137,
+      "selective_error": 0.27007299270072993
+    },
+    {
+      "threshold": 0.1,
+      "coverage": 1.0,
+      "count": 137,
+      "selective_error": 0.27007299270072993
+    },
+    {
+      "threshold": 0.2,
+      "coverage": 1.0,
+      "count": 137,
+      "selective_error": 0.27007299270072993
+    },
+    {
+      "threshold": 0.30000000000000004,
+      "coverage": 1.0,
+      "count": 137,
+      "selective_error": 0.27007299270072993
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 1.0,
+      "count": 137,
+      "selective_error": 0.27007299270072993
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 1.0,
+      "count": 137,
+      "selective_error": 0.27007299270072993
+    },
+    {
+      "threshold": 0.6000000000000001,
+      "coverage": 1.0,
+      "count": 137,
+      "selective_error": 0.27007299270072993
+    },
+    {
+      "threshold": 0.7000000000000001,
+      "coverage": 0.8978102189781022,
+      "count": 123,
+      "selective_error": 0.22764227642276424
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.0,
+      "count": 0,
+      "selective_error": null
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.0,
+      "count": 0,
+      "selective_error": null
+    },
+    {
+      "threshold": 1.0,
+      "coverage": 0.0,
+      "count": 0,
+      "selective_error": null
+    }
+  ],
+  "scope": "This estimates exact top-1 correctness for labelled benchmark cases. No clinical probability or false-reassurance claim."
+}

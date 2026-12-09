@@ -1,0 +1,1290 @@
+{
+  "rows_before": 27065,
+  "rows_after": 24030,
+  "source_split_counts_before": [
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "count": 24000
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "train",
+      "count": 853
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "count": 2000
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "test",
+      "count": 212
+    }
+  ],
+  "conflicting_groups_removed": 0,
+  "cross_split_duplicate_groups": 180,
+  "per_source_split_label": [
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "test",
+      "label": "allergy",
+      "rows": 10
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "test",
+      "label": "arthritis",
+      "rows": 10
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "test",
+      "label": "bronchial asthma",
+      "rows": 10
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "test",
+      "label": "cervical spondylosis",
+      "rows": 10
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "test",
+      "label": "chicken pox",
+      "rows": 10
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "test",
+      "label": "common cold",
+      "rows": 10
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "test",
+      "label": "dengue",
+      "rows": 10
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "test",
+      "label": "diabetes",
+      "rows": 10
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "test",
+      "label": "drug reaction",
+      "rows": 8
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "test",
+      "label": "fungal infection",
+      "rows": 9
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "test",
+      "label": "gastroesophageal reflux disease",
+      "rows": 10
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "test",
+      "label": "hypertension",
+      "rows": 10
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "test",
+      "label": "impetigo",
+      "rows": 10
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "test",
+      "label": "jaundice",
+      "rows": 6
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "test",
+      "label": "malaria",
+      "rows": 10
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "test",
+      "label": "migraine",
+      "rows": 10
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "test",
+      "label": "peptic ulcer disease",
+      "rows": 10
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "test",
+      "label": "pneumonia",
+      "rows": 10
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "test",
+      "label": "psoriasis",
+      "rows": 10
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "test",
+      "label": "typhoid",
+      "rows": 9
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "test",
+      "label": "urinary tract infection",
+      "rows": 9
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "test",
+      "label": "varicose veins",
+      "rows": 10
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "train",
+      "label": "allergy",
+      "rows": 36
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "train",
+      "label": "arthritis",
+      "rows": 36
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "train",
+      "label": "bronchial asthma",
+      "rows": 34
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "train",
+      "label": "cervical spondylosis",
+      "rows": 34
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "train",
+      "label": "chicken pox",
+      "rows": 38
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "train",
+      "label": "common cold",
+      "rows": 37
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "train",
+      "label": "dengue",
+      "rows": 37
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "train",
+      "label": "diabetes",
+      "rows": 35
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "train",
+      "label": "drug reaction",
+      "rows": 36
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "train",
+      "label": "fungal infection",
+      "rows": 37
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "train",
+      "label": "gastroesophageal reflux disease",
+      "rows": 36
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "train",
+      "label": "hypertension",
+      "rows": 36
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "train",
+      "label": "impetigo",
+      "rows": 35
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "train",
+      "label": "jaundice",
+      "rows": 29
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "train",
+      "label": "malaria",
+      "rows": 36
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "train",
+      "label": "migraine",
+      "rows": 29
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "train",
+      "label": "peptic ulcer disease",
+      "rows": 31
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "train",
+      "label": "pneumonia",
+      "rows": 34
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "train",
+      "label": "psoriasis",
+      "rows": 33
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "train",
+      "label": "typhoid",
+      "rows": 34
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "train",
+      "label": "urinary tract infection",
+      "rows": 34
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "train",
+      "label": "varicose veins",
+      "rows": 39
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "validation",
+      "label": "allergy",
+      "rows": 4
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "validation",
+      "label": "arthritis",
+      "rows": 4
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "validation",
+      "label": "bronchial asthma",
+      "rows": 5
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "validation",
+      "label": "cervical spondylosis",
+      "rows": 5
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "validation",
+      "label": "chicken pox",
+      "rows": 2
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "validation",
+      "label": "common cold",
+      "rows": 2
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "validation",
+      "label": "dengue",
+      "rows": 3
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "validation",
+      "label": "diabetes",
+      "rows": 5
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "validation",
+      "label": "drug reaction",
+      "rows": 4
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "validation",
+      "label": "fungal infection",
+      "rows": 2
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "validation",
+      "label": "gastroesophageal reflux disease",
+      "rows": 3
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "validation",
+      "label": "hypertension",
+      "rows": 4
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "validation",
+      "label": "impetigo",
+      "rows": 5
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "validation",
+      "label": "jaundice",
+      "rows": 2
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "validation",
+      "label": "malaria",
+      "rows": 4
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "validation",
+      "label": "migraine",
+      "rows": 3
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "validation",
+      "label": "peptic ulcer disease",
+      "rows": 6
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "validation",
+      "label": "pneumonia",
+      "rows": 3
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "validation",
+      "label": "psoriasis",
+      "rows": 7
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "validation",
+      "label": "typhoid",
+      "rows": 4
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "validation",
+      "label": "urinary tract infection",
+      "rows": 5
+    },
+    {
+      "source": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "split": "validation",
+      "label": "varicose veins",
+      "rows": 1
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Acute COPD exacerbation / infection",
+      "rows": 13
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Acute dystonic reactions",
+      "rows": 38
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Acute laryngitis",
+      "rows": 44
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Acute otitis media",
+      "rows": 55
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Acute pulmonary edema",
+      "rows": 30
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Acute rhinosinusitis",
+      "rows": 33
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Allergic sinusitis",
+      "rows": 6
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Anaphylaxis",
+      "rows": 55
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Anemia",
+      "rows": 107
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Atrial fibrillation",
+      "rows": 37
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Boerhaave",
+      "rows": 32
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Bronchiectasis",
+      "rows": 18
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Bronchitis",
+      "rows": 56
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Bronchospasm / acute asthma exacerbation",
+      "rows": 8
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Chagas",
+      "rows": 16
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Chronic rhinosinusitis",
+      "rows": 40
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Cluster headache",
+      "rows": 51
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Croup",
+      "rows": 8
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Ebola",
+      "rows": 4
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Epiglottitis",
+      "rows": 37
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "GERD",
+      "rows": 54
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Guillain-Barr\u00e9 syndrome",
+      "rows": 15
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "HIV (initial infection)",
+      "rows": 53
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Influenza",
+      "rows": 36
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Inguinal hernia",
+      "rows": 36
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Larygospasm",
+      "rows": 1
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Localized edema",
+      "rows": 50
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Myasthenia gravis",
+      "rows": 13
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Myocarditis",
+      "rows": 30
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "PSVT",
+      "rows": 23
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Pancreatic neoplasm",
+      "rows": 27
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Panic attack",
+      "rows": 62
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Pericarditis",
+      "rows": 48
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Pneumonia",
+      "rows": 54
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Possible NSTEMI / STEMI",
+      "rows": 44
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Pulmonary embolism",
+      "rows": 68
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Pulmonary neoplasm",
+      "rows": 23
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "SLE",
+      "rows": 27
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Sarcoidosis",
+      "rows": 40
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Scombroid food poisoning",
+      "rows": 38
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Spontaneous pneumothorax",
+      "rows": 20
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Spontaneous rib fracture",
+      "rows": 21
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Stable angina",
+      "rows": 44
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Tuberculosis",
+      "rows": 15
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "URTI",
+      "rows": 109
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Unstable angina",
+      "rows": 35
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "test",
+      "label": "Viral pharyngitis",
+      "rows": 135
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Acute COPD exacerbation / infection",
+      "rows": 255
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Acute dystonic reactions",
+      "rows": 417
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Acute laryngitis",
+      "rows": 487
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Acute otitis media",
+      "rows": 521
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Acute pulmonary edema",
+      "rows": 394
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Acute rhinosinusitis",
+      "rows": 300
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Allergic sinusitis",
+      "rows": 177
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Anaphylaxis",
+      "rows": 531
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Anemia",
+      "rows": 1001
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Atrial fibrillation",
+      "rows": 372
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Boerhaave",
+      "rows": 257
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Bronchiectasis",
+      "rows": 300
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Bronchiolitis",
+      "rows": 5
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Bronchitis",
+      "rows": 534
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Bronchospasm / acute asthma exacerbation",
+      "rows": 253
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Chagas",
+      "rows": 207
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Chronic rhinosinusitis",
+      "rows": 425
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Cluster headache",
+      "rows": 435
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Croup",
+      "rows": 61
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Ebola",
+      "rows": 13
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Epiglottitis",
+      "rows": 331
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "GERD",
+      "rows": 543
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Guillain-Barr\u00e9 syndrome",
+      "rows": 244
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "HIV (initial infection)",
+      "rows": 558
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Influenza",
+      "rows": 523
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Inguinal hernia",
+      "rows": 394
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Larygospasm",
+      "rows": 42
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Localized edema",
+      "rows": 605
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Myasthenia gravis",
+      "rows": 234
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Myocarditis",
+      "rows": 209
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "PSVT",
+      "rows": 347
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Pancreatic neoplasm",
+      "rows": 362
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Panic attack",
+      "rows": 494
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Pericarditis",
+      "rows": 440
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Pneumonia",
+      "rows": 530
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Possible NSTEMI / STEMI",
+      "rows": 405
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Pulmonary embolism",
+      "rows": 521
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Pulmonary neoplasm",
+      "rows": 284
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "SLE",
+      "rows": 232
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Sarcoidosis",
+      "rows": 408
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Scombroid food poisoning",
+      "rows": 362
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Spontaneous pneumothorax",
+      "rows": 220
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Spontaneous rib fracture",
+      "rows": 127
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Stable angina",
+      "rows": 365
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Tuberculosis",
+      "rows": 273
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "URTI",
+      "rows": 1306
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Unstable angina",
+      "rows": 467
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Viral pharyngitis",
+      "rows": 1181
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "train",
+      "label": "Whooping cough",
+      "rows": 40
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Acute COPD exacerbation / infection",
+      "rows": 25
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Acute dystonic reactions",
+      "rows": 34
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Acute laryngitis",
+      "rows": 66
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Acute otitis media",
+      "rows": 60
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Acute pulmonary edema",
+      "rows": 31
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Acute rhinosinusitis",
+      "rows": 35
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Allergic sinusitis",
+      "rows": 14
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Anaphylaxis",
+      "rows": 76
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Anemia",
+      "rows": 113
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Atrial fibrillation",
+      "rows": 49
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Boerhaave",
+      "rows": 18
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Bronchiectasis",
+      "rows": 29
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Bronchitis",
+      "rows": 46
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Bronchospasm / acute asthma exacerbation",
+      "rows": 24
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Chagas",
+      "rows": 20
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Chronic rhinosinusitis",
+      "rows": 53
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Cluster headache",
+      "rows": 35
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Croup",
+      "rows": 10
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Ebola",
+      "rows": 2
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Epiglottitis",
+      "rows": 44
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "GERD",
+      "rows": 47
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Guillain-Barr\u00e9 syndrome",
+      "rows": 28
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "HIV (initial infection)",
+      "rows": 65
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Influenza",
+      "rows": 67
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Inguinal hernia",
+      "rows": 35
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Larygospasm",
+      "rows": 4
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Localized edema",
+      "rows": 70
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Myasthenia gravis",
+      "rows": 31
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Myocarditis",
+      "rows": 24
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "PSVT",
+      "rows": 42
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Pancreatic neoplasm",
+      "rows": 42
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Panic attack",
+      "rows": 56
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Pericarditis",
+      "rows": 62
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Pneumonia",
+      "rows": 60
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Possible NSTEMI / STEMI",
+      "rows": 48
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Pulmonary embolism",
+      "rows": 79
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Pulmonary neoplasm",
+      "rows": 40
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "SLE",
+      "rows": 34
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Sarcoidosis",
+      "rows": 50
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Scombroid food poisoning",
+      "rows": 37
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Spontaneous pneumothorax",
+      "rows": 21
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Spontaneous rib fracture",
+      "rows": 17
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Stable angina",
+      "rows": 45
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Tuberculosis",
+      "rows": 26
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "URTI",
+      "rows": 147
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Unstable angina",
+      "rows": 61
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Viral pharyngitis",
+      "rows": 141
+    },
+    {
+      "source": "https://mila-iqia.github.io/ddxplus/",
+      "split": "validation",
+      "label": "Whooping cough",
+      "rows": 6
+    }
+  ]
+}

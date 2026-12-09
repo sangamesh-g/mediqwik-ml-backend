@@ -10,3 +10,4 @@ qdrant/.lock
 qdrant/**/*.sqlite-wal
 qdrant/**/*.sqlite-shm
 artifacts/biomed_*/model.onnx
+.env*

@@ -40,6 +40,41 @@ FAMILIES = {
     ],
 }
 
+# Synthesized examples based on public source descriptions. The decision label
+# means "retrieve candidates", and encodes neither a diagnosis nor an urgency level.
+SOURCED_FAMILIES = {
+    'fever rash and head pain': (
+        'https://www.cdc.gov/dengue/signs-symptoms/',
+        ['several days of fever with a new rash, sore muscles and deep pain around my eyes',
+         'my temperature has stayed high since the weekend and now I have a rash and a bad headache',
+         'a fever began before a blotchy rash, with aching limbs and nausea']),
+    'fever with painful joints': (
+        'https://www.who.int/news-room/fact-sheets/detail/chikungunya',
+        ['my wrists and ankles are suddenly very painful and swollen and I have a fever',
+         'a high temperature started abruptly with painful stiff joints and a spreading rash',
+         'my joints hurt enough to make walking difficult, and I have a new fever and skin spots']),
+    'fever respiratory rash': (
+        'https://www.cdc.gov/measles/signs-symptoms/index.html',
+        ['several days of fever, cough and irritated eyes followed by a spreading rash',
+         'I have persistent fever and watery red eyes, and a rash has spread from my face',
+         'a blotchy rash followed a period of fever and cough, and my eyes are red']),
+    'fever with urinary pain': (
+        'https://medlineplus.gov/kidneyinfections.html',
+        ['after painful urination I developed fever, shaking chills and pain in my side',
+         'my back hurts on one side and I have a fever and feel sick when passing urine',
+         'several trips to urinate with burning, followed by a fever and sharp flank pain']),
+    'fever and worsening cough': (
+        'https://medlineplus.gov/pneumonia.html',
+        ['a worsening cough with fever, chills and pain when taking a deep breath',
+         'after several days of fever I am coughing up mucus and walking makes me breathless',
+         'fever and shaking chills with a new wet cough and discomfort while breathing']),
+    'fever and focal abdominal pain': (
+        'https://medlineplus.gov/appendicitis.html',
+        ['belly pain became more intense on the lower right side, with nausea and a fever',
+         'a stomach ache moved toward the right lower abdomen and I feel feverish',
+         'persistent right lower belly pain with vomiting and a rising temperature']),
+}
+
 FRAMES = [
     '{}', 'My main concern is {}', 'I want to ask about {}',
     'Can you help me understand {}?', 'The issue I noticed is {}',
@@ -58,6 +93,12 @@ def examples():
             for phrase, frame, ending in product(phrases, FRAMES, ENDINGS):
                 yield {'text': frame.format(phrase).rstrip('?.') + ending,
                        'label': label, 'group': group}
+
+    for group, (source, phrases) in SOURCED_FAMILIES.items():
+        for phrase, frame, ending in product(phrases, FRAMES, ENDINGS):
+            yield {'text': frame.format(phrase).rstrip('?.') + ending,
+                   'label': 'consider_condition_candidates', 'group': group,
+                   'synthetic': True, 'source': source}
 
 
 if __name__ == '__main__':

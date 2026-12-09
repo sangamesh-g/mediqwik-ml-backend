@@ -55,6 +55,78 @@
     }
   },
   {
+    "ingredient": "Simethicone",
+    "form": "oral capsule",
+    "market": "US",
+    "set_id": "2c7bac92-4596-40aa-a2f2-4ebe380f1f2f",
+    "effective_time": "20261116",
+    "indications": {
+      "gas and bloating": "pressure, bloating, and fullness"
+    },
+    "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c7bac92-4596-40aa-a2f2-4ebe380f1f2f",
+    "warnings": {
+      "warnings": [
+        "Warnings If pregnant or breast-feeding, ask a health Professional before use ."
+      ]
+    }
+  },
+  {
+    "ingredient": "Famotidine",
+    "form": "oral tablet",
+    "market": "US",
+    "set_id": "54f4086f-e443-4e7e-8c7e-94e152e1c256",
+    "effective_time": "20260206",
+    "indications": {
+      "heartburn": "relieves heartburn associated with acid indigestion and sour stomach"
+    },
+    "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=54f4086f-e443-4e7e-8c7e-94e152e1c256",
+    "warnings": {
+      "warnings": [
+        "Warnings Allergy alert Do not use if you are allergic to famotidine or other acid reducers Do not use if you have trouble or pain swallowing food, vomiting with blood, or bloody or black stools. These may be signs of a serious condition. See your doctor. with other acid reducers Ask a doctor before use if you have had heartburn over 3 months. This may be a sign of a more serious condition. heartburn with lightheadedness, sweating, or dizziness chest pain or shoulder pain with shortness of breath; sweating; pain spreading to arms, neck or shoulders; or lightheadedness frequent chest pain frequent wheezing, particularly with heartburn unexplained weight loss nausea or vomiting stomach pain kidney disease Ask a doctor or pharmacist before use if you are taking a prescription drug. Acid reducers may interact with certain prescription drugs. Stop use and ask a doctor if your heartburn continues or worsens you need to take this product for more than 14 days If pregnant or breast-feeding, ask a health professional before use. Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away. (1-800-222-1222)"
+      ],
+      "do_not_use": [
+        "Do not use if you have trouble or pain swallowing food, vomiting with blood, or bloody or black stools. These may be signs of a serious condition. See your doctor. with other acid reducers"
+      ],
+      "ask_doctor": [
+        "Ask a doctor before use if you have had heartburn over 3 months. This may be a sign of a more serious condition. heartburn with lightheadedness, sweating, or dizziness chest pain or shoulder pain with shortness of breath; sweating; pain spreading to arms, neck or shoulders; or lightheadedness frequent chest pain frequent wheezing, particularly with heartburn unexplained weight loss nausea or vomiting stomach pain kidney disease"
+      ],
+      "ask_doctor_or_pharmacist": [
+        "Ask a doctor or pharmacist before use if you are taking a prescription drug. Acid reducers may interact with certain prescription drugs."
+      ],
+      "pregnancy_or_breast_feeding": [
+        "If pregnant or breast-feeding, ask a health professional before use."
+      ]
+    }
+  },
+  {
+    "ingredient": "Polyethylene glycol 3350",
+    "form": "oral powder",
+    "market": "US",
+    "set_id": "1771d3bf-954d-49ea-b260-3d356e5dcfa5",
+    "effective_time": "20261124",
+    "indications": {
+      "occasional constipation": "relieves occasional constipation"
+    },
+    "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1771d3bf-954d-49ea-b260-3d356e5dcfa5",
+    "warnings": {
+      "warnings": [
+        "Warnings Allergy alert Do not use if you are allergic to polyethylene glycol Do not use if you have kidney disease, except under the advice and supervision of a doctor Ask a doctor before use if you have \u2022 nausea, vomiting or abdominal pain \u2022 a sudden change in bowel habits that lasts over 2 weeks \u2022 irritable bowel syndrome Ask a doctor of pharmacist before use if you are taking a prescription drug When using this product you may have loose, watery, more frequent stools Stop use and ask a doctor if \u2022 you have rectal bleeding or you nausea, bloating or cramping or abdominal pain gets worse. These may be signs of a serious condition. \u2022 you get diarrhea \u2022 you need to use a laxative for longer than 1 week If pregnant or breast-feeding, ask a health professional before use. Keep out of the reach of children. In case of overdose, get medical help or contact a Poison Control Center right away."
+      ],
+      "do_not_use": [
+        "Do not use if you have kidney disease, except under the advice and supervision of a doctor"
+      ],
+      "ask_doctor": [
+        "Ask a doctor before use if you have \u2022 nausea, vomiting or abdominal pain \u2022 a sudden change in bowel habits that lasts over 2 weeks \u2022 irritable bowel syndrome"
+      ],
+      "ask_doctor_or_pharmacist": [
+        "Ask a doctor of pharmacist before use if you are taking a prescription drug"
+      ],
+      "pregnancy_or_breast_feeding": [
+        "If pregnant or breast-feeding, ask a health professional before use."
+      ]
+    }
+  },
+  {
     "ingredient": "Sodium chloride",
     "form": "nasal spray",
     "market": "US",

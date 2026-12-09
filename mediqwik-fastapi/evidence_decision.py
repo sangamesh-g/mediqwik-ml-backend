@@ -16,7 +16,7 @@ MESSAGES = {
 
 
 class EvidenceDecision:
-    def __init__(self, client):
+    def __init__(self, client, *, index_examples=True):
         self.client = client
         raw = (ROOT / 'data/decision_examples.jsonl').read_bytes()
         digest = hashlib.sha256(raw).hexdigest()
@@ -27,6 +27,8 @@ class EvidenceDecision:
             self.labels = model['labels']
             self.weights = model['weights']
             self.bias = model['bias']
+        if not index_examples:
+            return
         with np.load(ARTIFACTS / 'decision_vectors.npz', allow_pickle=False) as archive:
             if archive['dataset_sha'].item() != digest:
                 raise ValueError('Evidence vectors are out of date. Run python train_decision.py.')

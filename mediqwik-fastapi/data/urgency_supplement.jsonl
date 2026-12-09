@@ -1,0 +1,142 @@
+{"text": "fever", "label": "Insufficient context", "group": "temperature", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "fever.", "label": "Insufficient context", "group": "temperature", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "I am experiencing fever.", "label": "Insufficient context", "group": "temperature", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "Can you help with fever?", "label": "Insufficient context", "group": "temperature", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "a high temperature", "label": "Insufficient context", "group": "temperature", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "a high temperature.", "label": "Insufficient context", "group": "temperature", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "I am experiencing a high temperature.", "label": "Insufficient context", "group": "temperature", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "Can you help with a high temperature?", "label": "Insufficient context", "group": "temperature", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "feeling feverish", "label": "Insufficient context", "group": "temperature", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "feeling feverish.", "label": "Insufficient context", "group": "temperature", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "I am experiencing feeling feverish.", "label": "Insufficient context", "group": "temperature", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "Can you help with feeling feverish?", "label": "Insufficient context", "group": "temperature", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "fever and cold symptoms", "label": "Insufficient context", "group": "temperature", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "fever and cold symptoms.", "label": "Insufficient context", "group": "temperature", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "I am experiencing fever and cold symptoms.", "label": "Insufficient context", "group": "temperature", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "Can you help with fever and cold symptoms?", "label": "Insufficient context", "group": "temperature", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "headache", "label": "Insufficient context", "group": "head pain", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "headache.", "label": "Insufficient context", "group": "head pain", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "I am experiencing headache.", "label": "Insufficient context", "group": "head pain", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "Can you help with headache?", "label": "Insufficient context", "group": "head pain", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "my head hurts", "label": "Insufficient context", "group": "head pain", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "my head hurts.", "label": "Insufficient context", "group": "head pain", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "I am experiencing my head hurts.", "label": "Insufficient context", "group": "head pain", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "Can you help with my head hurts?", "label": "Insufficient context", "group": "head pain", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "pain in my head", "label": "Insufficient context", "group": "head pain", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "pain in my head.", "label": "Insufficient context", "group": "head pain", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "I am experiencing pain in my head.", "label": "Insufficient context", "group": "head pain", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "Can you help with pain in my head?", "label": "Insufficient context", "group": "head pain", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "fatigue", "label": "Insufficient context", "group": "low energy", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "fatigue.", "label": "Insufficient context", "group": "low energy", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "I am experiencing fatigue.", "label": "Insufficient context", "group": "low energy", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "Can you help with fatigue?", "label": "Insufficient context", "group": "low energy", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "low energy", "label": "Insufficient context", "group": "low energy", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "low energy.", "label": "Insufficient context", "group": "low energy", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "I am experiencing low energy.", "label": "Insufficient context", "group": "low energy", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "Can you help with low energy?", "label": "Insufficient context", "group": "low energy", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "I feel tired", "label": "Insufficient context", "group": "low energy", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "I feel tired.", "label": "Insufficient context", "group": "low energy", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "I am experiencing I feel tired.", "label": "Insufficient context", "group": "low energy", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "Can you help with I feel tired?", "label": "Insufficient context", "group": "low energy", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "dizziness", "label": "Insufficient context", "group": "dizziness", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "dizziness.", "label": "Insufficient context", "group": "dizziness", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "I am experiencing dizziness.", "label": "Insufficient context", "group": "dizziness", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "Can you help with dizziness?", "label": "Insufficient context", "group": "dizziness", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "feeling dizzy", "label": "Insufficient context", "group": "dizziness", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "feeling dizzy.", "label": "Insufficient context", "group": "dizziness", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "I am experiencing feeling dizzy.", "label": "Insufficient context", "group": "dizziness", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "Can you help with feeling dizzy?", "label": "Insufficient context", "group": "dizziness", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "lightheadedness", "label": "Insufficient context", "group": "dizziness", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "lightheadedness.", "label": "Insufficient context", "group": "dizziness", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "I am experiencing lightheadedness.", "label": "Insufficient context", "group": "dizziness", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "Can you help with lightheadedness?", "label": "Insufficient context", "group": "dizziness", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "stomach pain", "label": "Insufficient context", "group": "belly", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "stomach pain.", "label": "Insufficient context", "group": "belly", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "I am experiencing stomach pain.", "label": "Insufficient context", "group": "belly", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "Can you help with stomach pain?", "label": "Insufficient context", "group": "belly", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "belly ache", "label": "Insufficient context", "group": "belly", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "belly ache.", "label": "Insufficient context", "group": "belly", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "I am experiencing belly ache.", "label": "Insufficient context", "group": "belly", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "Can you help with belly ache?", "label": "Insufficient context", "group": "belly", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "abdominal discomfort", "label": "Insufficient context", "group": "belly", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "abdominal discomfort.", "label": "Insufficient context", "group": "belly", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "I am experiencing abdominal discomfort.", "label": "Insufficient context", "group": "belly", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "Can you help with abdominal discomfort?", "label": "Insufficient context", "group": "belly", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "a skin rash", "label": "Insufficient context", "group": "skin", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "a skin rash.", "label": "Insufficient context", "group": "skin", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "I am experiencing a skin rash.", "label": "Insufficient context", "group": "skin", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "Can you help with a skin rash?", "label": "Insufficient context", "group": "skin", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "itching", "label": "Insufficient context", "group": "skin", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "itching.", "label": "Insufficient context", "group": "skin", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "I am experiencing itching.", "label": "Insufficient context", "group": "skin", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "Can you help with itching?", "label": "Insufficient context", "group": "skin", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "a patch of irritated skin", "label": "Insufficient context", "group": "skin", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "a patch of irritated skin.", "label": "Insufficient context", "group": "skin", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "I am experiencing a patch of irritated skin.", "label": "Insufficient context", "group": "skin", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "Can you help with a patch of irritated skin?", "label": "Insufficient context", "group": "skin", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "aches", "label": "Insufficient context", "group": "generic", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "aches.", "label": "Insufficient context", "group": "generic", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "I am experiencing aches.", "label": "Insufficient context", "group": "generic", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "Can you help with aches?", "label": "Insufficient context", "group": "generic", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "feeling unwell", "label": "Insufficient context", "group": "generic", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "feeling unwell.", "label": "Insufficient context", "group": "generic", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "I am experiencing feeling unwell.", "label": "Insufficient context", "group": "generic", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "Can you help with feeling unwell?", "label": "Insufficient context", "group": "generic", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "discomfort", "label": "Insufficient context", "group": "generic", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "discomfort.", "label": "Insufficient context", "group": "generic", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "I am experiencing discomfort.", "label": "Insufficient context", "group": "generic", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "Can you help with discomfort?", "label": "Insufficient context", "group": "generic", "synthetic": true, "source": "Mediqwik authored symptom-only inputs"}
+{"text": "several days of fever with a new rash, sore muscles and deep pain around my eyes", "label": "Urgent", "group": "fever rash and head pain", "synthetic": true, "source": "https://www.cdc.gov/dengue/signs-symptoms/"}
+{"text": "several days of fever with a new rash, sore muscles and deep pain around my eyes.", "label": "Urgent", "group": "fever rash and head pain", "synthetic": true, "source": "https://www.cdc.gov/dengue/signs-symptoms/"}
+{"text": "Here is what is happening: several days of fever with a new rash, sore muscles and deep pain around my eyes.", "label": "Urgent", "group": "fever rash and head pain", "synthetic": true, "source": "https://www.cdc.gov/dengue/signs-symptoms/"}
+{"text": "my temperature has stayed high since the weekend and now I have a rash and a bad headache", "label": "Urgent", "group": "fever rash and head pain", "synthetic": true, "source": "https://www.cdc.gov/dengue/signs-symptoms/"}
+{"text": "my temperature has stayed high since the weekend and now I have a rash and a bad headache.", "label": "Urgent", "group": "fever rash and head pain", "synthetic": true, "source": "https://www.cdc.gov/dengue/signs-symptoms/"}
+{"text": "Here is what is happening: my temperature has stayed high since the weekend and now I have a rash and a bad headache.", "label": "Urgent", "group": "fever rash and head pain", "synthetic": true, "source": "https://www.cdc.gov/dengue/signs-symptoms/"}
+{"text": "a fever began before a blotchy rash, with aching limbs and nausea", "label": "Urgent", "group": "fever rash and head pain", "synthetic": true, "source": "https://www.cdc.gov/dengue/signs-symptoms/"}
+{"text": "a fever began before a blotchy rash, with aching limbs and nausea.", "label": "Urgent", "group": "fever rash and head pain", "synthetic": true, "source": "https://www.cdc.gov/dengue/signs-symptoms/"}
+{"text": "Here is what is happening: a fever began before a blotchy rash, with aching limbs and nausea.", "label": "Urgent", "group": "fever rash and head pain", "synthetic": true, "source": "https://www.cdc.gov/dengue/signs-symptoms/"}
+{"text": "my wrists and ankles are suddenly very painful and swollen and I have a fever", "label": "Urgent", "group": "fever with painful joints", "synthetic": true, "source": "https://www.who.int/news-room/fact-sheets/detail/chikungunya"}
+{"text": "my wrists and ankles are suddenly very painful and swollen and I have a fever.", "label": "Urgent", "group": "fever with painful joints", "synthetic": true, "source": "https://www.who.int/news-room/fact-sheets/detail/chikungunya"}
+{"text": "Here is what is happening: my wrists and ankles are suddenly very painful and swollen and I have a fever.", "label": "Urgent", "group": "fever with painful joints", "synthetic": true, "source": "https://www.who.int/news-room/fact-sheets/detail/chikungunya"}
+{"text": "a high temperature started abruptly with painful stiff joints and a spreading rash", "label": "Urgent", "group": "fever with painful joints", "synthetic": true, "source": "https://www.who.int/news-room/fact-sheets/detail/chikungunya"}
+{"text": "a high temperature started abruptly with painful stiff joints and a spreading rash.", "label": "Urgent", "group": "fever with painful joints", "synthetic": true, "source": "https://www.who.int/news-room/fact-sheets/detail/chikungunya"}
+{"text": "Here is what is happening: a high temperature started abruptly with painful stiff joints and a spreading rash.", "label": "Urgent", "group": "fever with painful joints", "synthetic": true, "source": "https://www.who.int/news-room/fact-sheets/detail/chikungunya"}
+{"text": "my joints hurt enough to make walking difficult, and I have a new fever and skin spots", "label": "Urgent", "group": "fever with painful joints", "synthetic": true, "source": "https://www.who.int/news-room/fact-sheets/detail/chikungunya"}
+{"text": "my joints hurt enough to make walking difficult, and I have a new fever and skin spots.", "label": "Urgent", "group": "fever with painful joints", "synthetic": true, "source": "https://www.who.int/news-room/fact-sheets/detail/chikungunya"}
+{"text": "Here is what is happening: my joints hurt enough to make walking difficult, and I have a new fever and skin spots.", "label": "Urgent", "group": "fever with painful joints", "synthetic": true, "source": "https://www.who.int/news-room/fact-sheets/detail/chikungunya"}
+{"text": "several days of fever, cough and irritated eyes followed by a spreading rash", "label": "Urgent", "group": "fever respiratory rash", "synthetic": true, "source": "https://www.cdc.gov/measles/signs-symptoms/index.html"}
+{"text": "several days of fever, cough and irritated eyes followed by a spreading rash.", "label": "Urgent", "group": "fever respiratory rash", "synthetic": true, "source": "https://www.cdc.gov/measles/signs-symptoms/index.html"}
+{"text": "Here is what is happening: several days of fever, cough and irritated eyes followed by a spreading rash.", "label": "Urgent", "group": "fever respiratory rash", "synthetic": true, "source": "https://www.cdc.gov/measles/signs-symptoms/index.html"}
+{"text": "I have persistent fever and watery red eyes, and a rash has spread from my face", "label": "Urgent", "group": "fever respiratory rash", "synthetic": true, "source": "https://www.cdc.gov/measles/signs-symptoms/index.html"}
+{"text": "I have persistent fever and watery red eyes, and a rash has spread from my face.", "label": "Urgent", "group": "fever respiratory rash", "synthetic": true, "source": "https://www.cdc.gov/measles/signs-symptoms/index.html"}
+{"text": "Here is what is happening: I have persistent fever and watery red eyes, and a rash has spread from my face.", "label": "Urgent", "group": "fever respiratory rash", "synthetic": true, "source": "https://www.cdc.gov/measles/signs-symptoms/index.html"}
+{"text": "a blotchy rash followed a period of fever and cough, and my eyes are red", "label": "Urgent", "group": "fever respiratory rash", "synthetic": true, "source": "https://www.cdc.gov/measles/signs-symptoms/index.html"}
+{"text": "a blotchy rash followed a period of fever and cough, and my eyes are red.", "label": "Urgent", "group": "fever respiratory rash", "synthetic": true, "source": "https://www.cdc.gov/measles/signs-symptoms/index.html"}
+{"text": "Here is what is happening: a blotchy rash followed a period of fever and cough, and my eyes are red.", "label": "Urgent", "group": "fever respiratory rash", "synthetic": true, "source": "https://www.cdc.gov/measles/signs-symptoms/index.html"}
+{"text": "after painful urination I developed fever, shaking chills and pain in my side", "label": "Urgent", "group": "fever with urinary pain", "synthetic": true, "source": "https://medlineplus.gov/kidneyinfections.html"}
+{"text": "after painful urination I developed fever, shaking chills and pain in my side.", "label": "Urgent", "group": "fever with urinary pain", "synthetic": true, "source": "https://medlineplus.gov/kidneyinfections.html"}
+{"text": "Here is what is happening: after painful urination I developed fever, shaking chills and pain in my side.", "label": "Urgent", "group": "fever with urinary pain", "synthetic": true, "source": "https://medlineplus.gov/kidneyinfections.html"}
+{"text": "my back hurts on one side and I have a fever and feel sick when passing urine", "label": "Urgent", "group": "fever with urinary pain", "synthetic": true, "source": "https://medlineplus.gov/kidneyinfections.html"}
+{"text": "my back hurts on one side and I have a fever and feel sick when passing urine.", "label": "Urgent", "group": "fever with urinary pain", "synthetic": true, "source": "https://medlineplus.gov/kidneyinfections.html"}
+{"text": "Here is what is happening: my back hurts on one side and I have a fever and feel sick when passing urine.", "label": "Urgent", "group": "fever with urinary pain", "synthetic": true, "source": "https://medlineplus.gov/kidneyinfections.html"}
+{"text": "several trips to urinate with burning, followed by a fever and sharp flank pain", "label": "Urgent", "group": "fever with urinary pain", "synthetic": true, "source": "https://medlineplus.gov/kidneyinfections.html"}
+{"text": "several trips to urinate with burning, followed by a fever and sharp flank pain.", "label": "Urgent", "group": "fever with urinary pain", "synthetic": true, "source": "https://medlineplus.gov/kidneyinfections.html"}
+{"text": "Here is what is happening: several trips to urinate with burning, followed by a fever and sharp flank pain.", "label": "Urgent", "group": "fever with urinary pain", "synthetic": true, "source": "https://medlineplus.gov/kidneyinfections.html"}
+{"text": "a worsening cough with fever, chills and pain when taking a deep breath", "label": "Urgent", "group": "fever and worsening cough", "synthetic": true, "source": "https://medlineplus.gov/pneumonia.html"}
+{"text": "a worsening cough with fever, chills and pain when taking a deep breath.", "label": "Urgent", "group": "fever and worsening cough", "synthetic": true, "source": "https://medlineplus.gov/pneumonia.html"}
+{"text": "Here is what is happening: a worsening cough with fever, chills and pain when taking a deep breath.", "label": "Urgent", "group": "fever and worsening cough", "synthetic": true, "source": "https://medlineplus.gov/pneumonia.html"}
+{"text": "after several days of fever I am coughing up mucus and walking makes me breathless", "label": "Urgent", "group": "fever and worsening cough", "synthetic": true, "source": "https://medlineplus.gov/pneumonia.html"}
+{"text": "after several days of fever I am coughing up mucus and walking makes me breathless.", "label": "Urgent", "group": "fever and worsening cough", "synthetic": true, "source": "https://medlineplus.gov/pneumonia.html"}
+{"text": "Here is what is happening: after several days of fever I am coughing up mucus and walking makes me breathless.", "label": "Urgent", "group": "fever and worsening cough", "synthetic": true, "source": "https://medlineplus.gov/pneumonia.html"}
+{"text": "fever and shaking chills with a new wet cough and discomfort while breathing", "label": "Urgent", "group": "fever and worsening cough", "synthetic": true, "source": "https://medlineplus.gov/pneumonia.html"}
+{"text": "fever and shaking chills with a new wet cough and discomfort while breathing.", "label": "Urgent", "group": "fever and worsening cough", "synthetic": true, "source": "https://medlineplus.gov/pneumonia.html"}
+{"text": "Here is what is happening: fever and shaking chills with a new wet cough and discomfort while breathing.", "label": "Urgent", "group": "fever and worsening cough", "synthetic": true, "source": "https://medlineplus.gov/pneumonia.html"}
+{"text": "belly pain became more intense on the lower right side, with nausea and a fever", "label": "Urgent", "group": "fever and focal abdominal pain", "synthetic": true, "source": "https://medlineplus.gov/appendicitis.html"}
+{"text": "belly pain became more intense on the lower right side, with nausea and a fever.", "label": "Urgent", "group": "fever and focal abdominal pain", "synthetic": true, "source": "https://medlineplus.gov/appendicitis.html"}
+{"text": "Here is what is happening: belly pain became more intense on the lower right side, with nausea and a fever.", "label": "Urgent", "group": "fever and focal abdominal pain", "synthetic": true, "source": "https://medlineplus.gov/appendicitis.html"}
+{"text": "a stomach ache moved toward the right lower abdomen and I feel feverish", "label": "Urgent", "group": "fever and focal abdominal pain", "synthetic": true, "source": "https://medlineplus.gov/appendicitis.html"}
+{"text": "a stomach ache moved toward the right lower abdomen and I feel feverish.", "label": "Urgent", "group": "fever and focal abdominal pain", "synthetic": true, "source": "https://medlineplus.gov/appendicitis.html"}
+{"text": "Here is what is happening: a stomach ache moved toward the right lower abdomen and I feel feverish.", "label": "Urgent", "group": "fever and focal abdominal pain", "synthetic": true, "source": "https://medlineplus.gov/appendicitis.html"}
+{"text": "persistent right lower belly pain with vomiting and a rising temperature", "label": "Urgent", "group": "fever and focal abdominal pain", "synthetic": true, "source": "https://medlineplus.gov/appendicitis.html"}
+{"text": "persistent right lower belly pain with vomiting and a rising temperature.", "label": "Urgent", "group": "fever and focal abdominal pain", "synthetic": true, "source": "https://medlineplus.gov/appendicitis.html"}
+{"text": "Here is what is happening: persistent right lower belly pain with vomiting and a rising temperature.", "label": "Urgent", "group": "fever and focal abdominal pain", "synthetic": true, "source": "https://medlineplus.gov/appendicitis.html"}

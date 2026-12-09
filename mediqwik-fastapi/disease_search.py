@@ -5,7 +5,6 @@ import zlib
 import hashlib
 import json
 import os
-import tempfile
 import numpy as np
 from qdrant_client import QdrantClient, models
 from model import ARTIFACTS, ROOT, SentenceEncoder
@@ -43,7 +42,7 @@ class DiseaseSearch:
         self.reranker = SentenceEncoder(ARTIFACTS / 'biomed_reranker')
         self.open_index()
         try:
-            self.decision = EvidenceDecision(self.client)
+            self.decision = EvidenceDecision(self.client, index_examples=not os.getenv('VERCEL'))
         except Exception:
             self.client.close()
             raise
@@ -60,10 +59,9 @@ class DiseaseSearch:
             if stored['corpus_sha'].item() != hashlib.sha256(CORPUS.read_bytes()).hexdigest():
                 raise ValueError('Disease corpus changed. Run python disease_search.py to rebuild vectors.')
         self.collection = 'hybrid_v3_' + hashlib.sha256(VECTORS.read_bytes()).hexdigest()[:16]
-        default_dir = ROOT / 'qdrant'
-        if os.getenv('VERCEL'):
-            default_dir = Path(tempfile.gettempdir()) / 'mediqwik-qdrant'
-        self.client = QdrantClient(path=os.getenv('MEDIQWIK_QDRANT_PATH', str(default_dir)))
+        default_location = ':memory:' if os.getenv('VERCEL') else str(ROOT / 'qdrant')
+        location = os.getenv('MEDIQWIK_QDRANT_PATH', default_location)
+        self.client = QdrantClient(':memory:') if location == ':memory:' else QdrantClient(path=location)
         try:
             if not self.client.collection_exists(self.collection):
                 self.client.create_collection(self.collection, vectors_config={'biomed': models.VectorParams(
@@ -88,7 +86,7 @@ class DiseaseSearch:
             matches = self.rank(symptoms, vector, include_rare_phenotypes)
         return decision, matches
 
-    def rank(self, symptoms, vector, include_rare_phenotypes=False):
+    def rank(self, symptoms, vector, include_rare_phenotypes=False, *, limit=3, trace=None):
         scope = None if include_rare_phenotypes else models.Filter(must=[
             models.FieldCondition(key='scope', match=models.MatchValue(value='general'))
         ])
@@ -110,9 +108,25 @@ class DiseaseSearch:
         for retrieved, weight in ((dense, 1), (sparse, 2)):
             for position, hit in enumerate(retrieved, start=1):
                 fused[hit.id] += weight / (10 + position)
+        fused_order = sorted(ordering, key=lambda index: fused[hits[index].id], reverse=True)
+        if trace is not None:
+            dense_ranks = {hit.id: rank for rank, hit in enumerate(dense, 1)}
+            sparse_ranks = {hit.id: rank for rank, hit in enumerate(sparse, 1)}
+            cross_ranks = {hits[i].id: rank for rank, i in enumerate(ordering, 1)}
+            selected = set()
+            for position, i in enumerate(fused_order, 1):
+                hit = hits[i]
+                key = hit.payload['condition'].casefold()
+                reason = 'duplicate_condition' if key in selected else 'below_output_limit' if len(selected) >= limit else None
+                selected.add(key)
+                trace.append({'condition': hit.payload['condition'], 'dataset': hit.payload['dataset'],
+                              'dense_rank': dense_ranks.get(hit.id), 'sparse_rank': sparse_ranks.get(hit.id),
+                              'cross_encoder_rank': cross_ranks[hit.id], 'fused_rank': position,
+                              'cross_encoder_score': float(logits[i]), 'ranking_score': fused[hit.id],
+                              'exclusion_reason': reason})
         results = []
         seen = set()
-        for i in sorted(ordering, key=lambda index: fused[hits[index].id], reverse=True):
+        for i in fused_order:
             hit = hits[i]
             name = hit.payload['condition'].casefold()
             if name in seen:
@@ -122,7 +136,7 @@ class DiseaseSearch:
                             'cosine_similarity':float(np.dot(vector, hit.vector['biomed'])), 'matched_passage':hit.payload['passage'],
                             'source':hit.payload['source'], 'dataset':hit.payload['dataset'],
                             'scope':hit.payload['scope'], 'source_id':hit.payload.get('source_id')})
-            if len(results) == 3:
+            if len(results) == limit:
                 break
         return results
 

@@ -21,7 +21,7 @@ class ApiTest(unittest.TestCase):
 
     def test_v2_routes_and_documentation(self):
         schema = self.client.get('/v2/openapi.json').json()
-        self.assertEqual(schema['info']['version'], '2.0.0')
+        self.assertEqual(schema['info']['version'], '2.2.0')
         self.assertEqual(set(schema['paths']), {
             '/v2/health', '/v2/assess', '/v2/predict', '/v2/conditions',
             '/v2/medicine-lookup', '/v2/medicine-labels',
@@ -31,7 +31,8 @@ class ApiTest(unittest.TestCase):
         self.assertEqual(self.client.get('/', follow_redirects=False).headers['location'], '/docs')
         self.assertEqual(self.client.get('/docs').status_code, 200)
         combined = self.client.get('/openapi.json').json()['paths']
-        self.assertEqual(set(combined), set(schema['paths']) | {'/health', '/conditions', '/predict', '/assess'})
+        self.assertEqual(set(combined), set(schema['paths']) | {'/health', '/conditions', '/predict', '/assess',
+            '/v3/health', '/v3/predict', '/v3/assess'})
 
     def test_original_django_assessment_contract(self):
         symptoms = 'Burning when urinating, frequent urge and lower abdominal pressure.'
@@ -158,6 +159,7 @@ class ApiTest(unittest.TestCase):
         result = self.client.get('/v2/medicine-labels', params=[
             ('symptom', 'Fever'), ('symptom', 'cold'), ('symptom', 'mild headache'),
             ('symptom', 'productive cough'), ('symptom', 'dry nose'), ('symptom', 'chest pain'),
+            ('symptom', 'heartburn'), ('symptom', 'occasional constipation'), ('symptom', 'gas and bloating'),
         ])
         self.assertEqual(result.status_code, 200)
         body = result.json()
@@ -170,6 +172,9 @@ class ApiTest(unittest.TestCase):
         self.assertEqual(records['cough with mucus']['label_references'][0]['ingredient'], 'Guaifenesin')
         self.assertEqual(records['dry nose']['label_references'][0]['form'], 'nasal spray')
         self.assertEqual(records['chest pain']['status'], 'no_label_match')
+        self.assertEqual(records['heartburn']['label_references'][0]['ingredient'], 'Famotidine')
+        self.assertEqual(records['occasional constipation']['label_references'][0]['ingredient'], 'Polyethylene glycol 3350')
+        self.assertEqual(records['gas and bloating']['label_references'][0]['ingredient'], 'Simethicone')
 
     def test_headache_lookup_without_diagnosis_or_manual_indication(self):
         payload = {'symptoms': 'I have a mild headache since morning.'}
@@ -192,6 +197,21 @@ class ApiTest(unittest.TestCase):
             medicine, = result['medicines']
             self.assertIn('acetaminophen', medicine['medicine'])
 
+    def test_febrile_rash_keeps_urgent_warning_and_withholds_medicine(self):
+        response = self.client.post('/v2/assess', json={
+            'symptoms': ('For three days I have had a high temperature and a pounding headache. '
+                         'My eyes hurt, my joints and muscles ache, and a rash has appeared.'),
+            'medication_context': self.context(indication='fever and body pain', duration_days=3,
+                                               mild_and_stable=False),
+            'medicine_limit': 2,
+        })
+        self.assertEqual(response.status_code, 200)
+        result = response.json()
+        self.assertIn(result['severity_warning']['predicted_urgency'], ('Urgent', 'Emergency'))
+        self.assertNotEqual(result['disease_decision']['status'], 'possible_everyday_response')
+        self.assertEqual(result['medicine_lookup_status'], 'urgent_review')
+        self.assertEqual(result['medicines'], [])
+
     def test_held_out_text_abstention(self):
         cases = (
             'I woke feeling groggy after an overnight flight and I am otherwise well.',
@@ -203,3 +223,16 @@ class ApiTest(unittest.TestCase):
         for symptoms in cases:
             with self.subTest(symptoms=symptoms):
                 self.assertEqual(self.medicine_check(symptoms)['medicines'], [])
+
+
+    def test_v3_patient_candidate_route(self):
+        self.assertGreater(self.client.get('/v3/health').json()['patient_case_labels'], 0)
+        response = self.client.post('/v3/assess', json={
+            'symptoms': 'Burning when urinating, frequent urge and lower abdominal pressure.',
+        })
+        self.assertEqual(response.status_code, 200)
+        result = response.json()
+        self.assertEqual(result['disease_search_scope'], 'research_patient_cases')
+        self.assertEqual(result['disease_score_type'], 'reciprocal_rank_fusion')
+        self.assertIn('severity_warning', result)
+        self.assertEqual(result['medicines'], [])

@@ -12,6 +12,12 @@ PRODUCTS = [
       'menstrual cramps':'premenstrual and menstrual cramps'}),
     ('00c40e3b-6962-dfb4-e063-6294a90afec6', 'Guaifenesin', 'oral tablet',
      {'cough with mucus':'loosen phlegm (mucus)'}),
+    ('2c7bac92-4596-40aa-a2f2-4ebe380f1f2f', 'Simethicone', 'oral capsule',
+     {'gas and bloating':'pressure, bloating, and fullness'}),
+    ('54f4086f-e443-4e7e-8c7e-94e152e1c256', 'Famotidine', 'oral tablet',
+     {'heartburn':'relieves heartburn associated with acid indigestion and sour stomach'}),
+    ('1771d3bf-954d-49ea-b260-3d356e5dcfa5', 'Polyethylene glycol 3350', 'oral powder',
+     {'occasional constipation':'relieves occasional constipation'}),
     ('ed30a7f9-7132-42da-9bed-63a9b1c80ab2', 'Sodium chloride', 'nasal spray',
      {'dry nose':'dry, irritated nasal passages'}),
 ]

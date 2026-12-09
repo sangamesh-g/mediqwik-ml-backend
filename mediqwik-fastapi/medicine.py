@@ -1,7 +1,7 @@
 """Medication necessity, indication retrieval and conservative label validation."""
 from hashlib import sha256
 import json
-from typing import Annotated, Literal
+from typing import Annotated
 
 import numpy as np
 from pydantic import BaseModel, Field, StringConstraints
@@ -21,7 +21,9 @@ SAFETY_FIELDS = ('age', 'duration_days', 'mild_and_stable', 'pregnant_or_breastf
 
 class MedicationContext(BaseModel):
     age: int | None = Field(default=None, ge=0, le=120)
-    indication: Literal['headache', 'backache', 'minor_muscle_aches', 'menstrual_cramps', 'cold_symptoms'] | None = None
+    indication: TERM | None = Field(
+        default=None, description='Optional hint. OTC results require agreement with a reviewed indication.',
+    )
     duration_days: float | None = Field(default=None, ge=0, le=365)
     mild_and_stable: bool | None = None
     pregnant_or_breastfeeding: bool | None = None

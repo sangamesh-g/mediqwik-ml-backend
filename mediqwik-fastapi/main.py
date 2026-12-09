@@ -1,6 +1,6 @@
 
 from contextlib import asynccontextmanager
-from typing import Annotated
+from typing import Annotated, Literal
 
 from fastapi import APIRouter, FastAPI, Query, Request
 from fastapi.openapi.docs import get_redoc_html, get_swagger_ui_html, get_swagger_ui_oauth2_redirect_html
@@ -13,6 +13,7 @@ from legacy_api import load_legacy_state, router as legacy_router
 from medicine import MedicationContext, MedicineAssessment
 from model import ResearchClassifier, SentenceEncoder
 from symptom_labels import SymptomLabelDirectory
+from patient_case_search import PatientCaseSearch
 
 
 @asynccontextmanager
@@ -20,10 +21,11 @@ async def lifespan(app: FastAPI):
     app.state.symptom_labels = SymptomLabelDirectory()
     app.state.encoder = SentenceEncoder()
     app.state.legacy = load_legacy_state(app.state.encoder)
-    app.state.urgency = ResearchClassifier('urgency')
+    app.state.urgency = ResearchClassifier('urgency_v2')
     app.state.disease = DiseaseSearch()
     try:
         app.state.medicines = MedicineAssessment(app.state.disease)
+        app.state.patient_cases = PatientCaseSearch(app.state.disease)
         yield
     finally:
         app.state.disease.client.close()
@@ -33,12 +35,13 @@ app = FastAPI(
     title="Mediqwik Symptom Ranking",
     description="BioMedBERT disease reference search with Qdrant and OTC label lookup. "
                 "Disease relevance and experimental urgency scores have different meanings.",
-    version="2.0.0",
+    version="2.2.0",
     lifespan=lifespan,
 )
 
 
 router = APIRouter(prefix="/v2", tags=["v2 API"])
+v3_router = APIRouter(prefix="/v3", tags=["v3 research API"])
 
 
 class V2AssessmentInput(BaseModel):
@@ -55,6 +58,22 @@ class V2AssessmentInput(BaseModel):
     )
     medication_context: MedicationContext | None = None
     medicine_limit: int | None = Field(default=None, ge=1, le=100)
+
+
+class V3AssessmentInput(V2AssessmentInput):
+    include_rare_phenotypes: Literal[False] = False
+
+
+@v3_router.get("/health")
+def v3_health(request: Request):
+    return {"status": "ok", "patient_case_labels": len(request.app.state.patient_cases.labels)}
+
+
+@v3_router.post("/predict")
+@v3_router.post("/assess")
+def v3_assess(payload: V3AssessmentInput, request: Request):
+    """Experimental assessment using train-only patient-case retrieval."""
+    return assess_payload(payload, request, patient_cases=True)
 
 
 @app.get("/", include_in_schema=False)
@@ -74,12 +93,24 @@ def assess(payload: V2AssessmentInput, request: Request):
 
     An empty disease_matches list includes a user-facing disease_match_message.
     """
+    return assess_payload(payload, request)
+
+
+def assess_payload(payload: V2AssessmentInput, request: Request, *, patient_cases=False):
     state = request.app.state
     symptoms = state.encoder.embed([payload.symptoms])
     urgency, score = state.urgency.rank(symptoms[0])[0]
-    decision, diseases = state.disease.assess(payload.symptoms, payload.include_rare_phenotypes)
-    insufficient_context = decision['status'] in ('insufficient_specificity', 'possible_everyday_response')
-    urgent = urgency in ('Urgent', 'Emergency') or decision['status'] == 'escalate_review'
+    if patient_cases:
+        decision, diseases = state.patient_cases.assess(payload.symptoms)
+    else:
+        decision, diseases = state.disease.assess(payload.symptoms, payload.include_rare_phenotypes)
+    severity, alert = resolve_severity(urgency, score, decision)
+    urgent = severity['predicted_urgency'] in ('Urgent', 'Emergency')
+    if urgent and decision['status'] in ('insufficient_specificity', 'possible_everyday_response'):
+        decision = {
+            'status': 'needs_urgent_review',
+            'message': 'The urgency model flagged this report for prompt review. No condition candidate was returned.',
+        }
     medicine_result = state.medicines.assess(
         payload.symptoms, payload.medication_context, payload.medical_history, payload.medicine_limit, urgent,
     )
@@ -88,25 +119,36 @@ def assess(payload: V2AssessmentInput, request: Request):
         'confidence_type': 'temperature_scaled_research_dataset_score',
         **medicine_result,
         'disease_match_status': 'retrieved_candidates' if diseases else decision['status'],
-        'disease_search_scope': 'general_and_rare_phenotypes' if payload.include_rare_phenotypes else 'general',
+        'disease_search_scope': ('research_patient_cases' if patient_cases else
+                                 'general_and_rare_phenotypes' if payload.include_rare_phenotypes else 'general'),
         'disease_match_message': None if diseases else 'No specific disease identified from the reported symptoms.',
         'disease_decision': decision,
-        'emergency_alert': decision['message'] if decision['status'] == 'escalate_review' else None,
+        'emergency_alert': alert,
         'disease_interpretation': (
             'Ranked symptom references. The ranking measures textual relevance. '
             'Onset, duration, severity and relevant exposures can help distinguish similar presentations.'
         ),
-        'disease_score_type': 'cross_encoder_relevance_logit',
+        'disease_score_type': 'reciprocal_rank_fusion' if patient_cases else 'cross_encoder_relevance_logit',
         'disease_matches': diseases,
         'reported_symptoms': payload.symptoms,
-        'severity_warning': {
-            'predicted_urgency': 'Insufficient context' if insufficient_context else urgency,
-            'confidence': None if insufficient_context else score,
-            'warning': ('Describe onset, duration, intensity and other symptoms. If symptoms are severe or rapidly worsening, seek urgent medical help.' if insufficient_context else
-                        'Seek urgent medical assessment. OTC references do not treat an emergency.' if urgency in ('Emergency', 'Urgent') else
-                        'Research estimate from synthetic triage examples. Individual urgency requires clinical assessment.'),
-        },
+        'severity_warning': severity,
     }
+
+
+def resolve_severity(urgency, score, decision):
+    if decision['status'] == 'escalate_review' or urgency == 'Emergency':
+        alert = 'The assessment flagged a possible emergency. Seek emergency medical help now.'
+        return {'predicted_urgency': 'Emergency', 'confidence': score if urgency == 'Emergency' else None,
+                'warning': alert}, alert
+    if urgency == 'Urgent':
+        return {'predicted_urgency': urgency, 'confidence': score,
+                'warning': 'The assessment flagged this report for urgent medical review.'}, None
+    if urgency == 'Insufficient context' or decision['status'] in ('insufficient_specificity', 'possible_everyday_response'):
+        return {'predicted_urgency': 'Insufficient context', 'confidence': None,
+                'warning': 'Describe onset, duration, intensity and other symptoms.'}, None
+    return {'predicted_urgency': urgency, 'confidence': score,
+            'warning': 'Research estimate from synthetic triage examples. Individual urgency requires clinical assessment.'}, None
+
 
 
 @router.post("/medicine-lookup")
@@ -144,6 +186,7 @@ def medicine_labels(
 
 app.include_router(legacy_router)
 app.include_router(router)
+app.include_router(v3_router)
 
 
 @app.get("/v2/openapi.json", include_in_schema=False)

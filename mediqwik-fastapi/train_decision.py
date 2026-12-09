@@ -1,5 +1,7 @@
 """Train a decision model on BioMedBERT embeddings of synthetic examples."""
+import argparse
 import hashlib
+from pathlib import Path
 import json
 
 import numpy as np
@@ -15,14 +17,26 @@ VECTORS = ARTIFACTS / 'decision_vectors.npz'
 WEIGHTS = ARTIFACTS / 'decision_model.npz'
 
 
-def train():
+def train(prior_examples=None):
     raw = EXAMPLES.read_bytes()
     rows = [json.loads(line) for line in raw.splitlines()]
     labels = np.array([r['label'] for r in rows])
     groups = np.array([r['group'] for r in rows])
     encoder = SentenceEncoder(ARTIFACTS / 'biomed_encoder')
     texts = [r['text'] for r in rows]
-    vectors = np.vstack([encoder.embed(texts[i:i+32]) for i in range(0, len(texts), 32)])
+    known = {}
+    if prior_examples is not None:
+        baseline = prior_examples.read_bytes()
+        with np.load(VECTORS, allow_pickle=False) as archive:
+            if archive['dataset_sha'].item() != hashlib.sha256(baseline).hexdigest():
+                raise ValueError('Prior examples do not match the existing vector archive')
+            known = dict(zip((json.loads(line)['text'] for line in baseline.splitlines()),
+                             archive['vectors'].astype(np.float32), strict=True))
+    missing = [text for text in texts if text not in known]
+    for start in range(0, len(missing), 24):
+        batch = missing[start:start+24]
+        known.update(zip(batch, encoder.embed(batch), strict=True))
+    vectors = np.stack([known[text] for text in texts])
     digest = hashlib.sha256(raw).hexdigest()
     np.savez_compressed(VECTORS, vectors=vectors.astype(np.float16), dataset_sha=digest)
 
@@ -42,4 +56,6 @@ def train():
 
 
 if __name__ == '__main__':
-    train()
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--prior-examples', type=Path)
+    train(parser.parse_args().prior_examples)

@@ -1,0 +1,13 @@
+.env*
+.vercel/
+qdrant/
+artifacts/biomed_encoder/model.onnx
+artifacts/biomed_reranker/model.onnx
+artifacts/decision_vectors.npz
+artifacts/disease_research.npz
+data/*.parquet
+data/ddxplus-*.json
+data/ddxplus-*.csv
+data/urgency_supplement.jsonl
+tests/
+v3_research/
