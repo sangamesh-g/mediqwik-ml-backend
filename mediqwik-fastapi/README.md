@@ -2,6 +2,8 @@
 
 The master branch contains the v2 API for local testing. Its Git-triggered Vercel deployments are disabled. Vercel production uses the existing main branch and its original API paths.
 
+The original unversioned routes `/health`, `/conditions`, `/predict` and `/assess` use the same prototype artifacts and response contract as production. Django can keep calling `/assess`. The combined Swagger UI is at `/docs`, and `/v2/docs` lists only the v2 routes.
+
 Run `python -m pip install -r requirements.txt` and `python -m uvicorn main:app --reload` from this folder. Open http://127.0.0.1:8000/v2/docs. Both POST routes, `/v2/predict` and `/v2/assess`, take the same input.
 
 ```json

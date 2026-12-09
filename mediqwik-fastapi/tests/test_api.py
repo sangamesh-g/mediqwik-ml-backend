@@ -28,8 +28,30 @@ class ApiTest(unittest.TestCase):
         })
         self.assertEqual(self.client.get('/v2/health').json(), {'status': 'ok'})
         self.assertEqual(self.client.get('/v2/docs').status_code, 200)
-        self.assertEqual(self.client.get('/', follow_redirects=False).headers['location'], '/v2/docs')
-        self.assertEqual(self.client.post('/assess', json={'symptoms': 'fever'}).status_code, 404)
+        self.assertEqual(self.client.get('/', follow_redirects=False).headers['location'], '/docs')
+        self.assertEqual(self.client.get('/docs').status_code, 200)
+        combined = self.client.get('/openapi.json').json()['paths']
+        self.assertEqual(set(combined), set(schema['paths']) | {'/health', '/conditions', '/predict', '/assess'})
+
+    def test_original_django_assessment_contract(self):
+        symptoms = 'Burning when urinating, frequent urge and lower abdominal pressure.'
+        self.assertEqual(self.client.get('/health').json(), {'status': 'ok'})
+        self.assertEqual(len(self.client.get('/conditions').json()['conditions']), 22)
+        prediction = self.client.post('/predict', json={'symptoms': symptoms, 'top_k': 2})
+        self.assertEqual(prediction.status_code, 200)
+        self.assertEqual(len(prediction.json()['predictions']), 2)
+        self.assertEqual(prediction.json()['predictions'][0]['condition'], 'urinary tract infection')
+        assessment = self.client.post('/assess', json={
+            'symptoms': symptoms, 'medical_history': ['diabetes'], 'medicine_limit': 1, 'top_k': 2,
+        })
+        self.assertEqual(assessment.status_code, 200)
+        result = assessment.json()
+        self.assertEqual(result['confidence_type'], 'uncalibrated_cosine_similarity')
+        self.assertEqual(len(result['disease_matches']), 2)
+        self.assertIn('confidence', result['disease_matches'][0])
+        self.assertEqual(len(result['medicines']), 1)
+        self.assertIn('warnings', result['medicines'][0])
+        self.assertIn('severity_warning', result)
 
     def test_local_index_and_reranking(self):
         search = app.state.disease

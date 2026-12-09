@@ -3,10 +3,13 @@ from contextlib import asynccontextmanager
 from typing import Annotated
 
 from fastapi import APIRouter, FastAPI, Query, Request
+from fastapi.openapi.docs import get_redoc_html, get_swagger_ui_html, get_swagger_ui_oauth2_redirect_html
+from fastapi.openapi.utils import get_openapi
 from fastapi.responses import RedirectResponse
 from pydantic import BaseModel, ConfigDict, Field, StringConstraints
 
 from disease_search import DiseaseSearch
+from legacy_api import load_legacy_state, router as legacy_router
 from medicine import MedicationContext, MedicineAssessment
 from model import ResearchClassifier, SentenceEncoder
 from symptom_labels import SymptomLabelDirectory
@@ -16,6 +19,7 @@ from symptom_labels import SymptomLabelDirectory
 async def lifespan(app: FastAPI):
     app.state.symptom_labels = SymptomLabelDirectory()
     app.state.encoder = SentenceEncoder()
+    app.state.legacy = load_legacy_state(app.state.encoder)
     app.state.urgency = ResearchClassifier('urgency')
     app.state.disease = DiseaseSearch()
     try:
@@ -30,18 +34,14 @@ app = FastAPI(
     description="BioMedBERT disease reference search with Qdrant and OTC label lookup. "
                 "Disease relevance and experimental urgency scores have different meanings.",
     version="2.0.0",
-    docs_url="/v2/docs",
-    redoc_url="/v2/redoc",
-    openapi_url="/v2/openapi.json",
-    swagger_ui_oauth2_redirect_url="/v2/docs/oauth2-redirect",
     lifespan=lifespan,
 )
 
 
-router = APIRouter(prefix="/v2")
+router = APIRouter(prefix="/v2", tags=["v2 API"])
 
 
-class AssessmentInput(BaseModel):
+class V2AssessmentInput(BaseModel):
     model_config = ConfigDict(str_strip_whitespace=True)
 
     symptoms: str = Field(min_length=1, max_length=2000, examples=[
@@ -69,7 +69,7 @@ def health():
 
 @router.post("/predict")
 @router.post("/assess")
-def assess(payload: AssessmentInput, request: Request):
+def assess(payload: V2AssessmentInput, request: Request):
     """Assess the reported symptoms and return condition candidates when supported.
 
     An empty disease_matches list includes a user-facing disease_match_message.
@@ -110,7 +110,7 @@ def assess(payload: AssessmentInput, request: Request):
 
 
 @router.post("/medicine-lookup")
-def medicine_lookup(payload: AssessmentInput, request: Request):
+def medicine_lookup(payload: V2AssessmentInput, request: Request):
     """Run the same necessity and safety checks without disease retrieval."""
     state = request.app.state
     vector = state.encoder.embed([payload.symptoms])[0]
@@ -142,4 +142,30 @@ def medicine_labels(
     return request.app.state.symptom_labels.lookup(symptom)
 
 
+app.include_router(legacy_router)
 app.include_router(router)
+
+
+@app.get("/v2/openapi.json", include_in_schema=False)
+def v2_openapi():
+    return get_openapi(title=f"{app.title} v2", version=app.version,
+                       description=app.description, routes=router.routes)
+
+
+@app.get("/v2/docs", include_in_schema=False)
+def v2_docs(request: Request):
+    root = request.scope.get("root_path", "").rstrip("/")
+    return get_swagger_ui_html(openapi_url=f"{root}/v2/openapi.json",
+                               title=f"{app.title} v2 - Swagger UI",
+                               oauth2_redirect_url=f"{root}/v2/docs/oauth2-redirect")
+
+
+@app.get("/v2/docs/oauth2-redirect", include_in_schema=False)
+def v2_docs_oauth2_redirect():
+    return get_swagger_ui_oauth2_redirect_html()
+
+
+@app.get("/v2/redoc", include_in_schema=False)
+def v2_redoc(request: Request):
+    root = request.scope.get("root_path", "").rstrip("/")
+    return get_redoc_html(openapi_url=f"{root}/v2/openapi.json", title=f"{app.title} v2 - ReDoc")
