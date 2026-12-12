@@ -1,8 +1,6 @@
-"""Attach public label information for short, explicitly reported symptom lists."""
-import re
+"""Attach public label information for supported, current symptom mentions."""
 
 from v2.medicine import MedicineAssessment
-from v2.symptom_labels import ALIASES
 
 
 REFERENCE_STATUSES = {
@@ -11,7 +9,7 @@ REFERENCE_STATUSES = {
 }
 
 
-def symptom_relief(payload, assessment, directory):
+def symptom_relief(payload, assessment, directory, mentions):
     if assessment['medicine_lookup_status'] not in REFERENCE_STATUSES or payload.medical_history:
         return []
     context = payload.medication_context
@@ -20,20 +18,9 @@ def symptom_relief(payload, assessment, directory):
     ):
         return []
 
-    description = ' '.join(payload.symptoms.casefold().split()).strip('.')
-    description = re.sub(r'^i (?:have|am having) ', '', description)
-    supported = set(directory.supported_symptoms)
-    # Match the whole description. Partial word matches can turn negated
-    # symptoms, third-party history, or a more complex report into a label result.
-    phrase = description.removeprefix('mild ')
-    if ALIASES.get(phrase, phrase) in supported:
-        terms = [phrase]
-    else:
-        terms = [part.strip().removeprefix('mild ')
-                 for part in re.split(r',\s*(?:and\s+)?|\s+and\s+', description)]
-        if not all(ALIASES.get(term, term) in supported for term in terms):
-            return []
-
+    terms = mentions.find(payload.symptoms)
+    if not terms:
+        return []
     records = {row['label_url']: row for row in directory.records}
     results = directory.lookup(terms)['results']
     for entry in results:

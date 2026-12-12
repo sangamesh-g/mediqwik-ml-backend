@@ -24,7 +24,8 @@ def v3_health(request: Request):
 def v3_assess(payload: V3AssessmentInput, request: Request):
     """Find patient-case candidates and public label references for supported symptoms."""
     assessment = assess_payload(payload, request, patient_cases=True)
-    references = symptom_relief(payload, assessment, request.app.state.symptom_labels)
+    state = request.app.state
+    references = symptom_relief(payload, assessment, state.symptom_labels, state.symptom_mentions)
     assessment['symptom_relief_references'] = references
     if references:
         assessment['medicine_lookup_message'] = (

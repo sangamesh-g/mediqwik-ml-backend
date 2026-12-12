@@ -274,3 +274,18 @@ class ApiTest(unittest.TestCase):
             result = response.json()
             self.assertEqual(result['medicine_lookup_status'], 'urgent_review')
             self.assertEqual(result['symptom_relief_references'], [])
+
+    def test_v3_trained_lookup_handles_natural_language_fever_and_cold(self):
+        description = "Since waking up today I've had a mild fever and a common cold."
+        response = self.client.post('/v3/assess', json={'symptoms': description})
+        self.assertEqual(response.status_code, 200)
+        result = response.json()
+        self.assertEqual([row['symptom'] for row in result['symptom_relief_references']], ['fever', 'cold'])
+
+        response = self.client.post('/v3/assess', json={
+            'symptoms': 'I am having a fever and my breathing is suddenly very difficult.',
+        })
+        self.assertEqual(response.status_code, 200)
+        result = response.json()
+        self.assertEqual(result['medicine_lookup_status'], 'urgent_review')
+        self.assertEqual(result['symptom_relief_references'], [])

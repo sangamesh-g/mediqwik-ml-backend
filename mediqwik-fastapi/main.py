@@ -13,6 +13,7 @@ from v2.medicine import MedicineAssessment
 from v2.symptom_labels import SymptomLabelDirectory
 from v3.api import router as v3_router
 from v3.patient_case_search import PatientCaseSearch
+from v3.symptom_mentions import SymptomMentions
 
 
 @asynccontextmanager
@@ -25,6 +26,8 @@ async def lifespan(app: FastAPI):
     try:
         app.state.medicines = MedicineAssessment(app.state.disease)
         app.state.patient_cases = PatientCaseSearch(app.state.disease)
+        app.state.symptom_mentions = SymptomMentions(app.state.disease.encoder,
+                                                     app.state.symptom_labels.supported_symptoms)
         yield
     finally:
         app.state.disease.client.close()

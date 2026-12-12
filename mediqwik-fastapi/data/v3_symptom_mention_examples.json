@@ -1,0 +1,50 @@
+{
+  "source": "Mediqwik-authored synthetic mention contexts. Targets mark current patient reports eligible for public label lookup.",
+  "train_positive": [
+    "{}", "I have {}", "I am having {}", "mild {}", "I have had {} since yesterday.",
+    "My {} came on this morning and is still there.", "I've been dealing with {} today.",
+    "Reporting {} for the past day.", "I'm noticing {} along with a stuffy nose.",
+    "{} and a scratchy throat started today.", "I still have {} even after resting.",
+    "My symptoms are {} and sneezing.", "Mild {} is bothering me today.",
+    "Some {} started after lunch and hasn't gone away.", "So far I'm experiencing {}.",
+    "Right now my main symptom is {}.", "I'm currently dealing with {}.",
+    "Currently there is some {} and I can go about my day.",
+    "I woke up with {} that has been present all day.", "I came in because I have {}.",
+    "Other than some {}, I feel okay today.", "I've been feeling some {} and otherwise I feel okay.",
+    "{} has persisted from breakfast until now.", "I've had {} since noon and still have it.",
+    "It started yesterday evening: {} and mild congestion.", "My chief complaint today is {}."
+  ],
+  "train_negative": [
+    "No {}", "No {} and no other symptoms.", "I have no {} or cough.", "There is no {}.",
+    "I do not have {}.", "I don't have {} or any of those symptoms.", "I deny {}.",
+    "{} is absent.", "No signs of {} at any point.", "I had {} last week but it's gone now.",
+    "I used to have {} years ago.", "{} cleared up this morning and I feel fine now.",
+    "My child has {}, I feel fine.", "My brother told me he has {}.",
+    "Someone at work has {}, I'm asking out of curiosity.", "What if I get {} later?",
+    "I'm worried that I might develop {} in the future.", "Is {} listed as a side effect?",
+    "I want to prevent {}.", "I have {} and I can barely breathe.",
+    "I have {} with heavy chest pressure and I feel faint.",
+    "I've had {} for weeks and I am getting worse.",
+    "I have {} and I'm vomiting blood.", "It's {} outdoors.", "I'm feeling {} after going outside.",
+    "My feet are {} when I go outside.", "I'm not sure whether I have {}.", "I may or may not have {}.",
+    "I haven't had any {} today.", "I am without {} or rash.",
+    "There was {} previously, but it has since resolved.",
+    "I feel well today. The {} I had before went away.",
+    "As far as {} goes, none today.", "I am now entirely free from {}.",
+    "My friend is experiencing {}.", "My wife woke up with {}, I'm asking for her.",
+    "Could this drug result in {}?", "Could {} develop tomorrow?",
+    "Should {} be a concern in the future?", "What happens if someone has {}?",
+    "My {} is getting worse and I can't remain conscious."
+  ],
+  "calibration_positive": [
+    "{} has continued from lunchtime until now.", "I currently have {}, which began earlier.",
+    "Today my main complaint is {}.", "It started this morning: {} and congestion.",
+    "There is some {} and otherwise I feel normal.", "I'm here because of {}."
+  ],
+  "calibration_negative": [
+    "I'm free of {}.", "I haven't noticed any {}.", "{}? None.",
+    "My only symptom is dizziness, without {}.", "There was {} yesterday, but I feel completely well today.",
+    "My roommate is experiencing {}.", "Could that medicine possibly cause {}?",
+    "If {} ever occurs, what would that mean?", "My {} is severe and I cannot stay awake."
+  ]
+}

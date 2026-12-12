@@ -48,7 +48,9 @@ Open the [combined Swagger UI](http://127.0.0.1:8000/docs) or the [V2-only Swagg
 
 ### V3 · Symptom relief when a diagnosis is uncertain
 
-When a short symptom list matches the public label directory, V3 can return `symptom_relief_references` even if disease retrieval abstains. For `fever and cold`, the fever entry shows the acetaminophen label and its warnings. The cold entry links to public guidance. These entries provide general information. `medicines` remains subject to the medication assessment below. V3 suppresses the symptom references for urgent results, reported medical history, or known safety concerns. See the [acetaminophen label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0005aafa-08f8-4990-a54d-cc097195708f) and [CDC cold guidance](https://www.cdc.gov/common-cold/treatment/).
+V3 can return `symptom_relief_references` when disease retrieval abstains. The label directory supplies candidate terms and a logistic regression uses BioMedBERT embeddings and word-order features to identify current symptom mentions in free text. The classifier was fitted on 1,694 authored synthetic examples, with 374 separate examples for threshold selection. On a 30-input authored challenge set, the previous exact lookup matched 18 inputs exactly and the trained classifier matched 24. It produced one extra mention and missed six expected mentions. See the [benchmark cases](data/v3_symptom_mention_benchmark.json) and [evaluation](data/artifacts/v3_symptom_mention_evaluation.json).
+
+For `fever and cold`, the fever entry shows the acetaminophen label and its warnings. The cold entry links to public guidance. These entries provide general information. `medicines` remains subject to the medication assessment below. V3 suppresses the public references when the urgency or medication checks call for review, when medical history is supplied, or when the provided context reveals safety concerns. An incorrect urgency flag can still suppress results. See the [acetaminophen label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0005aafa-08f8-4990-a54d-cc097195708f) and [CDC cold guidance](https://www.cdc.gov/common-cold/treatment/).
 
 ### V2 and V3 · Medication and safety
 
@@ -130,6 +132,7 @@ python -m v2.training.build_medicine_examples
 python -m v2.training.train_medicine_necessity
 python -m v2.training.gather_labels
 python -m v2.training.gather_symptom_labels
+python -m v3.research.train_symptom_mentions
 python -m unittest discover -s tests -v
 ```
 
