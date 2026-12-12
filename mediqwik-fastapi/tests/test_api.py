@@ -237,3 +237,40 @@ class ApiTest(unittest.TestCase):
         self.assertEqual(result['disease_score_type'], 'reciprocal_rank_fusion')
         self.assertIn('severity_warning', result)
         self.assertEqual(result['medicines'], [])
+
+    def test_v3_fever_and_cold_passes_label_references_without_a_diagnosis(self):
+        for route in ('/v3/assess', '/v3/predict'):
+            with self.subTest(route=route):
+                response = self.client.post(route, json={'symptoms': 'fever and cold'})
+                self.assertEqual(response.status_code, 200)
+                result = response.json()
+                self.assertEqual(result['disease_matches'], [])
+                self.assertEqual(result['medicines'], [])
+                references = {row['symptom']: row for row in result['symptom_relief_references']}
+                label, = references['fever']['label_references']
+                self.assertEqual(label['ingredient'], 'Acetaminophen (paracetamol)')
+                self.assertIn('do_not_use', label['warnings'])
+                self.assertTrue(references['fever']['reference_only'])
+                self.assertEqual(references['cold']['label_references'], [])
+                self.assertTrue(references['cold']['guidance_sources'])
+
+    def test_v3_label_lookup_respects_context_and_does_not_match_negation(self):
+        cases = (
+            {'symptoms': 'No fever and cold'},
+            {'symptoms': 'fever and cold', 'medical_history': ['liver disease']},
+            {'symptoms': 'fever and cold', 'medication_context': {'allergies': ['acetaminophen']}},
+            {'symptoms': 'fever and cold', 'medication_context': {'mild_and_stable': False}},
+            {'symptoms': ('High fever, severe headache, pain behind the eyes, joint pain, '
+                          'muscle pain, nausea and skin rash for 3 days.')},
+        )
+        for payload in cases:
+            with self.subTest(payload=payload):
+                response = self.client.post('/v3/assess', json=payload)
+                self.assertEqual(response.status_code, 200)
+                self.assertEqual(response.json()['symptom_relief_references'], [])
+
+        with patch.object(app.state.urgency, 'rank', return_value=[('Urgent', .9)]):
+            response = self.client.post('/v3/assess', json={'symptoms': 'fever and cold'})
+            result = response.json()
+            self.assertEqual(result['medicine_lookup_status'], 'urgent_review')
+            self.assertEqual(result['symptom_relief_references'], [])

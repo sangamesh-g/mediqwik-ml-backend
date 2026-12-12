@@ -4,6 +4,8 @@ from fastapi import APIRouter, Request
 
 from v2.api import V2AssessmentInput, assess_payload
 
+from .symptom_relief import symptom_relief
+
 
 router = APIRouter(prefix="/v3", tags=["v3 research API"])
 
@@ -20,5 +22,13 @@ def v3_health(request: Request):
 @router.post("/predict")
 @router.post("/assess")
 def v3_assess(payload: V3AssessmentInput, request: Request):
-    """Experimental assessment using train-only patient-case retrieval."""
-    return assess_payload(payload, request, patient_cases=True)
+    """Find patient-case candidates and public label references for supported symptoms."""
+    assessment = assess_payload(payload, request, patient_cases=True)
+    references = symptom_relief(payload, assessment, request.app.state.symptom_labels)
+    assessment['symptom_relief_references'] = references
+    if references:
+        assessment['medicine_lookup_message'] = (
+            'The symptom references describe public product label uses and guidance. '
+            'They do not establish personal suitability.'
+        )
+    return assessment

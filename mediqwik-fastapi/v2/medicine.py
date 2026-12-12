@@ -130,17 +130,17 @@ class MedicineAssessment:
         # The reviewed catalog is limited to the acetaminophen label. All
         # unreviewed contexts require a pharmacist, including other medicines.
         reasons = []
-        if context.age < 18 or context.age >= 65:
+        if context.age is not None and not 18 <= context.age < 65:
             reasons.append('age_outside_reviewed_scope')
-        if context.duration_days > 2:
+        if context.duration_days is not None and context.duration_days > 2:
             reasons.append('duration_outside_reviewed_scope')
         if context.pregnant_or_breastfeeding:
             reasons.append('pregnancy_or_breastfeeding')
-        if context.daily_alcohol_drinks >= 3:
+        if context.daily_alcohol_drinks is not None and context.daily_alcohol_drinks >= 3:
             reasons.append('label_alcohol_warning')
         if context.allergies:
             reasons.append('allergy_requires_ingredient_review')
-        conditions = context.conditions + medical_history
+        conditions = (context.conditions or []) + medical_history
         if conditions:
             reasons.append('medical_history_requires_review')
             if any(term in ' '.join(conditions).casefold() for term in ('liver disease', 'cirrhosis', 'hepatic')):
