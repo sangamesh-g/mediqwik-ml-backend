@@ -14,6 +14,8 @@ from v2.symptom_labels import SymptomLabelDirectory
 from v3.api import router as v3_router
 from v3.patient_case_search import PatientCaseSearch
 from v3.symptom_mentions import SymptomMentions
+from v4.api import router as v4_router
+from v4.classifier import PrototypeClassifier
 
 
 @asynccontextmanager
@@ -26,6 +28,7 @@ async def lifespan(app: FastAPI):
     try:
         app.state.medicines = MedicineAssessment(app.state.disease)
         app.state.patient_cases = PatientCaseSearch(app.state.disease)
+        app.state.mpmlcc = PrototypeClassifier(app.state.disease)
         app.state.symptom_mentions = SymptomMentions(app.state.disease.encoder,
                                                      app.state.symptom_labels.supported_symptoms)
         yield
@@ -50,6 +53,7 @@ def index():
 app.include_router(legacy_router)
 app.include_router(v2_router)
 app.include_router(v3_router)
+app.include_router(v4_router)
 
 
 @app.get("/v2/openapi.json", include_in_schema=False)

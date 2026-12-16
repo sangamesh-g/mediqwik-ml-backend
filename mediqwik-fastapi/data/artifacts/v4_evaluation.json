@@ -1,0 +1,22 @@
+{
+  "train": 845,
+  "validation": 545,
+  "test": 273,
+  "labels": 70,
+  "disabled": [],
+  "prototypes": 210,
+  "mean_candidates": 10.688644688644688,
+  "empty": 23,
+  "multiple": 208,
+  "unseen_test_labels": [],
+  "micro": {
+    "precision": 0.3975325565455792,
+    "recall": 0.6270270270270271,
+    "f1": 0.4865771812080537
+  },
+  "macro": {
+    "precision": 0.42287011251692536,
+    "recall": 0.5181379881090884,
+    "f1": 0.4361732535171049
+  }
+}

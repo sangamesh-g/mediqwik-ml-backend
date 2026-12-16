@@ -33,7 +33,7 @@ class ApiTest(unittest.TestCase):
         self.assertEqual(self.client.get('/docs').status_code, 200)
         combined = self.client.get('/openapi.json').json()['paths']
         self.assertEqual(set(combined), set(schema['paths']) | {'/health', '/conditions', '/predict', '/assess',
-            '/v3/health', '/v3/predict', '/v3/assess'})
+            '/v3/health', '/v3/predict', '/v3/assess', '/v4/health', '/v4/predict', '/v4/assess'})
 
     def test_original_django_assessment_contract(self):
         symptoms = 'Burning when urinating, frequent urge and lower abdominal pressure.'
@@ -289,3 +289,25 @@ class ApiTest(unittest.TestCase):
         result = response.json()
         self.assertEqual(result['medicine_lookup_status'], 'urgent_review')
         self.assertEqual(result['symptom_relief_references'], [])
+
+    def test_v4_routes_and_classifier_isolation(self):
+        health = self.client.get('/v4/health').json()
+        self.assertGreater(health['prototypes'], health['labels'])
+        payload = {'symptoms': 'Burning when urinating, frequent urge and lower abdominal pressure.'}
+        with patch.object(app.state.patient_cases, 'assess', side_effect=AssertionError):
+            result = self.client.post('/v4/predict', json=payload).json()
+            self.assertEqual(result, self.client.post('/v4/assess', json=payload).json())
+        self.assertEqual(result['disease_score_type'], 'max_prototype_cosine')
+        self.assertEqual(result['disease_search_scope'], 'research_differential_prototypes')
+        self.assertIn('severity_warning', result)
+        self.assertIn('symptom_relief_references', result)
+        for match in result['disease_matches']:
+            self.assertGreaterEqual(match['ranking_score'], match['threshold'])
+        self.assertEqual(self.client.post('/v4/predict', json={'symptoms': ' '}).status_code, 422)
+
+    def test_v4_urgent_review_blocks_references(self):
+        with patch.object(app.state.urgency, 'rank', return_value=[('Urgent', .9)]):
+            result = self.client.post('/v4/predict', json={'symptoms': 'fever and cold'}).json()
+        self.assertEqual(result['medicine_lookup_status'], 'urgent_review')
+        self.assertEqual(result['symptom_relief_references'], [])
+        self.assertEqual(result['medicines'], [])

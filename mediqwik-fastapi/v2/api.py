@@ -40,11 +40,13 @@ def assess(payload: V2AssessmentInput, request: Request):
     return assess_payload(payload, request)
 
 
-def assess_payload(payload: V2AssessmentInput, request: Request, *, patient_cases=False):
+def assess_payload(payload: V2AssessmentInput, request: Request, *, patient_cases=False, classifier=None):
     state = request.app.state
     symptoms = state.encoder.embed([payload.symptoms])
     urgency, score = state.urgency.rank(symptoms[0])[0]
-    if patient_cases:
+    if classifier is not None:
+        decision, diseases = classifier.assess(payload.symptoms)
+    elif patient_cases:
         decision, diseases = state.patient_cases.assess(payload.symptoms)
     else:
         decision, diseases = state.disease.assess(payload.symptoms, payload.include_rare_phenotypes)
@@ -63,7 +65,8 @@ def assess_payload(payload: V2AssessmentInput, request: Request, *, patient_case
         'confidence_type': 'temperature_scaled_research_dataset_score',
         **medicine_result,
         'disease_match_status': 'retrieved_candidates' if diseases else decision['status'],
-        'disease_search_scope': ('research_patient_cases' if patient_cases else
+        'disease_search_scope': ('research_differential_prototypes' if classifier is not None else
+                                 'research_patient_cases' if patient_cases else
                                  'general_and_rare_phenotypes' if payload.include_rare_phenotypes else 'general'),
         'disease_match_message': None if diseases else 'No specific disease identified from the reported symptoms.',
         'disease_decision': decision,
@@ -72,7 +75,8 @@ def assess_payload(payload: V2AssessmentInput, request: Request, *, patient_case
             'Ranked symptom references. The ranking measures textual relevance. '
             'Onset, duration, severity and relevant exposures can help distinguish similar presentations.'
         ),
-        'disease_score_type': 'reciprocal_rank_fusion' if patient_cases else 'cross_encoder_relevance_logit',
+        'disease_score_type': ('max_prototype_cosine' if classifier is not None else
+                               'reciprocal_rank_fusion' if patient_cases else 'cross_encoder_relevance_logit'),
         'disease_matches': diseases,
         'reported_symptoms': payload.symptoms,
         'severity_warning': severity,

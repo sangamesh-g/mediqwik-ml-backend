@@ -1,6 +1,6 @@
 # Mediqwik research API
 
-One FastAPI app serves the original Django-compatible API, V2 disease reference search, and V3 patient-case retrieval. Disease candidates, urgency scores, and medication label matches are experimental. Similarity scores, reranker logits, and fused ranks do not represent diagnostic probabilities. The evaluations below do not establish clinical validation.
+One FastAPI app serves the original Django-compatible API, V2 disease reference search, V3 patient-case retrieval, and V4 multi-label cosine classification. Disease candidates, urgency scores, and medication label matches are experimental. Similarity scores, reranker logits, and fused ranks do not represent diagnostic probabilities. The evaluations below do not establish clinical validation.
 
 ## Run locally
 
@@ -22,8 +22,9 @@ Open the [combined Swagger UI](http://127.0.0.1:8000/docs) or the [V2-only Swagg
 | V1 | `GET /health`, `GET /conditions`, `POST /predict`, `POST /assess` | [v1.py](v1.py) |
 | V2 | `GET /v2/health`, `GET /v2/conditions`, `POST /v2/predict`, `POST /v2/assess`, `POST /v2/medicine-lookup`, `GET /v2/medicine-labels` | [v2/](v2/) |
 | V3 | `GET /v3/health`, `POST /v3/predict`, `POST /v3/assess` | [v3/](v3/) |
+| V4 | `GET /v4/health`, `POST /v4/predict`, `POST /v4/assess` | [v4/](v4/) |
 
-[main.py](main.py) loads the shared state and mounts all three versions. [shared/](shared/) contains inference and data paths. [data/](data/) contains datasets, label snapshots, trained artifacts, vector archives, Qdrant collections, and evaluation reports.
+[main.py](main.py) loads the shared state and mounts all four versions. [shared/](shared/) contains inference and data paths. [data/](data/) contains datasets, label snapshots, trained artifacts, vector archives, Qdrant collections, and evaluation reports.
 
 ## How each request flows
 
@@ -39,6 +40,16 @@ Open the [combined Swagger UI](http://127.0.0.1:8000/docs) or the [V2-only Swagg
 2. Embedded Qdrant retrieves up to 20 dense cosine matches and 16 sparse IDF-weighted token-prefix matches. The general scope is the default. `include_rare_phenotypes` adds the Orphanet/HPO profiles.
 3. The BioMedBERT cross-encoder scores each unique candidate against the symptom text. Weighted reciprocal rank fusion combines dense, sparse, and cross-encoder ranks with weights 1, 2, and 2. The API returns up to three distinct topics with provenance, a fused rank score, a cross-encoder relevance logit, and cosine similarity.
 4. The separate MiniLM urgency classifier scores Emergency, Urgent, Routine, and Insufficient context. The response combines its output with the evidence decision. An emergency result takes precedence, and an insufficient-evidence result may yield null urgency confidence. The calibrated score reflects the research dataset. Medical history is used by the medication branch. Disease and urgency inference use the symptom text.
+
+### V4 · Multi-prototype multi-label cosine classifier (MPMLCC)
+
+Send the same JSON as V3 to `POST /v4/predict` or `POST /v4/assess`. The API reuses the evidence gate, urgency assessment, medication checks and symptom references. V4 scores the BioMedBERT embedding directly against normalized K-means centers. Disease scoring does not use patient-case retrieval or rank fusion.
+
+For each label, `ranking_score` is the highest cosine similarity across its prototypes. Every label meeting its own inclusive `threshold` appears in `disease_matches`, sorted by similarity without a top-K cap. Scores are uncalibrated and can have different ranges across labels. If the evidence gate allows classification but no label qualifies, `disease_match_status` is `below_label_thresholds`. The `sources` field identifies training datasets.
+
+To rebuild, install the training dependencies and run `python -m v4.train` with the normalized V3 research splits under `data/research/v3/`. The runtime uses only the exported [model](data/artifacts/v4_mpmlcc.npz) and shared API assets. The script samples up to 12 training, 10 validation and 4 test cases per source and primary diagnosis. It checks group separation and fits up to three centers per label. Primary diagnoses have weight 1 and positive-weight simulator differential entries have weight 0.25. Each threshold maximizes validation F1, breaking ties toward higher thresholds. Labels without validation positives are disabled.
+
+The [held-out evaluation](data/artifacts/v4_evaluation.json) measures the classifier before the evidence gate. Targets include the primary label and all listed positive-weight alternatives. Unlisted labels count as negatives for this benchmark, although the lists may be incomplete. Gretel provides only one label per example. DDXPlus alternatives represent simulated differential candidates, not simultaneous confirmed conditions. This experiment cannot establish clinical performance.
 
 ### V3 · Patient-case retrieval
 
