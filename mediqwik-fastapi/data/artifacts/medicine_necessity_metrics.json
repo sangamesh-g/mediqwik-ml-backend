@@ -1,0 +1,63 @@
+{
+  "train_examples": 1260,
+  "available_examples": 10000,
+  "grouped_cross_validation": {
+    "contraindication_review": {
+      "precision": 0.44221105527638194,
+      "recall": 0.4888888888888889,
+      "f1-score": 0.46437994722955145,
+      "support": 180.0
+    },
+    "emergency_review": {
+      "precision": 0.7602739726027398,
+      "recall": 0.6166666666666667,
+      "f1-score": 0.6809815950920245,
+      "support": 180.0
+    },
+    "insufficient_information": {
+      "precision": 0.2579185520361991,
+      "recall": 0.31666666666666665,
+      "f1-score": 0.28428927680798005,
+      "support": 180.0
+    },
+    "minor_illness_otc_review": {
+      "precision": 0.7293577981651376,
+      "recall": 0.8833333333333333,
+      "f1-score": 0.7989949748743719,
+      "support": 180.0
+    },
+    "no_medication": {
+      "precision": 0.36231884057971014,
+      "recall": 0.4166666666666667,
+      "f1-score": 0.3875968992248062,
+      "support": 180.0
+    },
+    "prescription_review": {
+      "precision": 0.7959183673469388,
+      "recall": 0.43333333333333335,
+      "f1-score": 0.5611510791366906,
+      "support": 180.0
+    },
+    "self_care": {
+      "precision": 0.5847953216374269,
+      "recall": 0.5555555555555556,
+      "f1-score": 0.5698005698005698,
+      "support": 180.0
+    },
+    "accuracy": 0.5301587301587302,
+    "macro avg": {
+      "precision": 0.5618277010920762,
+      "recall": 0.53015873015873,
+      "f1-score": 0.5353134774522849,
+      "support": 1260.0
+    },
+    "weighted avg": {
+      "precision": 0.5618277010920764,
+      "recall": 0.5301587301587302,
+      "f1-score": 0.5353134774522849,
+      "support": 1260.0
+    }
+  },
+  "permitted_otc_review": 191,
+  "incorrectly_permitted_otc_review": 41
+}

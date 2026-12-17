@@ -2,7 +2,12 @@
   "services": {
     "mediqwik-fastapi": {
       "root": ".",
-      "entrypoint": "main:app"
+      "entrypoint": "main:app",
+      "functions": {
+        "main.py": {
+          "excludeFiles": "{data/qdrant/**,data/research/**,data/reports/**,data/colab-urgency/**,data/*.parquet,data/ddxplus-*,data/artifacts/decision_vectors.npz,data/artifacts/disease_research.npz,tests/**,v2/training/**,v3/research/**}"
+        }
+      }
     }
   },
   "rewrites": [
@@ -13,5 +18,10 @@
         "service": "mediqwik-fastapi"
       }
     }
-  ]
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "master": false
+    }
+  }
 }

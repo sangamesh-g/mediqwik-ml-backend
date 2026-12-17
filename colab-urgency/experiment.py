@@ -10,7 +10,7 @@ from sklearn.model_selection import train_test_split
 from threadpoolctl import threadpool_limits
 
 
-DATA = Path('.')
+DATA = Path(__file__).resolve().parents[1] / 'mediqwik-fastapi' / 'data' / 'colab-urgency'
 
 
 def embed(encoder, texts):

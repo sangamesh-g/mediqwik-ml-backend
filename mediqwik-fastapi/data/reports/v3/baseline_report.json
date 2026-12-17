@@ -1,0 +1,453 @@
+{
+  "source_split_sha256": "cc8df1dbc2ffe88932763571c6803834b0bb493faac666d1f6a90ad8961cd68a",
+  "per_class_cap": 2,
+  "dataset_metrics": {
+    "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis": {
+      "results": {
+        "legacy": {
+          "n": 44,
+          "coverage": 1.0,
+          "top1": 0.9090909090909091,
+          "top3": 1.0,
+          "top5": 1.0,
+          "macro_f1": 0.9030303030303031,
+          "mrr": 0.9545454545454546,
+          "ndcg5": 0.966448159415587
+        },
+        "v2_served": {
+          "n": 44,
+          "coverage": 0.5909090909090909,
+          "top1": 0.045454545454545456,
+          "top3": 0.06818181818181818,
+          "top5": 0.06818181818181818,
+          "macro_f1": 0.0606060606060606,
+          "mrr": 0.056818181818181816,
+          "ndcg5": 0.05979385803571495
+        },
+        "v2_debug_top5": {
+          "n": 44,
+          "coverage": 1.0,
+          "top1": 0.06818181818181818,
+          "top3": 0.09090909090909091,
+          "top5": 0.11363636363636363,
+          "macro_f1": 0.06666666666666667,
+          "mrr": 0.08522727272727272,
+          "ndcg5": 0.09230923435556479
+        }
+      },
+      "candidate_recall_dense_sparse_union": 0.20454545454545456,
+      "general_exact_label_coverage": 0.5909090909090909,
+      "legacy_exact_label_coverage": 1.0,
+      "mean_ms": {
+        "v1_ms": 5.893947727248484,
+        "v2_debug_ms": 2462.6608500000616
+      }
+    },
+    "https://mila-iqia.github.io/ddxplus/": {
+      "results": {
+        "legacy": {
+          "n": 93,
+          "coverage": 1.0,
+          "top1": 0.0,
+          "top3": 0.010752688172043012,
+          "top5": 0.010752688172043012,
+          "macro_f1": 0.0,
+          "mrr": 0.0035842293906810036,
+          "ndcg5": 0.005376344086021506
+        },
+        "v2_served": {
+          "n": 93,
+          "coverage": 0.5913978494623656,
+          "top1": 0.15053763440860216,
+          "top3": 0.3763440860215054,
+          "top5": 0.3763440860215054,
+          "macro_f1": 0.14159067882472137,
+          "mrr": 0.24910394265232977,
+          "ndcg5": 0.2817428687788059
+        },
+        "v2_debug_top5": {
+          "n": 93,
+          "coverage": 1.0,
+          "top1": 0.22580645161290322,
+          "top3": 0.6236559139784946,
+          "top5": 0.8602150537634409,
+          "macro_f1": 0.16644348559242175,
+          "mrr": 0.4491039426523297,
+          "ndcg5": 0.5509988101326128
+        }
+      },
+      "candidate_recall_dense_sparse_union": 1.0,
+      "general_exact_label_coverage": 1.0,
+      "legacy_exact_label_coverage": 0.021505376344086023,
+      "mean_ms": {
+        "v1_ms": 21.6201311827864,
+        "v2_debug_ms": 3946.152666666666
+      }
+    }
+  },
+  "febrile_debug": {
+    "decision": "consider_condition_candidates",
+    "urgency": "Urgent",
+    "ranked_before_abstention": [
+      "Legionnaires' Disease",
+      "Lyme Disease",
+      "HIV"
+    ],
+    "malaria_general_index": true,
+    "malaria_legacy_label": true,
+    "stages": [
+      {
+        "condition": "Legionnaires' Disease",
+        "dataset": "medlineplus",
+        "dense_rank": null,
+        "sparse_rank": 3,
+        "cross_encoder_rank": 1,
+        "fused_rank": 1,
+        "cross_encoder_score": 10.866533279418945,
+        "ranking_score": 0.3356643356643357,
+        "exclusion_reason": null
+      },
+      {
+        "condition": "Lyme Disease",
+        "dataset": "medlineplus",
+        "dense_rank": 17,
+        "sparse_rank": 1,
+        "cross_encoder_rank": 16,
+        "fused_rank": 2,
+        "cross_encoder_score": 5.690049171447754,
+        "ranking_score": 0.2957782957782958,
+        "exclusion_reason": null
+      },
+      {
+        "condition": "HIV",
+        "dataset": "medlineplus",
+        "dense_rank": null,
+        "sparse_rank": 6,
+        "cross_encoder_rank": 2,
+        "fused_rank": 3,
+        "cross_encoder_score": 10.691292762756348,
+        "ranking_score": 0.29166666666666663,
+        "exclusion_reason": null
+      },
+      {
+        "condition": "Sepsis",
+        "dataset": "medlineplus",
+        "dense_rank": null,
+        "sparse_rank": 7,
+        "cross_encoder_rank": 4,
+        "fused_rank": 4,
+        "cross_encoder_score": 10.577407836914062,
+        "ranking_score": 0.26050420168067223,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "Influenza",
+        "dataset": "ddxplus",
+        "dense_rank": null,
+        "sparse_rank": 2,
+        "cross_encoder_rank": 12,
+        "fused_rank": 5,
+        "cross_encoder_score": 7.680857181549072,
+        "ranking_score": 0.25757575757575757,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "Flu",
+        "dataset": "medlineplus",
+        "dense_rank": 19,
+        "sparse_rank": 10,
+        "cross_encoder_rank": 7,
+        "fused_rank": 6,
+        "cross_encoder_score": 10.051212310791016,
+        "ranking_score": 0.25212981744421903,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "Shingles",
+        "dataset": "medlineplus",
+        "dense_rank": 1,
+        "sparse_rank": null,
+        "cross_encoder_rank": 3,
+        "fused_rank": 7,
+        "cross_encoder_score": 10.618170738220215,
+        "ranking_score": 0.24475524475524477,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "white blood cell disease",
+        "dataset": "sajjadhadi",
+        "dense_rank": null,
+        "sparse_rank": 9,
+        "cross_encoder_rank": 5,
+        "fused_rank": 8,
+        "cross_encoder_score": 10.519841194152832,
+        "ranking_score": 0.23859649122807017,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "Staphylococcal Infections",
+        "dataset": "medlineplus",
+        "dense_rank": null,
+        "sparse_rank": 5,
+        "cross_encoder_rank": 10,
+        "fused_rank": 9,
+        "cross_encoder_score": 9.098030090332031,
+        "ranking_score": 0.23333333333333334,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "Pneumonia",
+        "dataset": "ddxplus",
+        "dense_rank": null,
+        "sparse_rank": 4,
+        "cross_encoder_rank": 13,
+        "fused_rank": 10,
+        "cross_encoder_score": 7.541858196258545,
+        "ranking_score": 0.22981366459627328,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "Polio and Post-Polio Syndrome",
+        "dataset": "medlineplus",
+        "dense_rank": 14,
+        "sparse_rank": 16,
+        "cross_encoder_rank": 9,
+        "fused_rank": 11,
+        "cross_encoder_score": 9.800104141235352,
+        "ranking_score": 0.22385290148448042,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "Histoplasmosis",
+        "dataset": "medlineplus",
+        "dense_rank": null,
+        "sparse_rank": 11,
+        "cross_encoder_rank": 6,
+        "fused_rank": 12,
+        "cross_encoder_score": 10.159170150756836,
+        "ranking_score": 0.22023809523809523,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "Kawasaki Disease",
+        "dataset": "medlineplus",
+        "dense_rank": 10,
+        "sparse_rank": 14,
+        "cross_encoder_rank": 17,
+        "fused_rank": 13,
+        "cross_encoder_score": 5.595551490783691,
+        "ranking_score": 0.2074074074074074,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "infectious gastroenteritis",
+        "dataset": "sajjadhadi",
+        "dense_rank": null,
+        "sparse_rank": 8,
+        "cross_encoder_rank": 11,
+        "fused_rank": 14,
+        "cross_encoder_score": 8.788066864013672,
+        "ranking_score": 0.20634920634920634,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "Endocarditis",
+        "dataset": "medlineplus",
+        "dense_rank": null,
+        "sparse_rank": 15,
+        "cross_encoder_rank": 8,
+        "fused_rank": 15,
+        "cross_encoder_score": 9.80089282989502,
+        "ranking_score": 0.19111111111111112,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "Panic Disorder",
+        "dataset": "medlineplus",
+        "dense_rank": null,
+        "sparse_rank": 12,
+        "cross_encoder_rank": 20,
+        "fused_rank": 16,
+        "cross_encoder_score": 2.867384910583496,
+        "ranking_score": 0.1575757575757576,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "rocky mountain spotted fever",
+        "dataset": "sajjadhadi",
+        "dense_rank": 2,
+        "sparse_rank": null,
+        "cross_encoder_rank": 19,
+        "fused_rank": 17,
+        "cross_encoder_score": 3.402428150177002,
+        "ranking_score": 0.15229885057471265,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "C. diff Infections",
+        "dataset": "medlineplus",
+        "dense_rank": null,
+        "sparse_rank": 13,
+        "cross_encoder_rank": 23,
+        "fused_rank": 18,
+        "cross_encoder_score": 2.2304227352142334,
+        "ranking_score": 0.14756258234519104,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "strep throat",
+        "dataset": "sajjadhadi",
+        "dense_rank": 9,
+        "sparse_rank": null,
+        "cross_encoder_rank": 14,
+        "fused_rank": 19,
+        "cross_encoder_score": 6.647385120391846,
+        "ranking_score": 0.13596491228070173,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "Fifth Disease",
+        "dataset": "medlineplus",
+        "dense_rank": 4,
+        "sparse_rank": null,
+        "cross_encoder_rank": 22,
+        "fused_rank": 20,
+        "cross_encoder_score": 2.7913708686828613,
+        "ranking_score": 0.13392857142857142,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "scarlet fever",
+        "dataset": "sajjadhadi",
+        "dense_rank": 3,
+        "sparse_rank": null,
+        "cross_encoder_rank": 28,
+        "fused_rank": 21,
+        "cross_encoder_score": -1.5036354064941406,
+        "ranking_score": 0.12955465587044535,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "valley fever",
+        "dataset": "sajjadhadi",
+        "dense_rank": 5,
+        "sparse_rank": null,
+        "cross_encoder_rank": 25,
+        "fused_rank": 22,
+        "cross_encoder_score": 0.6118571758270264,
+        "ranking_score": 0.12380952380952381,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "Mpox",
+        "dataset": "medlineplus",
+        "dense_rank": 13,
+        "sparse_rank": null,
+        "cross_encoder_rank": 15,
+        "fused_rank": 23,
+        "cross_encoder_score": 6.378292560577393,
+        "ranking_score": 0.12347826086956522,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "chronic rheumatic fever",
+        "dataset": "sajjadhadi",
+        "dense_rank": 8,
+        "sparse_rank": null,
+        "cross_encoder_rank": 21,
+        "fused_rank": 24,
+        "cross_encoder_score": 2.824949264526367,
+        "ranking_score": 0.12007168458781362,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "typhoid fever",
+        "dataset": "sajjadhadi",
+        "dense_rank": 6,
+        "sparse_rank": null,
+        "cross_encoder_rank": 29,
+        "fused_rank": 25,
+        "cross_encoder_score": -1.651632308959961,
+        "ranking_score": 0.11378205128205128,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "dengue fever",
+        "dataset": "sajjadhadi",
+        "dense_rank": 7,
+        "sparse_rank": null,
+        "cross_encoder_rank": 27,
+        "fused_rank": 26,
+        "cross_encoder_score": -0.679832398891449,
+        "ranking_score": 0.11287758346581876,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "Meningococcal Disease",
+        "dataset": "medlineplus",
+        "dense_rank": 16,
+        "sparse_rank": null,
+        "cross_encoder_rank": 18,
+        "fused_rank": 27,
+        "cross_encoder_score": 3.5175821781158447,
+        "ranking_score": 0.10989010989010989,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "viral exanthem",
+        "dataset": "sajjadhadi",
+        "dense_rank": 11,
+        "sparse_rank": null,
+        "cross_encoder_rank": 24,
+        "fused_rank": 28,
+        "cross_encoder_score": 1.369796872138977,
+        "ranking_score": 0.10644257703081232,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "rheumatic fever",
+        "dataset": "sajjadhadi",
+        "dense_rank": 12,
+        "sparse_rank": null,
+        "cross_encoder_rank": 32,
+        "fused_rank": 29,
+        "cross_encoder_score": -3.860506772994995,
+        "ranking_score": 0.09307359307359307,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "shingles (herpes zoster)",
+        "dataset": "sajjadhadi",
+        "dense_rank": 15,
+        "sparse_rank": null,
+        "cross_encoder_rank": 30,
+        "fused_rank": 30,
+        "cross_encoder_score": -2.1996166706085205,
+        "ranking_score": 0.09,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "Common Cold",
+        "dataset": "medlineplus",
+        "dense_rank": 20,
+        "sparse_rank": null,
+        "cross_encoder_rank": 26,
+        "fused_rank": 31,
+        "cross_encoder_score": -0.4593728184700012,
+        "ranking_score": 0.08888888888888888,
+        "exclusion_reason": "below_output_limit"
+      },
+      {
+        "condition": "cold sore",
+        "dataset": "sajjadhadi",
+        "dense_rank": 18,
+        "sparse_rank": null,
+        "cross_encoder_rank": 31,
+        "fused_rank": 32,
+        "cross_encoder_score": -2.6422150135040283,
+        "ranking_score": 0.08449477351916376,
+        "exclusion_reason": "below_output_limit"
+      }
+    ]
+  }
+}

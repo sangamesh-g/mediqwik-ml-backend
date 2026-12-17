@@ -1,0 +1,76 @@
+{
+  "source_train_cases": 1440,
+  "source_test_cases": 480,
+  "supplement_examples": 142,
+  "supplement_fit_examples": 121,
+  "source_test_previous": {
+    "Emergency": {
+      "precision": 0.7262569832402235,
+      "recall": 0.8125,
+      "f1-score": 0.7669616519174042,
+      "support": 160.0
+    },
+    "Routine": {
+      "precision": 0.8120805369127517,
+      "recall": 0.75625,
+      "f1-score": 0.7831715210355987,
+      "support": 160.0
+    },
+    "Urgent": {
+      "precision": 0.5986842105263158,
+      "recall": 0.56875,
+      "f1-score": 0.5833333333333334,
+      "support": 160.0
+    },
+    "accuracy": 0.7125,
+    "macro avg": {
+      "precision": 0.712340576893097,
+      "recall": 0.7125,
+      "f1-score": 0.7111555020954454,
+      "support": 480.0
+    },
+    "weighted avg": {
+      "precision": 0.7123405768930969,
+      "recall": 0.7125,
+      "f1-score": 0.7111555020954455,
+      "support": 480.0
+    }
+  },
+  "source_test_retrained": {
+    "Emergency": {
+      "precision": 0.735632183908046,
+      "recall": 0.8,
+      "f1-score": 0.7664670658682635,
+      "support": 160.0
+    },
+    "Routine": {
+      "precision": 0.8111888111888111,
+      "recall": 0.725,
+      "f1-score": 0.7656765676567657,
+      "support": 160.0
+    },
+    "Urgent": {
+      "precision": 0.5950920245398773,
+      "recall": 0.60625,
+      "f1-score": 0.6006191950464397,
+      "support": 160.0
+    },
+    "accuracy": 0.7104166666666667,
+    "macro avg": {
+      "precision": 0.7139710065455782,
+      "recall": 0.7104166666666666,
+      "f1-score": 0.7109209428571562,
+      "support": 480.0
+    },
+    "weighted avg": {
+      "precision": 0.7139710065455781,
+      "recall": 0.7104166666666667,
+      "f1-score": 0.7109209428571562,
+      "support": 480.0
+    }
+  },
+  "held_out_synthetic_families_for_calibration": [
+    "generic",
+    "fever and focal abdominal pain"
+  ]
+}

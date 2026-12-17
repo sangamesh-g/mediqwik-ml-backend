@@ -1,96 +1,81 @@
 from contextlib import asynccontextmanager
-from typing import Annotated
 
 from fastapi import FastAPI, Request
+from fastapi.openapi.docs import get_redoc_html, get_swagger_ui_html, get_swagger_ui_oauth2_redirect_html
+from fastapi.openapi.utils import get_openapi
 from fastapi.responses import RedirectResponse
-from pydantic import BaseModel, ConfigDict, Field, StringConstraints
 
-from medicine import MedicineLookup
-from model import ENCODER_NAME, PrototypeClassifier, SentenceEncoder
+from shared.model import ResearchClassifier, SentenceEncoder
+from v1 import load_legacy_state, router as legacy_router
+from v2.api import router as v2_router
+from v2.disease_search import DiseaseSearch
+from v2.medicine import MedicineAssessment
+from v2.symptom_labels import SymptomLabelDirectory
+from v3.api import router as v3_router
+from v3.patient_case_search import PatientCaseSearch
+from v3.symptom_mentions import SymptomMentions
+from v4.api import router as v4_router
+from v4.classifier import PrototypeClassifier
 
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
+    app.state.symptom_labels = SymptomLabelDirectory()
     app.state.encoder = SentenceEncoder()
-    app.state.model = PrototypeClassifier.load()
-    app.state.urgency = PrototypeClassifier.load('urgency_prototypes.npz')
-    app.state.medicines = MedicineLookup(app.state.encoder)
-    yield
+    app.state.legacy = load_legacy_state(app.state.encoder)
+    app.state.urgency = ResearchClassifier('urgency_v2')
+    app.state.disease = DiseaseSearch()
+    try:
+        app.state.medicines = MedicineAssessment(app.state.disease)
+        app.state.patient_cases = PatientCaseSearch(app.state.disease)
+        app.state.mpmlcc = PrototypeClassifier(app.state.disease)
+        app.state.symptom_mentions = SymptomMentions(app.state.disease.encoder,
+                                                     app.state.symptom_labels.supported_symptoms)
+        yield
+    finally:
+        app.state.disease.client.close()
 
 
 app = FastAPI(
     title="Mediqwik Symptom Ranking",
-    description="Experimental ranking across the benchmark's supported conditions. "
-                "Cosine similarity scores are model scores, not diagnostic probabilities.",
-    version="2.1.0",
+    description="BioMedBERT disease reference search with Qdrant and OTC label lookup. "
+                "Disease relevance and experimental urgency scores have different meanings.",
+    version="2.2.0",
     lifespan=lifespan,
 )
 
 
-class PredictionInput(BaseModel):
-    model_config = ConfigDict(str_strip_whitespace=True)
-
-    symptoms: str = Field(min_length=1, max_length=2000, examples=[
-        "Burning when urinating, frequent urge and lower abdominal pressure."
-    ])
-    top_k: int = Field(default=3, ge=1, le=22)
-
-
-class Condition(BaseModel):
-    condition: str
-    cosine_similarity: float
-
-
-class Prediction(BaseModel):
-    predictions: list[Condition]
-
-
-class AssessmentInput(PredictionInput):
-    medical_history: list[Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=200)]] = Field(
-        default_factory=list, max_length=10, examples=[['diabetes', 'heart disease']],
-    )
-    medicine_limit: int = Field(default=3, ge=1, le=4)
-
-
 @app.get("/", include_in_schema=False)
 def index():
-    return RedirectResponse("/docs")
+    return RedirectResponse(app.docs_url)
 
 
-@app.get("/health")
-def health():
-    return {"status": "ok"}
+app.include_router(legacy_router)
+app.include_router(v2_router)
+app.include_router(v3_router)
+app.include_router(v4_router)
 
 
-@app.get("/conditions")
-def conditions(request: Request):
-    model = request.app.state.model
-    return {"conditions": model.labels.tolist(), "encoder": ENCODER_NAME,
-            "prototypes_per_condition": model.prototypes.shape[1]}
+@app.get("/v2/openapi.json", include_in_schema=False)
+def v2_openapi():
+    return get_openapi(title=f"{app.title} v2", version=app.version,
+                       description=app.description, routes=v2_router.routes)
 
 
-@app.post("/predict", response_model=Prediction)
-def predict(payload: PredictionInput, request: Request):
-    embeddings = request.app.state.encoder.embed([payload.symptoms])
-    ranked = request.app.state.model.rank(embeddings)[0]
-    return Prediction(predictions=[Condition(condition=label, cosine_similarity=score)
-                                   for label, score in ranked[:payload.top_k]])
+@app.get("/v2/docs", include_in_schema=False)
+def v2_docs(request: Request):
+    root = request.scope.get("root_path", "").rstrip("/")
+    return get_swagger_ui_html(openapi_url=f"{root}/v2/openapi.json",
+                               title=f"{app.title} v2 - Swagger UI",
+                               oauth2_redirect_url=f"{root}/v2/docs/oauth2-redirect")
 
 
-@app.post("/assess")
-def assess(payload: AssessmentInput, request: Request):
-    state = request.app.state
-    symptoms = state.encoder.embed([payload.symptoms])
-    history = state.encoder.embed(payload.medical_history) if payload.medical_history else []
-    diseases = state.model.rank(symptoms)[0][:payload.top_k]
-    urgency, score = state.urgency.rank(symptoms)[0][0]
-    return {
-        'confidence_type': 'uncalibrated_cosine_similarity',
-        'disease_matches': [{'condition': label, 'confidence': value} for label, value in diseases],
-        'medicines': state.medicines.rank(symptoms[0], history, payload.medicine_limit),
-        'severity_warning': {
-            'predicted_urgency': urgency,
-            'confidence': score,
-            'warning': 'Experimental urgency estimate. Do not use it to decide when to seek medical care.',
-        },
-    }
+@app.get("/v2/docs/oauth2-redirect", include_in_schema=False)
+def v2_docs_oauth2_redirect():
+    return get_swagger_ui_oauth2_redirect_html()
+
+
+@app.get("/v2/redoc", include_in_schema=False)
+def v2_redoc(request: Request):
+    root = request.scope.get("root_path", "").rstrip("/")
+    return get_redoc_html(openapi_url=f"{root}/v2/openapi.json", title=f"{app.title} v2 - ReDoc")

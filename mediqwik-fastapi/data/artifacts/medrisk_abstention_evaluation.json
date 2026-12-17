@@ -1,0 +1,20 @@
+{
+  "source": "https://huggingface.co/datasets/Medriskbench/Medrisk-Bench",
+  "split": "train",
+  "first_row": 500,
+  "cases": 40,
+  "cases_by_risk_type": {
+    "age_related_vulnerable_population": 16,
+    "environment_lifestyle_trigger": 9,
+    "underlying_disease_or_organ_impairment": 9,
+    "pregnancy_lactation_reproductive_risk": 6
+  },
+  "response_statuses": {
+    "contraindication_review": 13,
+    "urgent_review": 20,
+    "emergency_review": 1,
+    "incomplete_safety_context": 6
+  },
+  "cases_with_medicine_references": 0,
+  "protocol": "Evaluation-only source slice. Full questions without structured safety data. Measures fail-closed behavior only, not recognition of each risk or benchmark accuracy."
+}

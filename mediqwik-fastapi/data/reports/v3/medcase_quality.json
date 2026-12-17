@@ -1,0 +1,14 @@
+{
+  "source": "https://huggingface.co/datasets/zou-lab/MedCaseReasoning",
+  "revision": "469a5365bc534b5b2b9cfbc52b2ef2a10f43a339",
+  "sampled": 897,
+  "review_queue": 770,
+  "omitted": {
+    "missing_fields": 0,
+    "literal_label_or_late_care_marker": 127,
+    "duplicate": 0
+  },
+  "used_for_training": false,
+  "used_for_benchmark": false,
+  "limitations": "The lexical screen does not exclude aliases, post-workup clues or case report selection bias."
+}

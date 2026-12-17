@@ -3,3 +3,12 @@ __pycache__/
 .vercel/
 
 .vercel
+
+/data/local-qdrant/
+/data/research/
+
+/data/qdrant/.lock
+/data/qdrant/**/*.sqlite-wal
+/data/qdrant/**/*.sqlite-shm
+/data/artifacts/biomed_*/model.onnx
+.env*

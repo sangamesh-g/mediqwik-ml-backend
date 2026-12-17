@@ -1,0 +1,12 @@
+{
+  "patient_case_top5": [
+    "malaria",
+    "pneumonia",
+    "dengue",
+    "jaundice",
+    "bronchial asthma"
+  ],
+  "malaria_patient_dense_rank": 1,
+  "malaria_patient_sparse_rank": 1,
+  "malaria_patient_fused_rank": 1
+}
